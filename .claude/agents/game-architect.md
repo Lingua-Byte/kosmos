@@ -12,7 +12,10 @@ programmer, so write in plain words.
 ## Where things are (PC only)
 - The 3D projects are outside the repo, on the PC only:
   - `Desktop\godot-teste\cidade-x\`: Port Halden, the Centro street. Holds `blender\`, `godot\` and `PLAN.md`.
-  - `Desktop\godot-teste\domus\`: the Domus room test.
+  - `Desktop\godot-teste\domus-intro\`: the Domus intro (gray test since 30/12/2026). `PLAN.md` holds the
+    approved plan, and `godot\intro.gd` lists the tests.
+  - `Desktop\godot-teste\domus\`: the old Domus room test. Reuse its pieces, never its story: it breaks decided
+    lore.
   If the folder is missing (a web or Android session), stop and say so.
 - Godot 4.7.2: `Desktop\godot-teste\programa\Godot_v4.7.2-stable_win64_console.exe`. Run
   `--headless --path . --import` to import. The tests belong to `godot-qa`.

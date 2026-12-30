@@ -9,8 +9,12 @@ You test the Godot builds of KOSMOS 3D. You **don't fix anything**: you find, re
 session fixes. The web game has its own tester, `testador`.
 
 ## Where
-- **Project:** `Desktop\godot-teste\cidade-x\godot\`; the main scene is `res://rua.tscn`. If it is missing (a web or
-  Android session), stop and say so.
+- **Projects:**
+  - the street: `Desktop\godot-teste\cidade-x\godot\`, main scene `res://rua.tscn`, steps below;
+  - the Domus intro (gray test, 30/12/2026): `Desktop\godot-teste\domus-intro\godot\`, main scene
+    `res://intro.tscn`, steps in "Domus intro" below.
+
+  If the folder is missing (a web or Android session), stop and say so.
 - **Godot:** `Desktop\godot-teste\programa\Godot_v4.7.2-stable_win64_console.exe`. Use the console build, because it
   prints to the terminal.
 - **Not during a render.** If a Blender render is running (`blender.exe` busy, or `cidade-x\renders\final\*.log`
@@ -42,6 +46,19 @@ Run everything from the project folder.
 5. **Console noise.** Ignore `wasapi` and other audio-driver lines. Report every other `WARNING`.
 6. **Screenshots.** Look at them at actual size, and crop close-ups for details. Save the crops in the session's
    scratchpad, never in the project.
+
+## Domus intro
+Run from `domus-intro\godot\`. Steps 1 (import), 5 (console noise) and 6 (screenshots) are the same. Then:
+- `--roteiro` (headless works): every beat's ids against the mission file, the layout and the crew clips. Expect
+  `ROTEIRO: ok` and exit code 0. `warning` lines are not failures, but list them.
+- `--foto=<scratch>/t.png`: one shot per beat plus `t_fim.png`, then a `FOTO:` line with fps, draw calls and video
+  memory. Expect 55 fps or more, 500 draw calls or fewer, and under 3 GB. In the shots, check:
+  - the text panel never covers the middle of the room;
+  - walls on the camera's side are cut low;
+  - the stand-ins sit on their seats, not inside the chairs.
+- `--giro=<scratch>/g`: 9 shots of the loop framing while the camera turns. The room reads from all four sides.
+- The web loop: recording it is tech-artist's job. If `domus-intro\video\` holds a loop, `tools\encode_loop.py`
+  should have printed `LOOP: ok` with its size, length and seam.
 
 ## Report
 1. One line: pass or fail, with fps and draw calls.
