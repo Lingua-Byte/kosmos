@@ -17,7 +17,7 @@ O autor trabalha por duas contas: no PC (pasta local) e no Android (Claude Code 
 - A frase universal (o que o fenômeno "diz" nas telas), revista pelo autor, com as cortadas e as guardadas para depois: `FRASES.md`.
 - Como escrever (técnicas de Fallout, TES e Resident Evil; o que soa como IA): `GUIA_ESCRITA.md`. O agente `editor-de-texto` segue esse guia.
 - **Escrever como gente (pesquisa de 06/11/2026):** a seção 6 do `GUIA_ESCRITA.md` traz 26 regras. Elas saíram de roteiros (Alien, Sunshine, Interestelar), de artigos científicos sobre texto de IA e de uma análise sintática comparada com português escrito por gente. Valem para todo texto do jogo e também para as respostas ao autor. Medidor: `node ferramentas/medir_texto.js <id>`. Ao chamar o `editor-de-texto`, rode o medidor antes e mande os números junto. Livros e PDFs de referência do autor ficam em `referencias/`, só no PC, porque o repositório é público e o git ignora a pasta.
-- **Agentes e skills** (`.claude/agents/`, `.claude/skills/`): `editor-de-texto`, `guardiao-da-lore`, `designer-de-mecanicas` (números, simulação e equilíbrio das regras), `linguista` (as três línguas: palavras, frases do Decifrar, traduções e regras), `testador`; skills `nova-missao-x`, `novo-npc`, `lore-nova`, `prompt-de-arte` (prompts de imagem e vídeo no estilo de cada eixo). Antes de enviar mudança em missão, rodar `node ferramentas/testar.js` (o robô `.github/workflows/testes.yml` roda a cada envio).
+- **Agentes e skills** (`.claude/agents/`, `.claude/skills/`): `editor-de-texto`, `guardiao-da-lore`, `designer-de-mecanicas` (números, simulação e equilíbrio das regras), `linguista` (as três línguas: palavras, frases do Decifrar, traduções e regras), `testador`; para o 3D, só no PC, `game-architect`, `asset-pipeline`, `tech-artist`, `level-designer` e `godot-qa` (seção "KOSMOS 3D: how we build"); skills `nova-missao-x`, `novo-npc`, `lore-nova`, `prompt-de-arte` (prompts de imagem e vídeo no estilo de cada eixo). Antes de enviar mudança em missão, rodar `node ferramentas/testar.js` (o robô `.github/workflows/testes.yml` roda a cada envio).
 - Mecânicas (o que existe, propostas e o que o autor decidiu): `MECANICAS.md`.
 - Índice de continuidade (o que o jogador já viu: NPCs, datas, horários, nomes): `LORE_CONTINUIDADE.md`, gerado por `node ferramentas/continuidade.js` (não editar à mão; o guardião da lore regrava).
 - Blender ligado ao Claude (só no PC): `ferramentas/BLENDER.md`.
@@ -74,3 +74,28 @@ O autor trabalha por duas contas: no PC (pasta local) e no Android (Claude Code 
 - **KOSMOS 3D (em estudo, 10/11/2026):** o autor quer pensar numa versão 3D. **Câmera isométrica (decidido)**, no jeito de Fallout 1 e 2 e Neverwinter Nights: o 3D é o palco; texto, Decifrar e diálogos seguem em painéis. O teste técnico (sala no Godot, personagem com esqueleto e animação) fica fora do repositório, em `Desktop\godot-teste`, só no PC. **Primeira cena em 3D: a intro na Domus, com os astronautas dentro da nave (decidido)**, antes do Prólogo no X. Hoje essa intro é só um vídeo (`js/cinematica.js`); o que acontece nela ainda é lore a fazer com o autor (o `LUGARES.md` é rascunho). Próximas decisões, uma por vez: o que acontece na intro e o estilo de cada eixo (o motor é o Godot, decidido em 23/12/2026).
 - **Cidade do X em 3D (decidido em 23/12/2026):** Port Halden montada no Blender a partir da foto da rua chuvosa de céu verde. Primeiro vira vídeo: um loop de 6 s para o palco e uma apresentação de ~20 s, com o rapaz do guarda-chuva andando. Depois fica jogável no **Godot 4.7**. A primeira rua é no **Centro, com a Atlantic Tower no fim** (o visual da torre é provisório). O projeto fica fora do repositório, em `Desktop\godot-teste\cidade-x`, só no PC. Assets grátis e **sem cadastro**: CC0 da Quaternius e da Kenney, texturas do Poly Haven (nada da coleção Hidden Alley) e o que o autor baixar do Max Hay. O método é o do artifact "Claude Blender Workflow": nada modelado do zero, teste a cada etapa, checagem de segurança, tempo de render avisado antes. A cena não mostra datas, porque o ano de Port Halden (2072) ainda é só "para considerar".
 - Não procurar arquivos do autor pelo disco sem pedir.
+
+## KOSMOS 3D: how we build (30/12/2026)
+The web game stays the main format, and the 3D track expands it. Story, missions, places and NPCs keep living in the
+web files. A 3D scene uses them by id and never keeps its own copy. The 3D projects are outside the repo, on the PC
+only (`Desktop\godot-teste`).
+- **Agents (`.claude/agents/`), one at a time:**
+  - `game-architect` plans each new 3D system, keeps the 3D reading the web data and reviews Godot code.
+  - `asset-pipeline` finds free assets with no sign-up, audits every download (security and license) and moves
+    assets from Blender to Godot. It never downloads on its own: the author approves each download.
+  - `tech-artist` handles shaders, light, rain, fog, renders, and fps and VRAM on the GTX 1650. It states the render
+    time and waits for the author's OK.
+  - `level-designer` lays out walkable places from the existing places and missions, readable from all four camera
+    sides.
+  - `godot-qa` imports the project, runs the scripted tests and checks screenshots, fps and draw calls. It reports
+    and never fixes.
+- **The older agents keep their jobs in 3D:** `guardiao-da-lore` for lore, `designer-de-mecanicas` for numbers,
+  `editor-de-texto` and `linguista` for signs and on-screen text.
+- **Order for a new 3D piece:**
+  1. `level-designer` plans it;
+  2. `asset-pipeline` brings the pieces;
+  3. the piece is built;
+  4. `tech-artist` sets the look;
+  5. `godot-qa` tests it.
+
+  The author approves the plan and every final render.
