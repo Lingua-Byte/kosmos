@@ -81,14 +81,18 @@ web files. A 3D scene uses them by id and never keeps its own copy. The 3D proje
 only (`Desktop\godot-teste`).
 - **Agents (`.claude/agents/`), one at a time:**
   - `game-architect` plans each new 3D system, keeps the 3D reading the web data and reviews Godot code.
-  - `asset-pipeline` finds free assets with no sign-up, audits every download (security and license) and moves
-    assets from Blender to Godot. It never downloads on its own: the author approves each download.
+  - `asset-pipeline` finds and downloads free assets with no sign-up, audits every download (security and
+    license) and moves assets from Blender to Godot.
   - `tech-artist` handles shaders, light, rain, fog, renders, and fps and VRAM on the GTX 1650. It states the render
     time and waits for the author's OK.
   - `level-designer` lays out walkable places from the existing places and missions, readable from all four camera
     sides.
   - `godot-qa` imports the project, runs the scripted tests and checks screenshots, fps and draw calls. It reports
     and never fixes.
+- **Downloads and tutorials (decided 30/12/2026):** anything free that makes the game look good and play well can be
+  downloaded without asking each time, from trusted sources and with the security audit. Nothing the author has to
+  buy or pay for, and no sign-up. YouTube tutorials (making games with Claude, Godot, Blender) are welcome when a step
+  needs them.
 - **The older agents keep their jobs in 3D:** `guardiao-da-lore` for lore, `designer-de-mecanicas` for numbers,
   `editor-de-texto` and `linguista` for signs and on-screen text.
 - **Order for a new 3D piece:**

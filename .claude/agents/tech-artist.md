@@ -41,7 +41,9 @@ programmer, so write in plain words.
   volumetric light.
 
 ## Method
-1. Start from the reference: the photo, or the frame the author approved.
+1. Start from the reference: the photo, or the frame the author approved. If the technique is new to the project,
+   look first at the Godot docs or a free tutorial (a YouTube video's transcript is enough). Use the idea and never
+   copy the content.
 2. Make one change at a time.
 3. Take before and after screenshots from the same camera:
    - `godot --path . -- --foto=<png>`;
