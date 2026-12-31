@@ -53,9 +53,10 @@ Run from `domus-intro\godot\`. Steps 1 (import), 5 (console noise) and 6 (screen
   walk file (`timeline/walk_*.json`): its ids, its texts, and that the player can walk from the start to every point
   and gets that point's prompt there. Expect `ROTEIRO: ok` and exit code 0. `warning` lines are not failures, but
   list them.
-- `--jogar=<scratch>/j.png` (needs a window, not `--headless`; about 30 s): a bot plays the whole intro, the watched
+- `--jogar=<scratch>/j.png` (needs a window, not `--headless`; about 40 s): a bot plays the whole intro, the watched
   beats and then the walk. It presses Continue, holds S once, clicks the first person, walks up to the others and
-  presses E, and walks into the zone. Expect `JOGAR: ok`, exit code 0, 55 fps or more and every walk point used.
+  presses E, and walks into the zone. After each talk it checks that the person turns back the way their spot faces
+  (a `faces N degrees off` line). Expect `JOGAR: ok`, exit code 0, 55 fps or more and every walk point used.
   It saves one shot per text (`j_<point>.png`), one per prompt (`j_perto-<point>.png`) and `j_fim.png`; on a
   failure, `j_falha.png`. In the shots, check:
   - the player (the amber ring) can be told apart from the crew;
@@ -65,8 +66,12 @@ Run from `domus-intro\godot\`. Steps 1 (import), 5 (console noise) and 6 (screen
   memory. Expect 55 fps or more, 500 draw calls or fewer, and under 3 GB. In the shots, check:
   - the text panel never covers the middle of the room;
   - walls on the camera's side are cut low;
-  - the stand-ins sit on their seats, not inside the chairs.
-- `--giro=<scratch>/g`: 9 shots of the loop framing while the camera turns. The room reads from all four sides.
+  - the stand-ins sit on their seats, not inside the chairs (the pilot too).
+- `--giro=<scratch>/g`: 9 shots of the first loop's framing while the camera turns. The room reads from all four
+  sides. Add `--spot=<name>` after the `--` to turn around a layout spot instead, with the crew where the walk puts
+  them. On the deck (`sets/layout_conves.json`), turn around `inicio` (the cabin), `ajoelhado_corredor` (the
+  corridor), `balcao` (the mess), `assento_3` (the control room) and `em_pe_janela` (the lookout), and check
+  `DECK_PLAN.md` section 5: what each camera side should show.
 - The web loop: recording it is tech-artist's job. If `domus-intro\video\` holds a loop, `tools\encode_loop.py`
   should have printed `LOOP: ok` with its size, length and seam.
 
