@@ -76,9 +76,17 @@ O autor trabalha por duas contas: no PC (pasta local) e no Android (Claude Code 
 - Não procurar arquivos do autor pelo disco sem pedir.
 
 ## KOSMOS 3D: how we build (30/12/2026)
-The web game stays the main format, and the 3D track expands it. Story, missions, places and NPCs keep living in the
-web files. A 3D scene uses them by id and never keeps its own copy. The 3D projects are outside the repo, on the PC
-only (`Desktop\godot-teste`).
+**The full game is made in 3D (decided 31/12/2026).** The author asked for it: "Now we need to develop a full game on
+this. Mechanics, plot, graphics, etc." Story, missions, places and NPCs keep living in the web files and the Criador. A
+3D scene uses them by id and never keeps its own copy. The 3D projects are outside the repo, on the PC only
+(`Desktop\godot-teste`).
+- **The path (approved 31/12/2026):**
+  1. a first complete stretch in gray: the Domus intro, then the Prologue X in Port Halden, with the core systems
+     working;
+  2. the look for that stretch, chosen with the author;
+  3. then mission by mission: X, then Y, then Z and the Lime.
+
+  The plot is decided along the way, one question at a time, when a mission needs it.
 - **Agents (`.claude/agents/`), one at a time:**
   - `game-architect` plans each new 3D system, keeps the 3D reading the web data and reviews Godot code.
   - `asset-pipeline` finds and downloads free assets with no sign-up, audits every download (security and
