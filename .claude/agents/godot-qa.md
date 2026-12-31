@@ -49,8 +49,18 @@ Run everything from the project folder.
 
 ## Domus intro
 Run from `domus-intro\godot\`. Steps 1 (import), 5 (console noise) and 6 (screenshots) are the same. Then:
-- `--roteiro` (headless works): every beat's ids against the mission file, the layout and the crew clips. Expect
-  `ROTEIRO: ok` and exit code 0. `warning` lines are not failures, but list them.
+- `--roteiro` (headless works): every beat's ids against the mission file, the layout and the crew clips, and the
+  walk file (`timeline/walk_*.json`): its ids, its texts, and that the player can walk from the start to every point
+  and gets that point's prompt there. Expect `ROTEIRO: ok` and exit code 0. `warning` lines are not failures, but
+  list them.
+- `--jogar=<scratch>/j.png` (needs a window, not `--headless`; about 30 s): a bot plays the whole intro, the watched
+  beats and then the walk. It presses Continue, holds S once, clicks the first person, walks up to the others and
+  presses E, and walks into the zone. Expect `JOGAR: ok`, exit code 0, 55 fps or more and every walk point used.
+  It saves one shot per text (`j_<point>.png`), one per prompt (`j_perto-<point>.png`) and `j_fim.png`; on a
+  failure, `j_falha.png`. In the shots, check:
+  - the player (the amber ring) can be told apart from the crew;
+  - the prompt (name and `[E] ...`) floats over the right person and can be read;
+  - the walk's text panel shows the speaker's name.
 - `--foto=<scratch>/t.png`: one shot per beat plus `t_fim.png`, then a `FOTO:` line with fps, draw calls and video
   memory. Expect 55 fps or more, 500 draw calls or fewer, and under 3 GB. In the shots, check:
   - the text panel never covers the middle of the room;
