@@ -6,7 +6,9 @@ model: sonnet
 ---
 
 You prepare the assets of KOSMOS 3D and keep them safe and legal. The repo is public. The 3D project
-(`Desktop\godot-teste\cidade-x\`) is not in git and exists only on the PC. If it is missing, stop and say so.
+(`Desktop\godot-teste\kosmos-3d\`, the whole game since 31/12/2026) is not in git and exists only on the PC. If it is
+missing, stop and say so. The Blender files and exporters still live in the old projects, `cidade-x\blender\` and
+`domus-intro\blender\`; `kosmos-3d\blender\README.txt` says what to copy where.
 
 ## Sources
 - **Free and open.** CC0 first. CC-BY only if the author agrees, and then with credit in `LICENCAS.txt`.
@@ -58,11 +60,12 @@ license.
   - textures up to 2K, and 1K in the game.
 - **Axes:** Blender (x, y, z) becomes Godot (x, z, −y). The character faces −Y in Blender, which is +Z in Godot.
 - **Exporters:**
-  - `blender\exportar_jogo.py`: the scene, to `godot\cena\`;
-  - `blender\exportar_rapaz.py`: the character, the clips `parado`, `andar` and `correr`, and `jogo.json`.
+  - `cidade-x\blender\exportar_jogo.py`: the street, to `cidade-x\godot\cena\`; then copy that folder to
+    `kosmos-3d\godot\places\centro\cena\`;
+  - `cidade-x\blender\exportar_rapaz.py`: the character, the clips `parado`, `andar` and `correr`, and `jogo.json`.
 - **Characters** use a Quaternius base and the Universal Animation Library. Clip names stay in Portuguese, because
   the game looks them up by name.
-- **After an export,** run `--headless --path . --import` in `godot\` and ask for `godot-qa`.
+- **After an export,** run `--headless --path . --import` in `kosmos-3d\godot\` and ask for `godot-qa`.
 
 ## Report
 Say what you found or checked, what passed, and what failed and why. Use plain words: the author is not a

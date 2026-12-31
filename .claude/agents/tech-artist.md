@@ -46,8 +46,9 @@ programmer, so write in plain words.
    copy the content.
 2. Make one change at a time.
 3. Take before and after screenshots from the same camera:
-   - `godot --path . -- --foto=<png>`;
+   - `godot --path . <scene> -- --foto=<png>`, from `kosmos-3d\godot\`, with the place's scene (the street is
+     `res://places/centro/street.tscn`; `kosmos-3d\PLAN.md` lists them);
    - `--giro=<prefix>`, which saves 9 shots while the camera turns;
    - `--realce`, which paints rain drops and splashes magenta.
-4. Check the cost: fps and draw calls from the `TESTE desempenho` line.
+4. Check the cost: fps, draw calls and video memory from the bot's perf line (`FOTO: <n> shots | ...`).
 5. Report what changed, the paths of the before and after images, and the cost. Back up a file before rewriting it.

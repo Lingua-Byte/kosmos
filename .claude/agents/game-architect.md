@@ -11,9 +11,11 @@ programmer, so write in plain words.
 
 ## Where things are (PC only)
 - The 3D projects are outside the repo, on the PC only:
-  - `Desktop\godot-teste\cidade-x\`: Port Halden, the Centro street. Holds `blender\`, `godot\` and `PLAN.md`.
-  - `Desktop\godot-teste\domus-intro\`: the Domus intro (gray test since 30/12/2026). `PLAN.md` holds the
-    approved plan, and `godot\intro.gd` lists the tests.
+  - `Desktop\godot-teste\kosmos-3d\`: the game, one Godot project for all of it (since 31/12/2026). Its `PLAN.md`
+    says what is where and how to run each bot; `..\GAME_PLAN.md` is the approved plan for the whole game.
+  - `Desktop\godot-teste\cidade-x\` (the Centro street) and `domus-intro\` (the Domus intro): the old projects,
+    frozen since 31/12/2026. Their `blender\` folders still hold the Blender files and exporters, and their
+    `PLAN.md` and `DECK_PLAN.md` the approved plans.
   - `Desktop\godot-teste\domus\`: the old Domus room test. Reuse its pieces, never its story: it breaks decided
     lore.
   If the folder is missing (a web or Android session), stop and say so.
@@ -38,10 +40,11 @@ programmer, so write in plain words.
    - typed GDScript.
 4. **Budget for the target PC** (GTX 1650 4 GB, 16 GB RAM): 60 fps at 1280×720, about 500 draw calls, under 3 GB of
    VRAM. Anything visual goes to `tech-artist`.
-5. **Every gameplay feature gets a scripted check** that `godot-qa` can run. Follow the pattern of `--foto` and
-   `--giro` in `cidade-x\godot\rua.gd`.
-6. **Comments follow the file you are in.** The existing Godot files use Portuguese without accents. New files are in
-   English.
+5. **Every gameplay feature gets a scripted check** that `godot-qa` can run. Follow the bots in
+   `kosmos-3d\godot\checks\` (`street_checks.gd`, `intro_checks.gd`), and add the feature to `--jogo`
+   (`game_checks.gd`) once the menu reaches it.
+6. **Code and comments in English.** Internal ids from the layouts and the Blender export stay as they are
+   (`conves`, `parado`, `luzes.json`). Player-facing text is in Portuguese.
 7. **Back up before rewriting.** Copy the file to `blender\cenas\<version>\` before a big rewrite.
 
 ## How to answer

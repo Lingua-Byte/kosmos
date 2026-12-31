@@ -9,48 +9,63 @@ You test the Godot builds of KOSMOS 3D. You **don't fix anything**: you find, re
 session fixes. The web game has its own tester, `testador`.
 
 ## Where
-- **Projects:**
-  - the street: `Desktop\godot-teste\cidade-x\godot\`, main scene `res://rua.tscn`, steps below;
-  - the Domus intro (gray test, 30/12/2026): `Desktop\godot-teste\domus-intro\godot\`, main scene
-    `res://intro.tscn`, steps in "Domus intro" below.
+- **The game:** `Desktop\godot-teste\kosmos-3d\godot\`, one Godot project for the whole game (since 31/12/2026).
+  Its main scene, `res://game.tscn`, goes menu → Domus intro → end card. `kosmos-3d\PLAN.md` lists every bot. Run a
+  part alone by naming its scene before the `--`:
+  - the Domus intro (gray test): `res://modes/intro/intro.tscn`, steps in "Domus intro" below;
+  - the Port Halden street: `res://places/centro/street.tscn`, steps in "The street" below.
 
-  If the folder is missing (a web or Android session), stop and say so.
+  If the folder is missing (a web or Android session), stop and say so. The old projects, `cidade-x\` and
+  `domus-intro\`, are frozen: test them only when asked.
 - **Godot:** `Desktop\godot-teste\programa\Godot_v4.7.2-stable_win64_console.exe`. Use the console build, because it
   prints to the terminal.
 - **Not during a render.** If a Blender render is running (`blender.exe` busy, or `cidade-x\renders\final\*.log`
   still growing), say so and stop.
 
 ## Steps
-Run everything from the project folder.
+Run everything from `kosmos-3d\godot\`. Each bot prints lines that start with its name (`JOGO`, `JOGAR`, `FOTO`,
+`GIRO`, `ROTEIRO`). A failure says `FAIL`, and the exit code is 1. The perf line reads
+`<NAME>: <n> shots | <fps> fps, <n> draw calls, <n> MB video memory, <GPU>`.
 1. **Import.** Run `<godot> --headless --path . --import`. Any `ERROR`, `SCRIPT ERROR` or `SHADER ERROR` line is a
    failure.
-2. **Scripted run.** Run `<godot> --path . -- --foto=<scratch>/t.png`. The script:
-   - clicks the ground;
-   - presses W;
-   - runs with Shift+S;
-   - walks into a building;
-   - prints `TESTE ...` lines and saves `t.png`, `t_correr.png` and `t_predio.png`.
-
-   Expect:
-   - `no chao: true` on every line;
-   - the Shift+S line with clip `correr` and about 6 m in 1.5 s;
-   - the building line stopping short of its target, because the wall blocks;
-   - `TESTE desempenho` at 55 fps or more, with 500 draw calls or fewer, when nothing else is running.
-3. **Camera turn.** Run `<godot> --path . -- --giro=<scratch>/g`. It saves 9 screenshots while the camera turns (Q).
-   Look at all of them:
-   - buildings are solid;
-   - no windows or buildings show through other buildings;
-   - the character is visible, or shown as an amber silhouette.
-4. **Rain hits.** Run step 2 again with `--realce`. Drops and splashes turn magenta. Splashes must sit on surfaces
-   (ground, roofs, the umbrella), never in the air.
-5. **Console noise.** Ignore `wasapi` and other audio-driver lines. Report every other `WARNING`.
-6. **Screenshots.** Look at them at actual size, and crop close-ups for details. Save the crops in the session's
+2. **The whole game.** Run `<godot> --path . -- --jogo=<scratch>/jogo.png` (needs a window; about 45 s). It clicks
+   Novo jogo, lets the intro's `--jogar` bot play the intro, presses Space on the final text, checks the end card and
+   clicks back to the menu. Expect `JOGO: ok` and exit code 0. In `jogo_menu.png` and `jogo_fim.png`, check:
+   - plain gray, with the text and buttons in the middle of the window;
+   - Continuar and Carregar jogo show as off;
+   - the text is in Portuguese and can be read.
+3. **The street** and **the Domus intro:** see their sections below.
+4. **Console noise.** Ignore `wasapi` and other audio-driver lines. Report every other `WARNING`.
+5. **Screenshots.** Look at them at actual size, and crop close-ups for details. Save the crops in the session's
    scratchpad, never in the project.
 
+## The street
+With `res://places/centro/street.tscn` before the `--`:
+- `--foto=<scratch>/t.png`. The script:
+  - clicks the ground;
+  - presses W;
+  - runs with Shift+S;
+  - walks into a building;
+  - prints `FOTO:` lines and saves `t.png`, `t_correr.png` and `t_predio.png`.
+
+  Expect:
+  - `on the floor: true` on every step line;
+  - the Shift+S line with clip `correr` and about 6 m in 1.5 s;
+  - the building line stopping short of its target, because the wall blocks;
+  - the perf line at 55 fps or more, with 500 draw calls or fewer, when nothing else is running;
+  - `FOTO: ok` and exit code 0.
+- **Camera turn:** `--giro=<scratch>/g` saves 9 screenshots while the camera turns (Q). Its fps counts only the
+  frames between shots, because saving a shot stalls the frame. Look at all of them:
+  - buildings are solid;
+  - no windows or buildings show through other buildings;
+  - the character is visible, or shown as an amber silhouette.
+- **Rain hits:** `--foto` again with `--realce`. Drops and splashes turn magenta. Splashes must sit on surfaces
+  (ground, roofs, the umbrella), never in the air.
+
 ## Domus intro
-Run from `domus-intro\godot\`. Steps 1 (import), 5 (console noise) and 6 (screenshots) are the same. Then:
+With `res://modes/intro/intro.tscn` before the `--`:
 - `--roteiro` (headless works): every beat's ids against the mission file, the layout and the crew clips, and the
-  walk file (`timeline/walk_*.json`): its ids, its texts, and that the player can walk from the start to every point
+  walk file (`places/domus/walk_*.json`): its ids, its texts, and that the player can walk from the start to every point
   and gets that point's prompt there. Expect `ROTEIRO: ok` and exit code 0. `warning` lines are not failures, but
   list them.
 - `--jogar=<scratch>/j.png` (needs a window, not `--headless`; about 40 s): a bot plays the whole intro, the watched
@@ -69,10 +84,10 @@ Run from `domus-intro\godot\`. Steps 1 (import), 5 (console noise) and 6 (screen
   - the stand-ins sit on their seats, not inside the chairs (the pilot too).
 - `--giro=<scratch>/g`: 9 shots of the first loop's framing while the camera turns. The room reads from all four
   sides. Add `--spot=<name>` after the `--` to turn around a layout spot instead, with the crew where the walk puts
-  them. On the deck (`sets/layout_conves.json`), turn around `inicio` (the cabin), `ajoelhado_corredor` (the
+  them. On the deck (`places/domus/layout_conves.json`), turn around `inicio` (the cabin), `ajoelhado_corredor` (the
   corridor), `balcao` (the mess), `assento_3` (the control room) and `em_pe_janela` (the lookout), and check
-  `DECK_PLAN.md` section 5: what each camera side should show.
-- The web loop: recording it is tech-artist's job. If `domus-intro\video\` holds a loop, `tools\encode_loop.py`
+  `domus-intro\DECK_PLAN.md` section 5: what each camera side should show.
+- The web loop: recording it is tech-artist's job. If `kosmos-3d\video\` holds a loop, `tools\encode_loop.py`
   should have printed `LOOP: ok` with its size, length and seam.
 
 ## Report
