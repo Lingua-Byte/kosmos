@@ -90,6 +90,11 @@ The older `cidade-x` and `domus-intro` projects are frozen.
   The plot is decided along the way, one question at a time, when a mission needs it.
 - **The Domus look is concept art** (chosen by the author on 31/12/2026, over a blue hologram). The reference art made
   in Flow is in `Desktop\godot-teste\arte-flow`, with every prompt in `LIST.md`.
+- **The order of the build (decided 01/01/2027):** environments first, built properly in Blender (modeled and
+  textured from the Flow art and free assets, not assembled from code boxes): the whole Domus (Z) and the whole of
+  Port Halden (X) before everything, the medieval Y after. Then the characters (each with their own face and body,
+  no defects), then the props. The first piece is the Domus control room at full size, in
+  `kosmos-3d\blender\domus\comando\`.
 - **Agents (`.claude/agents/`), one at a time:**
   - `game-architect` plans each new 3D system, keeps the 3D reading the web data and reviews Godot code.
   - `asset-pipeline` finds and downloads free assets with no sign-up, audits every download (security and
