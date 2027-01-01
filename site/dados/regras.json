@@ -1,0 +1,8334 @@
+{
+ "_sobre": "Gerado por ferramentas/arbitro.js a partir do código do site. Não edite à mão: mude o código e rode node ferramentas/arbitro.js.",
+ "data.js": {
+  "MUSICA": {
+   "contextos": {
+    "inicio": [
+     "iDGU-Zyhjgk",
+     "8-UdX0PTP5I",
+     "oTNV3q1HU7Q",
+     "pXMgPbMYIA8",
+     "RVfGFmBFgoc",
+     "taBM9cRUxog",
+     "gjFDkcEaKFw",
+     "YdaWQBkUfrY",
+     "s5oSscNIyIs"
+    ],
+    "x": [
+     "lQpf8pW2YOw"
+    ],
+    "y": [
+     "nm2pykKggjE",
+     "3AXn5Qlbvqw",
+     "ADDluJUpEso"
+    ],
+    "z": [
+     "fpl80fEhdts",
+     "W3p_xIL75uk",
+     "lQpf8pW2YOw"
+    ]
+   },
+   "desbloqueiaInicio": [
+    "lQpf8pW2YOw"
+   ]
+  },
+  "EIXOS": {
+   "x": {
+    "id": "x",
+    "nome": "Eixo X",
+    "mundo": "Urbano",
+    "glifo": "∃",
+    "lema": "A população começa lentamente a perder individualidade.",
+    "descricao": "Horror de sobrevivência urbano: a cidade enlouquece numa noite. Comida, abrigo, gente para proteger e Riscadores nas ruas. A presença da Entidade gera radiação anômala, surtos e interferências elétricas.",
+    "papelRotulo": "Profissão",
+    "papeis": {
+     "tank": {
+      "nome": "Agente de Campo / Segurança",
+      "desc": "Linha de frente nas zonas de surto. Contém, protege, resiste."
+     },
+     "healer": {
+      "nome": "Psiquiatra",
+      "desc": "Trata mentes em colapso. Entende os Ecoados melhor que ninguém."
+     },
+     "support": {
+      "nome": "Especialista em Radiação / Epidemiologista",
+      "desc": "Mede, mapeia e prevê os picos de radiação anômala."
+     }
+    },
+    "atributos": {
+     "corpo": {
+      "nome": "Força",
+      "desc": "força física"
+     },
+     "mente": {
+      "nome": "Mente",
+      "desc": "resistência aos efeitos da radiação"
+     },
+     "essencia": {
+      "nome": "Espírito",
+      "desc": "baixo tende a Ecoado, alto tende a Desperto"
+     }
+    },
+    "exposicao": {
+     "nome": "Nível de Radiação",
+     "desc": "Tendência a tornar-se Ecoado ou Desperto.",
+     "limite": null,
+     "efeitos": "Quanto maior, mais perto de tornar-se Ecoado (ou Desperto, se o Espírito for alto)."
+    },
+    "extra": null,
+    "afetados": "Ecoados / Despertos"
+   },
+   "y": {
+    "id": "y",
+    "nome": "Eixo Y",
+    "mundo": "Medieval",
+    "glifo": "ᛉ",
+    "lema": "Muitos acreditam que a Tabula sempre esteve ali.",
+    "descricao": "Fantasia sombria e investigação rúnica. O fenômeno aparece nas runas que eles leem.",
+    "papelRotulo": "Classe",
+    "papeis": {
+     "tank": {
+      "nome": "Cavaleiro",
+      "desc": "Aço, juramento e a muralha entre o povo e o desconhecido."
+     },
+     "healer": {
+      "nome": "Paladino",
+      "desc": "Cura, protege e conjura. Fé e lâmina na mesma mão."
+     },
+     "support": {
+      "nome": "Oráculo Rúnico",
+      "desc": "Lê e traça runas. Treinado no Mosteiro de Yudur."
+     }
+    },
+    "atributos": {
+     "corpo": {
+      "nome": "Corpo",
+      "desc": "força física"
+     },
+     "mente": {
+      "nome": "Mente",
+      "desc": "leitura de runas / resistência ao efeito das runas"
+     },
+     "essencia": {
+      "nome": "Mana",
+      "desc": "poderes mágicos / resistência a tornar-se Runático"
+     }
+    },
+    "exposicao": {
+     "nome": "Influência de Runa",
+     "desc": "Quanto maior, mais próximo de um Runático.",
+     "limite": 15,
+     "efeitos": "Acima de 15: falar sozinho, escrever runas aleatórias. No máximo: Runático completo."
+    },
+    "extra": {
+     "tipo": "runas",
+     "nome": "Runas Conhecidas"
+    },
+    "afetados": "Runáticos"
+   },
+   "z": {
+    "id": "z",
+    "nome": "Eixo Z",
+    "mundo": "Espacial",
+    "glifo": "◉",
+    "lema": "A estrela responde à observação.",
+    "descricao": "Horror cósmico e exploração espacial. A humanidade detecta uma estrela anômala que aprende e altera a realidade local.",
+    "papelRotulo": "Profissão",
+    "papeis": {
+     "tank": {
+      "nome": "Oficial de Segurança",
+      "desc": "Protege a tripulação do que vem de fora — e de dentro."
+     },
+     "healer": {
+      "nome": "Médico da Equipe",
+      "desc": "Mantém corpos e mentes funcionando longe de casa."
+     },
+     "support": {
+      "nome": "Analista de Dados Estelares",
+      "desc": "Traduz os padrões da estrela em algo que humanos entendam."
+     }
+    },
+    "atributos": {
+     "corpo": {
+      "nome": "Físico",
+      "desc": "força física"
+     },
+     "mente": {
+      "nome": "Mente",
+      "desc": "leitura de dados"
+     },
+     "essencia": {
+      "nome": "Sintonia",
+      "desc": "resistência ao Campo Estelar"
+     }
+    },
+    "exposicao": {
+     "nome": "Sintonia Quântica",
+     "desc": "Quanto maior, mais Integração.",
+     "limite": 20,
+     "efeitos": "Acima de 20: reflexividade, andar lento, excesso de lucidez, sensação de “chegou minha hora”. No máximo: Integração — fim de jogo."
+    },
+    "extra": null,
+    "afetados": "Interfaces"
+   }
+  },
+  "ORDEM_EIXOS": [
+   "x",
+   "y",
+   "z"
+  ],
+  "PAPEIS": {
+   "tank": "Tank",
+   "healer": "Healer",
+   "support": "Support"
+  },
+  "REGRAS": {
+   "pontosIniciais": 4,
+   "atributoMax": 10,
+   "exposicaoMax": 39,
+   "ressonanciaMax": 30,
+   "ressonanciaTeto": 29,
+   "convergenciaMinDados": 2,
+   "alivioDormirPorMissao": 1,
+   "calmantePorMissao": 2,
+   "tracosMin": 2,
+   "tracosMax": 3,
+   "habilidades": 3
+  },
+  "DADOS": {
+   "faces": 6,
+   "sucessoMin": 5,
+   "sinal": 1,
+   "dadosExtras": 1,
+   "dificuldades": {
+    "1": "Normal",
+    "2": "Difícil",
+    "3": "Extremo"
+   },
+   "historico": 30
+  },
+  "CONVERGENCIA": {
+   "atributo": "essencia",
+   "tags": [
+    "convergencia"
+   ],
+   "dificuldade": 1,
+   "intensidades": {
+    "1": "Leve",
+    "2": "Intensa",
+    "3": "Avassaladora"
+   }
+  },
+  "LIMITES": {
+   "pontosHabilidade": 3,
+   "cargaBase": 3
+  },
+  "HABILIDADES": [
+   {
+    "chave": "conducao",
+    "custo": 1,
+    "usos": {
+     "cena": 1
+    },
+    "tags": [
+     "fuga"
+    ],
+    "dados": 2,
+    "efeito": "+2 dados para fugir, perseguir ou manobrar.",
+    "pistas": [
+     "motorista",
+     "piloto",
+     "taxista",
+     "caminhoneir",
+     "uber",
+     "carro",
+     "dirig",
+     "corrida",
+     "entregador",
+     "motoboy",
+     "cavalari"
+    ],
+    "nomes": {
+     "x": "Direção Defensiva",
+     "y": "Montaria",
+     "z": "Pilotagem"
+    }
+   },
+   {
+    "chave": "combate",
+    "custo": 2,
+    "usos": {
+     "cena": 1
+    },
+    "tags": [
+     "combate",
+     "proteger"
+    ],
+    "dados": 2,
+    "efeito": "+2 dados para lutar ou proteger alguém.",
+    "pistas": [
+     "policial",
+     "soldado",
+     "militar",
+     "seguranca",
+     "lutador",
+     "boxe",
+     "guarda",
+     "cavaleiro",
+     "mercenari",
+     "marciais",
+     "vigilante"
+    ],
+    "nomes": {
+     "x": "Defesa Pessoal",
+     "y": "Esgrima",
+     "z": "Combate em Gravidade Zero"
+    }
+   },
+   {
+    "chave": "vigor",
+    "custo": 1,
+    "usos": "passiva",
+    "tags": [
+     "forca",
+     "fuga",
+     "combate"
+    ],
+    "dados": 1,
+    "efeito": "+1 dado sempre que o corpo é exigido (forçar, fugir, lutar).",
+    "pistas": [
+     "atleta",
+     "esport",
+     "bombeir",
+     "academia",
+     "operari",
+     "pedreir",
+     "corredor",
+     "ferreir",
+     "estivador",
+     "fazendeir"
+    ],
+    "nomes": {
+     "x": "Condicionamento Físico",
+     "y": "Resistência de Batalha",
+     "z": "Treino de Adaptação"
+    }
+   },
+   {
+    "chave": "investigacao",
+    "custo": 1,
+    "usos": {
+     "cena": 1
+    },
+    "tags": [
+     "investigar"
+    ],
+    "dados": 2,
+    "efeito": "+2 dados para procurar pistas.",
+    "pistas": [
+     "detetive",
+     "jornalista",
+     "investig",
+     "pesquisador",
+     "cientista",
+     "estudante",
+     "professor",
+     "analista",
+     "bibliotecari",
+     "reporter"
+    ],
+    "nomes": {
+     "x": "Investigação",
+     "y": "Erudição",
+     "z": "Análise de Padrões"
+    }
+   },
+   {
+    "chave": "simbolos",
+    "custo": 2,
+    "usos": {
+     "cena": 1
+    },
+    "tags": [
+     "simbolos"
+    ],
+    "dados": 2,
+    "efeito": "+2 dados para ler símbolos da Convergência.",
+    "pistas": [
+     "linguista",
+     "matematic",
+     "programador",
+     "hacker",
+     "criptograf",
+     "escriba",
+     "arqueolog",
+     "simbolo",
+     "runa",
+     "tradutor"
+    ],
+    "nomes": {
+     "x": "Criptografia Urbana",
+     "y": "Leitura Rúnica",
+     "z": "Decodificação de Sinais"
+    }
+   },
+   {
+    "chave": "conversa",
+    "custo": 1,
+    "usos": {
+     "cena": 1
+    },
+    "tags": [
+     "social"
+    ],
+    "dados": 2,
+    "efeito": "+2 dados para convencer ou acalmar alguém — inclusive afetados.",
+    "pistas": [
+     "vendedor",
+     "advogad",
+     "negociador",
+     "diplomata",
+     "politic",
+     "atendente",
+     "comerciante",
+     "mercador",
+     "corretor",
+     "bardo"
+    ],
+    "nomes": {
+     "x": "Negociação",
+     "y": "Diplomacia",
+     "z": "Protocolo de Contato"
+    }
+   },
+   {
+    "chave": "cuidado",
+    "custo": 2,
+    "usos": {
+     "sessao": 1
+    },
+    "acao": {
+     "reduz": "exposicao",
+     "qtd": 2
+    },
+    "efeito": "Remove 2 de exposição do eixo atual.",
+    "pistas": [
+     "medic",
+     "enfermeir",
+     "psicolog",
+     "psiquiatra",
+     "terapeuta",
+     "curandeir",
+     "paramedic",
+     "cuidador",
+     "farmaceutic"
+    ],
+    "nomes": {
+     "x": "Intervenção de Crise",
+     "y": "Imposição de Mãos",
+     "z": "Protocolo Médico"
+    }
+   },
+   {
+    "chave": "ancora",
+    "custo": 2,
+    "usos": {
+     "sessao": 1
+    },
+    "rerrolar": "convergencia",
+    "efeito": "Rola de novo um Teste de Convergência.",
+    "pistas": [
+     "religios",
+     "padre",
+     "freira",
+     "pastor",
+     "monge",
+     "rotina",
+     "meditac",
+     "disciplin",
+     "devot"
+    ],
+    "nomes": {
+     "x": "Rotina Inabalável",
+     "y": "Oração",
+     "z": "Meditação Orbital"
+    }
+   }
+  ],
+  "EQUIPAMENTOS": [
+   {
+    "chave": "comunicador",
+    "peso": 1,
+    "usos": 6,
+    "recarga": "bateria",
+    "tags": [
+     "investigar",
+     "social"
+    ],
+    "dados": 1,
+    "efeito": "+1 dado para conseguir informação ou ajuda.",
+    "nomes": {
+     "x": "Smartphone",
+     "y": "Corvo Mensageiro",
+     "z": "Comunicador de Pulso"
+    }
+   },
+   {
+    "chave": "veiculo",
+    "peso": 3,
+    "usos": 6,
+    "tags": [
+     "fuga"
+    ],
+    "dados": 1,
+    "efeito": "+1 dado para fugir. Com combustível, viajar não gasta tempo.",
+    "nomes": {
+     "x": "Carro",
+     "y": "Cavalo",
+     "z": "Módulo de Transporte"
+    }
+   },
+   {
+    "chave": "luz",
+    "peso": 1,
+    "usos": 5,
+    "recarga": "bateria",
+    "tags": [
+     "investigar",
+     "perigo"
+    ],
+    "dados": 1,
+    "efeito": "+1 dado para procurar e perceber no escuro.",
+    "nomes": {
+     "x": "Lanterna",
+     "y": "Tocha",
+     "z": "Holofote de Capacete"
+    }
+   },
+   {
+    "chave": "arma_leve",
+    "peso": 1,
+    "usos": 4,
+    "tags": [
+     "combate"
+    ],
+    "dados": 1,
+    "efeito": "+1 dado para lutar.",
+    "nomes": {
+     "x": "Pistola",
+     "y": "Adaga",
+     "z": "Pistola de Pulso"
+    }
+   },
+   {
+    "chave": "arma_pesada",
+    "peso": 2,
+    "usos": 3,
+    "tags": [
+     "combate"
+    ],
+    "dados": 2,
+    "efeito": "+2 dados para lutar. Chama atenção.",
+    "nomes": {
+     "x": "Espingarda",
+     "y": "Espada Longa",
+     "z": "Rifle de Plasma"
+    }
+   },
+   {
+    "chave": "protecao",
+    "peso": 2,
+    "usos": 4,
+    "tags": [
+     "proteger",
+     "forca"
+    ],
+    "dados": 1,
+    "efeito": "+1 dado para proteger alguém e resistir a ferimentos.",
+    "nomes": {
+     "x": "Colete Balístico",
+     "y": "Cota de Malha",
+     "z": "Traje Pressurizado"
+    }
+   },
+   {
+    "chave": "kit_medico",
+    "peso": 1,
+    "usos": 3,
+    "consumivel": true,
+    "acao": {
+     "reduz": "exposicao",
+     "qtd": 1
+    },
+    "efeito": "Remove 1 de exposição do eixo atual.",
+    "nomes": {
+     "x": "Kit de Primeiros Socorros",
+     "y": "Ervas e Ataduras",
+     "z": "Injetor Médico"
+    }
+   },
+   {
+    "chave": "detector",
+    "peso": 1,
+    "usos": 4,
+    "recarga": "bateria",
+    "tags": [
+     "convergencia",
+     "perigo"
+    ],
+    "dados": 1,
+    "efeito": "+1 dado na Convergência e para sentir perigo: você sabe o que enfrenta.",
+    "nomes": {
+     "x": "Contador Geiger",
+     "y": "Pêndulo Rúnico",
+     "z": "Sensor de Campo Estelar"
+    }
+   },
+   {
+    "chave": "ferramentas",
+    "peso": 1,
+    "usos": 5,
+    "tags": [
+     "conserto"
+    ],
+    "dados": 1,
+    "efeito": "+1 dado para abrir, consertar ou desmontar.",
+    "nomes": {
+     "x": "Kit de Ferramentas",
+     "y": "Gazuas",
+     "z": "Multiferramenta"
+    }
+   },
+   {
+    "chave": "objeto_pessoal",
+    "peso": 1,
+    "usos": 3,
+    "acao": {
+     "reduz": "dissonancia",
+     "qtd": 1
+    },
+    "efeito": "Remove 1 de Dissonância: algo te lembra quem você é.",
+    "nomes": {
+     "x": "Foto da Família",
+     "y": "Relíquia de Casa",
+     "z": "Holograma de Casa"
+    }
+   }
+  ],
+  "SITUACOES": [
+   {
+    "id": "forcar",
+    "atributo": "corpo",
+    "dificuldade": 1,
+    "tags": [
+     "forca"
+    ],
+    "nome": "Forçar, empurrar ou carregar"
+   },
+   {
+    "id": "resistir",
+    "atributo": "corpo",
+    "dificuldade": 1,
+    "tags": [
+     "forca"
+    ],
+    "nome": "Resistir a dor, frio ou cansaço"
+   },
+   {
+    "id": "fugir",
+    "atributo": "corpo",
+    "dificuldade": 1,
+    "tags": [
+     "fuga"
+    ],
+    "nome": "Fugir ou perseguir"
+   },
+   {
+    "id": "lutar",
+    "atributo": "corpo",
+    "dificuldade": 2,
+    "tags": [
+     "combate"
+    ],
+    "nome": "Lutar"
+   },
+   {
+    "id": "proteger",
+    "atributo": "corpo",
+    "dificuldade": 2,
+    "tags": [
+     "proteger"
+    ],
+    "nome": "Proteger alguém"
+   },
+   {
+    "id": "investigar",
+    "atributo": "mente",
+    "dificuldade": 1,
+    "tags": [
+     "investigar"
+    ],
+    "nome": "Procurar pistas"
+   },
+   {
+    "id": "perceber",
+    "atributo": "mente",
+    "dificuldade": 1,
+    "tags": [
+     "perigo"
+    ],
+    "nome": "Perceber um perigo"
+   },
+   {
+    "id": "consertar",
+    "atributo": "mente",
+    "dificuldade": 1,
+    "tags": [
+     "conserto"
+    ],
+    "nome": "Abrir, consertar ou desmontar"
+   },
+   {
+    "id": "convencer",
+    "atributo": "mente",
+    "dificuldade": 2,
+    "tags": [
+     "social"
+    ],
+    "nome": "Convencer ou negociar"
+   },
+   {
+    "id": "ler",
+    "atributo": "mente",
+    "dificuldade": 2,
+    "tags": [
+     "simbolos"
+    ],
+    "nome": "Ler símbolos da Convergência"
+   },
+   {
+    "id": "acalmar",
+    "atributo": "essencia",
+    "dificuldade": 2,
+    "tags": [
+     "social"
+    ],
+    "nome": "Acalmar alguém afetado"
+   },
+   {
+    "id": "medo",
+    "atributo": "essencia",
+    "dificuldade": 1,
+    "tags": [
+     "medo"
+    ],
+    "nome": "Manter a calma diante do horror"
+   },
+   {
+    "id": "sentir",
+    "atributo": "essencia",
+    "dificuldade": 1,
+    "tags": [
+     "perigo",
+     "convergencia"
+    ],
+    "nome": "Sentir o fenômeno"
+   }
+  ],
+  "CHANCE_ROTULOS": [
+   {
+    "min": 0.75,
+    "nome": "Fácil"
+   },
+   {
+    "min": 0.45,
+    "nome": "Médio"
+   },
+   {
+    "min": 0.2,
+    "nome": "Difícil"
+   },
+   {
+    "min": 0,
+    "nome": "Quase impossível"
+   }
+  ],
+  "RESSONANCIA_LIMIARES": [
+   {
+    "em": 5,
+    "nome": "Percepção Cruzada",
+    "efeito": "+1 dado em testes de Mente.",
+    "dados": {
+     "mente": 1
+    }
+   },
+   {
+    "em": 10,
+    "nome": "Memória Cruzada",
+    "efeito": "Um eixo oculto se revela: você lembra de uma vida que não viveu.",
+    "revela": true
+   },
+   {
+    "em": 15,
+    "nome": "Pressentimento",
+    "efeito": "1 vez por missão, rola de novo um teste comum que falhou.",
+    "rerrolar": "teste"
+   },
+   {
+    "em": 20,
+    "nome": "Lucidez",
+    "efeito": "+1 dado em Mente e em Essência.",
+    "dados": {
+     "mente": 1,
+     "essencia": 1
+    }
+   },
+   {
+    "em": 25,
+    "nome": "Atração",
+    "efeito": "O fenômeno puxa você: Testes de Convergência pedem 2 sucessos. −1 dado no Corpo.",
+    "convergenciaDif": 1,
+    "dados": {
+     "corpo": -1
+    }
+   },
+   {
+    "em": 29,
+    "nome": "Beira",
+    "efeito": "A Ressonância para aqui. Daqui em diante, só por escolha.",
+    "teto": true
+   },
+   {
+    "em": 30,
+    "nome": "Integração",
+    "efeito": "Você se torna Interface. Fim de jogo — mas não necessariamente morte.",
+    "fim": true
+   }
+  ],
+  "DISSONANCIA_LIMIARES": [
+   {
+    "em": 5,
+    "nome": "Inquietação",
+    "efeito": "−1 dado para convencer e acalmar.",
+    "dadosTags": {
+     "social": -1
+    }
+   },
+   {
+    "em": 10,
+    "nome": "Fissura",
+    "efeito": "−1 dado em testes de Mente.",
+    "dados": {
+     "mente": -1
+    }
+   },
+   {
+    "em": 15,
+    "nome": "Paranoia",
+    "efeito": "Você não confia em ninguém: habilidades de conversa ficam bloqueadas.",
+    "bloqueia": "conversa"
+   },
+   {
+    "em": 20,
+    "nome": "Ruído",
+    "efeito": "−1 dado em Essência, inclusive na Convergência.",
+    "dados": {
+     "essencia": -1
+    }
+   },
+   {
+    "em": 25,
+    "nome": "Perda de Controle",
+    "efeito": "Cada sinal ◉ do Teste de Convergência também marca +1 Dissonância.",
+    "sinaisDissonancia": "convergencia"
+   },
+   {
+    "em": 30,
+    "nome": "Colapso",
+    "efeito": "O personagem se perde no caos. Fim de jogo.",
+    "fim": true
+   }
+  ],
+  "RUNAS_CARTAS": {
+   "iniciais": {
+    "$funcao": "(mente) => 2 + 2 * mente"
+   },
+   "estudo": {
+    "dificuldade": 2,
+    "usos": {
+     "cena": 1
+    },
+    "tags": [
+     "simbolos"
+    ]
+   }
+  },
+  "TRACOS": [
+   {
+    "nome": "Protetor",
+    "bonus": [
+     "proteger"
+    ],
+    "penalidade": [
+     "fuga"
+    ],
+    "efeito": "+1 dado para proteger alguém. −1 para fugir: você não deixa ninguém para trás."
+   },
+   {
+    "nome": "Busca conhecimento",
+    "bonus": [
+     "investigar",
+     "simbolos"
+    ],
+    "penalidade": [
+     "convergencia"
+    ],
+    "efeito": "+1 dado para investigar e ler símbolos. −1 na Convergência: a curiosidade te expõe."
+   },
+   {
+    "nome": "Proatividade",
+    "bonus": [
+     "fuga",
+     "forca"
+    ],
+    "penalidade": [
+     "investigar"
+    ],
+    "efeito": "+1 dado para agir rápido (fugir, forçar). −1 para investigar: falta paciência."
+   },
+   {
+    "nome": "Empatia",
+    "bonus": [
+     "social"
+    ],
+    "penalidade": [
+     "combate"
+    ],
+    "efeito": "+1 dado para convencer e acalmar. −1 para lutar: você hesita em ferir."
+   },
+   {
+    "nome": "Desconfiança",
+    "bonus": [
+     "perigo"
+    ],
+    "penalidade": [
+     "social"
+    ],
+    "efeito": "+1 dado para perceber perigo. −1 para convencer e acalmar: ninguém confia em você."
+   },
+   {
+    "nome": "Coragem",
+    "bonus": [
+     "medo",
+     "combate"
+    ],
+    "penalidade": [
+     "perigo"
+    ],
+    "efeito": "+1 dado para manter a calma e lutar. −1 para perceber perigo: você vai em frente."
+   },
+   {
+    "nome": "Frieza",
+    "bonus": [
+     "convergencia"
+    ],
+    "penalidade": [
+     "social"
+    ],
+    "efeito": "+1 dado na Convergência: você observa sem se entregar. −1 para convencer e acalmar."
+   },
+   {
+    "nome": "Instinto de sobrevivência",
+    "bonus": [
+     "perigo",
+     "fuga"
+    ],
+    "penalidade": [
+     "proteger"
+    ],
+    "efeito": "+1 dado para perceber perigo e fugir. −1 para proteger alguém: você se salva primeiro."
+   },
+   {
+    "nome": "Teimosia",
+    "bonus": [
+     "forca"
+    ],
+    "penalidade": [
+     "fuga"
+    ],
+    "efeito": "+1 dado para forçar e aguentar dor, frio e cansaço. −1 para fugir: você não recua."
+   },
+   {
+    "nome": "Fé",
+    "bonus": [
+     "medo"
+    ],
+    "penalidade": [
+     "simbolos"
+    ],
+    "efeito": "+1 dado para manter a calma diante do horror. −1 para ler símbolos: você recusa o que não entende."
+   },
+   {
+    "nome": "Mãos habilidosas",
+    "bonus": [
+     "conserto"
+    ],
+    "penalidade": [
+     "combate"
+    ],
+    "efeito": "+1 dado para abrir, consertar e desmontar. −1 para lutar: suas mãos são de outro ofício."
+   },
+   {
+    "nome": "Liderança",
+    "bonus": [
+     "proteger",
+     "social"
+    ],
+    "penalidade": [
+     "investigar"
+    ],
+    "efeito": "+1 dado para proteger e convencer. −1 para investigar: você olha para o grupo, não para os detalhes."
+   },
+   {
+    "nome": "Sensibilidade",
+    "bonus": [
+     "convergencia"
+    ],
+    "penalidade": [
+     "medo"
+    ],
+    "efeito": "+1 dado na Convergência e para sentir o fenômeno. −1 para manter a calma: você sente demais."
+   },
+   {
+    "nome": "Raiva contida",
+    "bonus": [
+     "combate",
+     "forca"
+    ],
+    "penalidade": [
+     "social"
+    ],
+    "efeito": "+1 dado para lutar e forçar. −1 para convencer e acalmar: dá para ver no seu rosto."
+   }
+  ],
+  "SEXOS": {
+   "homem": "Homem",
+   "mulher": "Mulher"
+  },
+  "IDADE": {
+   "min": 16,
+   "max": 90
+  },
+  "RUNAS": {
+   "A": "ᚨ",
+   "B": "ᛒ",
+   "C": "ᚲ",
+   "D": "ᛞ",
+   "E": "ᛖ",
+   "F": "ᚠ",
+   "G": "ᚷ",
+   "H": "ᚺ",
+   "I": "ᛁ",
+   "J": "ᛃ",
+   "K": "ᚲ",
+   "L": "ᛚ",
+   "M": "ᛗ",
+   "N": "ᚾ",
+   "O": "ᛟ",
+   "P": "ᛈ",
+   "Q": "ᚲ",
+   "R": "ᚱ",
+   "S": "ᛋ",
+   "T": "ᛏ",
+   "U": "ᚢ",
+   "V": "ᚡ",
+   "W": "ᚹ",
+   "X": "ᛉ",
+   "Y": "ᛇ",
+   "Z": "ᛉ"
+  },
+  "FORMAS_RUNICAS": {
+   "linear": "Linear",
+   "circular": "Circular",
+   "espelhada": "Espelhada",
+   "incompleta": "Incompleta",
+   "repetitiva": "Repetitiva"
+  },
+  "FRASES": [
+   "O instante está sendo alongado.",
+   "Isso já aconteceu antes.",
+   "Você já esteve aqui.",
+   "O eco antecede a origem.",
+   "Você não deveria lembrar disso.",
+   "O sinal retorna amplificado.",
+   "Eles não caminham, eles convergem.",
+   "O centro deslocou-se.",
+   "Você já está parcialmente sincronizado.",
+   "A aproximação é inevitável.",
+   "O campo reage à intenção.",
+   "A convergência está em andamento.",
+   "O campo tornou-se instável.",
+   "O contato foi estabelecido.",
+   "A conexão persiste.",
+   "O processo não pode ser revertido.",
+   "O fenômeno está aprendendo.",
+   "O alinhamento foi detectado.",
+   "O registro excede parâmetros conhecidos.",
+   "A energia segue aumentando.",
+   "A continuidade foi preservada.",
+   "A diferença está diminuindo.",
+   "O processo busca equilíbrio.",
+   "Você reconhece este padrão?",
+   "O silêncio também transmite dados.",
+   "A leitura está incompleta.",
+   "O sistema não reconhece esta forma.",
+   "A observação gerou alteração.",
+   "O sistema registra intenção.",
+   "A compreensão altera o resultado.",
+   "O padrão responde à atenção.",
+   "Algo respondeu antes da pergunta.",
+   "A presença foi registrada.",
+   "A ausência também é um sinal.",
+   "Por que apenas você consegue ouvir?",
+   "Algo espera resposta.",
+   "O pulso já começou.",
+   "A proximidade altera aquilo que permanece.",
+   "A tentativa foi percebida.",
+   "O contato deixou marcas.",
+   "A escolha redefine o estado.",
+   "Por que você voltou aqui?",
+   "Alguém esperava por você.",
+   "Você sente isso também?",
+   "Quem você era antes do contato?",
+   "Algo em você mudou.",
+   "O que você está disposto a perder?",
+   "Você confia naquilo que vê?",
+   "O caminho correto não é o mais seguro.",
+   "Você ainda pode voltar — por enquanto.",
+   "Quem você salva define quem você se torna."
+  ],
+  "FRASES_TARDIAS": {
+   "depois": [
+    "O evento ainda não terminou."
+   ],
+   "criacaoDomus": [
+    "A interface está se formando."
+   ],
+   "travessia": [
+    "Nem todos atravessam intactos."
+   ],
+   "endgame": [
+    "Alguém precisa permanecer.",
+    "O sistema aguarda decisão.",
+    "O que acontece se ninguém decidir?",
+    "A decisão não pode ser adiada."
+   ],
+   "missao": [
+    "O fluxo foi interrompido."
+   ]
+  },
+  "MOEDAS": {
+   "x": {
+    "nome": "dólares",
+    "formato": {
+     "$funcao": "(v) => `$ ${v}`"
+    }
+   },
+   "y": {
+    "nome": "pratas",
+    "formato": {
+     "$funcao": "(v) => `${v} ${v === 1 ? \"prata\" : \"pratas\"}`"
+    }
+   },
+   "z": {
+    "nome": "créditos",
+    "formato": {
+     "$funcao": "(v) => `${v} ${v === 1 ? \"crédito\" : \"créditos\"}`"
+    }
+   }
+  },
+  "DINHEIRO_INICIAL": {
+   "x": 120,
+   "y": 15,
+   "z": 120
+  },
+  "BOLSA_MAX": 10,
+  "PERTENCES": [
+   {
+    "chave": "comida",
+    "nomes": {
+     "x": "Sanduíche",
+     "y": "Pão e queijo",
+     "z": "Ração de bordo"
+    },
+    "preco": {
+     "x": 8,
+     "y": 2,
+     "z": 12
+    },
+    "tira": [
+     "fome"
+    ],
+    "efeito": "Mata a fome."
+   },
+   {
+    "chave": "cafe",
+    "nomes": {
+     "x": "Café",
+     "y": "Chá de ervas",
+     "z": "Estimulante"
+    },
+    "preco": {
+     "x": 3,
+     "y": 1,
+     "z": 4
+    },
+    "tira": [
+     "cansaco"
+    ],
+    "efeito": "Espanta o cansaço por um tempo."
+   },
+   {
+    "chave": "remedio",
+    "nomes": {
+     "x": "Analgésico e curativos",
+     "y": "Unguento e ataduras",
+     "z": "Kit de sutura"
+    },
+    "preco": {
+     "x": 12,
+     "y": 3,
+     "z": 20
+    },
+    "tira": [
+     "ferido"
+    ],
+    "efeito": "Cuida de um ferimento."
+   },
+   {
+    "chave": "calmante",
+    "nomes": {
+     "x": "Calmante",
+     "y": "Infusão de valeriana",
+     "z": "Sedativo leve"
+    },
+    "preco": {
+     "x": 18,
+     "y": 4,
+     "z": 30
+    },
+    "tira": [
+     "abalado"
+    ],
+    "dissonancia": -1,
+    "efeito": "Acalma: −1 Dissonância (2× por missão)."
+   },
+   {
+    "chave": "bebida",
+    "nomes": {
+     "x": "Cerveja",
+     "y": "Hidromel",
+     "z": "Destilado da hidroponia"
+    },
+    "preco": {
+     "x": 5,
+     "y": 1,
+     "z": 10
+    },
+    "tira": [
+     "abalado"
+    ],
+    "poe": [
+     "cansaco"
+    ],
+    "efeito": "Relaxa, mas cansa."
+   },
+   {
+    "chave": "bateria",
+    "nomes": {
+     "x": "Bateria portátil",
+     "y": "Óleo de lamparina",
+     "z": "Célula de energia"
+    },
+    "preco": {
+     "x": 25,
+     "y": 2,
+     "z": 25
+    },
+    "renovarItens": true,
+    "efeito": "Recarrega lanterna, celular e medidor."
+   }
+  ],
+  "CONDICOES": {
+   "fome": {
+    "nome": "Com fome",
+    "dados": {
+     "corpo": -1
+    },
+    "resolve": "comer"
+   },
+   "cansaco": {
+    "nome": "Cansado",
+    "dados": {
+     "mente": -1
+    },
+    "resolve": "dormir ou um café"
+   },
+   "ferido": {
+    "nome": "Ferido",
+    "dados": {
+     "corpo": -1
+    },
+    "resolve": "um curativo"
+   },
+   "abalado": {
+    "nome": "Abalado",
+    "dados": {
+     "essencia": -1
+    },
+    "resolve": "um banho, uma conversa, algo que acalme"
+   }
+  },
+  "PRECO_EQUIPAMENTO": {
+   "luz": {
+    "x": 20,
+    "y": 2,
+    "z": 30
+   },
+   "kit_medico": {
+    "x": 45,
+    "y": 8,
+    "z": 70
+   },
+   "ferramentas": {
+    "x": 35,
+    "y": 6,
+    "z": 60
+   },
+   "comunicador": {
+    "x": 400,
+    "y": 20,
+    "z": 300
+   },
+   "protecao": {
+    "x": 250,
+    "y": 40,
+    "z": 350
+   }
+  },
+  "PONTOS_ENTRADA": {
+   "x": [
+    {
+     "id": "hospital",
+     "nome": "Hospital",
+     "descricao": "St. Luke's Memorial e as clínicas do centro: corredores cheios, pacientes que saem andando."
+    },
+    {
+     "id": "defesa",
+     "nome": "Distrito policial e Defesa Civil",
+     "descricao": "Rádios chiando, viaturas sem sirene, ordens que ninguém explica."
+    },
+    {
+     "id": "universidade",
+     "nome": "Universidade e laboratório",
+     "descricao": "Equações no quadro que não são de nenhuma disciplina; sensores marcando picos."
+    },
+    {
+     "id": "comercio",
+     "nome": "Comércio",
+     "descricao": "Lojas de conveniência, lanchonetes e bares de esquina, que fecham cedo demais."
+    },
+    {
+     "id": "escritorio",
+     "nome": "Escritório",
+     "descricao": "Torres de vidro, bancos e firmas; o expediente acabou, mas ninguém foi para casa."
+    },
+    {
+     "id": "rua",
+     "nome": "Rua e obras",
+     "descricao": "Quem trabalha nas ruas vê primeiro: as pessoas andando todas para o mesmo lado."
+    },
+    {
+     "id": "arte",
+     "nome": "Arte e mídia",
+     "descricao": "Estúdios, rádios, teatros: onde o som e as imagens começam a se repetir."
+    },
+    {
+     "id": "casa",
+     "nome": "Casa",
+     "descricao": "Quem trabalha ou vive em casa: a TV ligada, os vizinhos estranhos, o prédio quieto demais."
+    }
+   ],
+   "y": [
+    {
+     "id": "mosteiro",
+     "nome": "Mosteiro de Yudur",
+     "descricao": "Onde se guarda a Tábula. Monges, copistas, noviços e o Abade Theodric."
+    },
+    {
+     "id": "castelo",
+     "nome": "Castelo do senhor",
+     "descricao": "A corte de um nobre de Yudur: guardas, escudeiros, criados, escrivães."
+    },
+    {
+     "id": "vila",
+     "nome": "Vila e mercado",
+     "descricao": "Forno, taverna, feira: onde os boatos correm primeiro."
+    },
+    {
+     "id": "oficinas",
+     "nome": "Oficinas das guildas",
+     "descricao": "Ferreiros, pedreiros, carpinteiros e ourives, sob as regras das guildas."
+    },
+    {
+     "id": "campo",
+     "nome": "Campo",
+     "descricao": "Plantações, rebanhos e aldeias pequenas, longe de tudo."
+    },
+    {
+     "id": "floresta",
+     "nome": "Floresta",
+     "descricao": "Caçadores, lenhadores e carvoeiros; trilhas onde as runas aparecem nas cascas."
+    },
+    {
+     "id": "estrada",
+     "nome": "Estrada",
+     "descricao": "Mensageiros, mascates, peregrinos e bardos, sempre de passagem."
+    },
+    {
+     "id": "mina",
+     "nome": "Mina e pedreira",
+     "descricao": "Onde se corta a pedra, e às vezes se encontra o que não devia."
+    }
+   ],
+   "z": [
+    {
+     "id": "ponte",
+     "nome": "Ponte de comando",
+     "descricao": "Comandante Arasaki, navegação, comunicações: de onde se vê o Lime chegando."
+    },
+    {
+     "id": "motores",
+     "nome": "Engenharia e motores",
+     "descricao": "Reator, propulsores, corredores quentes e barulhentos."
+    },
+    {
+     "id": "enfermaria",
+     "nome": "Enfermaria",
+     "descricao": "Exames, sono monitorado, a tripulação que começa a não dormir."
+    },
+    {
+     "id": "hidroponia",
+     "nome": "Hidroponia",
+     "descricao": "O jardim da nave: comida, oxigênio e as luzes azuis do turno da noite."
+    },
+    {
+     "id": "laboratorio",
+     "nome": "Laboratório científico",
+     "descricao": "Sensores de campo estelar, dados que não fecham, a IA DOMUS calculando."
+    },
+    {
+     "id": "seguranca",
+     "nome": "Segurança",
+     "descricao": "Arsenal, patrulhas, celas; quem guarda as regras da nave."
+    },
+    {
+     "id": "servicos",
+     "nome": "Serviços e refeitório",
+     "descricao": "Cozinha, estoque, manutenção, limpeza: quem mantém a vida a bordo funcionando."
+    },
+    {
+     "id": "alojamentos",
+     "nome": "Alojamentos e escola",
+     "descricao": "Famílias, colonos, crianças, aposentados: a vida comum dentro da Domus."
+    }
+   ]
+  },
+  "PROFISSOES": [
+   {
+    "id": "medico",
+    "x": {
+     "nome": "Médico(a)",
+     "ponto": "hospital"
+    },
+    "y": {
+     "nome": "Curandeiro(a) do mosteiro",
+     "ponto": "mosteiro"
+    },
+    "z": {
+     "nome": "Médico(a) de bordo",
+     "ponto": "enfermaria"
+    },
+    "papel": "healer"
+   },
+   {
+    "id": "enfermeiro",
+    "x": {
+     "nome": "Enfermeiro(a)",
+     "ponto": "hospital"
+    },
+    "y": {
+     "nome": "Irmão(ã) enfermeiro(a)",
+     "ponto": "mosteiro"
+    },
+    "z": {
+     "nome": "Enfermeiro(a) de bordo",
+     "ponto": "enfermaria"
+    },
+    "papel": "healer"
+   },
+   {
+    "id": "psicologo",
+    "x": {
+     "nome": "Psicólogo(a) ou psiquiatra",
+     "ponto": "hospital"
+    },
+    "y": {
+     "nome": "Confessor(a)",
+     "ponto": "mosteiro"
+    },
+    "z": {
+     "nome": "Psicólogo(a) de bordo",
+     "ponto": "enfermaria"
+    },
+    "papel": "healer"
+   },
+   {
+    "id": "farmaceutico",
+    "x": {
+     "nome": "Farmacêutico(a)",
+     "ponto": "hospital"
+    },
+    "y": {
+     "nome": "Boticário(a)",
+     "ponto": "vila"
+    },
+    "z": {
+     "nome": "Técnico(a) de suprimentos médicos",
+     "ponto": "enfermaria"
+    },
+    "papel": "healer"
+   },
+   {
+    "id": "veterinario",
+    "x": {
+     "nome": "Veterinário(a)",
+     "ponto": "hospital"
+    },
+    "y": {
+     "nome": "Pastor(a)",
+     "ponto": "campo"
+    },
+    "z": {
+     "nome": "Técnico(a) do biotério",
+     "ponto": "laboratorio"
+    },
+    "papel": "healer"
+   },
+   {
+    "id": "policial",
+    "x": {
+     "nome": "Policial",
+     "ponto": "defesa"
+    },
+    "y": {
+     "nome": "Guarda da vila",
+     "ponto": "vila"
+    },
+    "z": {
+     "nome": "Oficial de segurança",
+     "ponto": "seguranca"
+    },
+    "papel": "tank"
+   },
+   {
+    "id": "bombeiro",
+    "x": {
+     "nome": "Bombeiro(a)",
+     "ponto": "defesa"
+    },
+    "y": {
+     "nome": "Vigia do fogo",
+     "ponto": "vila"
+    },
+    "z": {
+     "nome": "Técnico(a) de contenção de incêndio",
+     "ponto": "motores"
+    },
+    "papel": "tank"
+   },
+   {
+    "id": "agente-da-defesa-civil",
+    "x": {
+     "nome": "Agente da Defesa Civil",
+     "ponto": "defesa"
+    },
+    "y": {
+     "nome": "Arauto do senhor",
+     "ponto": "castelo"
+    },
+    "z": {
+     "nome": "Oficial de protocolo",
+     "ponto": "ponte"
+    },
+    "papel": "tank"
+   },
+   {
+    "id": "militar",
+    "x": {
+     "nome": "Militar",
+     "ponto": "defesa"
+    },
+    "y": {
+     "nome": "Soldado(a)",
+     "ponto": "castelo"
+    },
+    "z": {
+     "nome": "Guarda do arsenal",
+     "ponto": "seguranca"
+    },
+    "papel": "tank"
+   },
+   {
+    "id": "seguranca-particular",
+    "x": {
+     "nome": "Segurança particular",
+     "ponto": "defesa"
+    },
+    "y": {
+     "nome": "Cavaleiro(a)",
+     "ponto": "castelo"
+    },
+    "z": {
+     "nome": "Escolta da Comandante",
+     "ponto": "seguranca"
+    },
+    "papel": "tank"
+   },
+   {
+    "id": "professor",
+    "x": {
+     "nome": "Professor(a)",
+     "ponto": "universidade"
+    },
+    "y": {
+     "nome": "Mestre-escola do mosteiro",
+     "ponto": "mosteiro"
+    },
+    "z": {
+     "nome": "Instrutor(a) da escola de bordo",
+     "ponto": "alojamentos"
+    },
+    "papel": "support"
+   },
+   {
+    "id": "pesquisador",
+    "x": {
+     "nome": "Pesquisador(a) ou cientista",
+     "ponto": "universidade"
+    },
+    "y": {
+     "nome": "Alquimista",
+     "ponto": "oficinas"
+    },
+    "z": {
+     "nome": "Cientista do laboratório",
+     "ponto": "laboratorio"
+    },
+    "papel": "support"
+   },
+   {
+    "id": "estudante",
+    "x": {
+     "nome": "Estudante",
+     "ponto": "universidade"
+    },
+    "y": {
+     "nome": "Noviço(a)",
+     "ponto": "mosteiro"
+    },
+    "z": {
+     "nome": "Cadete",
+     "ponto": "ponte"
+    },
+    "papel": "support"
+   },
+   {
+    "id": "tecnico",
+    "x": {
+     "nome": "Técnico(a) de radiação",
+     "ponto": "universidade"
+    },
+    "y": {
+     "nome": "Astrólogo(a)",
+     "ponto": "castelo"
+    },
+    "z": {
+     "nome": "Técnico(a) de sensores",
+     "ponto": "laboratorio"
+    },
+    "papel": "support"
+   },
+   {
+    "id": "geografo",
+    "x": {
+     "nome": "Geógrafo(a)",
+     "ponto": "universidade"
+    },
+    "y": {
+     "nome": "Cartógrafo(a)",
+     "ponto": "castelo"
+    },
+    "z": {
+     "nome": "Navegador(a)",
+     "ponto": "ponte"
+    },
+    "papel": "support"
+   },
+   {
+    "id": "padre-pastor",
+    "x": {
+     "nome": "Padre, pastor(a) ou religioso(a)",
+     "ponto": "casa"
+    },
+    "y": {
+     "nome": "Monge ou monja",
+     "ponto": "mosteiro"
+    },
+    "z": {
+     "nome": "Capelão de bordo",
+     "ponto": "alojamentos"
+    },
+    "papel": "healer"
+   },
+   {
+    "id": "padeiro",
+    "x": {
+     "nome": "Padeiro(a)",
+     "ponto": "comercio"
+    },
+    "y": {
+     "nome": "Forneiro(a)",
+     "ponto": "vila"
+    },
+    "z": {
+     "nome": "Cozinheiro(a) de bordo",
+     "ponto": "servicos"
+    },
+    "papel": "healer"
+   },
+   {
+    "id": "comerciante",
+    "x": {
+     "nome": "Comerciante",
+     "ponto": "comercio"
+    },
+    "y": {
+     "nome": "Mercador(a)",
+     "ponto": "vila"
+    },
+    "z": {
+     "nome": "Intendente",
+     "ponto": "servicos"
+    },
+    "papel": "support"
+   },
+   {
+    "id": "garcom-garconete",
+    "x": {
+     "nome": "Garçom, garçonete ou bartender",
+     "ponto": "comercio"
+    },
+    "y": {
+     "nome": "Taberneiro(a)",
+     "ponto": "vila"
+    },
+    "z": {
+     "nome": "Atendente do refeitório",
+     "ponto": "servicos"
+    },
+    "papel": "support"
+   },
+   {
+    "id": "vendedor",
+    "x": {
+     "nome": "Vendedor(a) de carros",
+     "ponto": "comercio"
+    },
+    "y": {
+     "nome": "Negociante de cavalos",
+     "ponto": "estrada"
+    },
+    "z": {
+     "nome": "Operador(a) do hangar",
+     "ponto": "motores"
+    },
+    "papel": "support"
+   },
+   {
+    "id": "advogado",
+    "x": {
+     "nome": "Advogado(a)",
+     "ponto": "escritorio"
+    },
+    "y": {
+     "nome": "Escrivão(ã) da corte",
+     "ponto": "castelo"
+    },
+    "z": {
+     "nome": "Oficial de registro",
+     "ponto": "ponte"
+    },
+    "papel": "support"
+   },
+   {
+    "id": "bancario",
+    "x": {
+     "nome": "Bancário(a) ou contador(a)",
+     "ponto": "escritorio"
+    },
+    "y": {
+     "nome": "Coletor(a) de impostos",
+     "ponto": "castelo"
+    },
+    "z": {
+     "nome": "Contador(a) de recursos",
+     "ponto": "servicos"
+    },
+    "papel": "support"
+   },
+   {
+    "id": "programador",
+    "x": {
+     "nome": "Programador(a)",
+     "ponto": "escritorio"
+    },
+    "y": {
+     "nome": "Copista",
+     "ponto": "mosteiro"
+    },
+    "z": {
+     "nome": "Programador(a) da DOMUS",
+     "ponto": "laboratorio"
+    },
+    "papel": "support"
+   },
+   {
+    "id": "secretario",
+    "x": {
+     "nome": "Secretário(a)",
+     "ponto": "escritorio"
+    },
+    "y": {
+     "nome": "Criado(a) do castelo",
+     "ponto": "castelo"
+    },
+    "z": {
+     "nome": "Assistente da ponte",
+     "ponto": "ponte"
+    },
+    "papel": "support"
+   },
+   {
+    "id": "motorista-de-aplicativo",
+    "x": {
+     "nome": "Taxista ou motorista de aplicativo",
+     "ponto": "rua"
+    },
+    "y": {
+     "nome": "Carroceiro(a)",
+     "ponto": "estrada"
+    },
+    "z": {
+     "nome": "Piloto(a) de transporte interno",
+     "ponto": "motores"
+    },
+    "papel": "support"
+   },
+   {
+    "id": "entregador",
+    "x": {
+     "nome": "Entregador(a) ou motoboy",
+     "ponto": "rua"
+    },
+    "y": {
+     "nome": "Mensageiro(a)",
+     "ponto": "estrada"
+    },
+    "z": {
+     "nome": "Técnico(a) de logística",
+     "ponto": "servicos"
+    },
+    "papel": "tank"
+   },
+   {
+    "id": "camelo",
+    "x": {
+     "nome": "Vendedor(a) ambulante",
+     "ponto": "rua"
+    },
+    "y": {
+     "nome": "Mascate",
+     "ponto": "estrada"
+    },
+    "z": {
+     "nome": "Trocador(a) do mercado de bordo",
+     "ponto": "servicos"
+    },
+    "papel": "support"
+   },
+   {
+    "id": "pedreiro",
+    "x": {
+     "nome": "Operário(a) da construção",
+     "ponto": "rua"
+    },
+    "y": {
+     "nome": "Pedreiro(a) da guilda",
+     "ponto": "mina"
+    },
+    "z": {
+     "nome": "Técnico(a) de manutenção estrutural",
+     "ponto": "motores"
+    },
+    "papel": "tank"
+   },
+   {
+    "id": "mecanico",
+    "x": {
+     "nome": "Mecânico(a)",
+     "ponto": "rua"
+    },
+    "y": {
+     "nome": "Ferreiro(a)",
+     "ponto": "oficinas"
+    },
+    "z": {
+     "nome": "Engenheiro(a) de motores",
+     "ponto": "motores"
+    },
+    "papel": "tank"
+   },
+   {
+    "id": "eletricista",
+    "x": {
+     "nome": "Eletricista",
+     "ponto": "rua"
+    },
+    "y": {
+     "nome": "Cerieiro(a) (faz velas)",
+     "ponto": "oficinas"
+    },
+    "z": {
+     "nome": "Técnico(a) do reator",
+     "ponto": "motores"
+    },
+    "papel": "support"
+   },
+   {
+    "id": "jardineiro",
+    "x": {
+     "nome": "Jardineiro(a)",
+     "ponto": "rua"
+    },
+    "y": {
+     "nome": "Herbalista",
+     "ponto": "campo"
+    },
+    "z": {
+     "nome": "Técnico(a) de hidroponia",
+     "ponto": "hidroponia"
+    },
+    "papel": "healer"
+   },
+   {
+    "id": "piloto",
+    "x": {
+     "nome": "Piloto(a) de avião",
+     "ponto": "rua"
+    },
+    "y": {
+     "nome": "Falcoeiro(a)",
+     "ponto": "castelo"
+    },
+    "z": {
+     "nome": "Piloto(a) da Domus",
+     "ponto": "ponte"
+    },
+    "papel": "support"
+   },
+   {
+    "id": "mineiro",
+    "x": {
+     "nome": "Mineiro(a) ou operário(a)",
+     "ponto": "rua"
+    },
+    "y": {
+     "nome": "Mineiro(a)",
+     "ponto": "mina"
+    },
+    "z": {
+     "nome": "Técnico(a) de coleta de minério",
+     "ponto": "motores"
+    },
+    "papel": "tank"
+   },
+   {
+    "id": "musico",
+    "x": {
+     "nome": "Músico(a) ou DJ",
+     "ponto": "arte"
+    },
+    "y": {
+     "nome": "Bardo",
+     "ponto": "estrada"
+    },
+    "z": {
+     "nome": "Músico(a) da sala de lazer",
+     "ponto": "alojamentos"
+    },
+    "papel": "healer"
+   },
+   {
+    "id": "jornalista",
+    "x": {
+     "nome": "Jornalista ou radialista",
+     "ponto": "arte"
+    },
+    "y": {
+     "nome": "Cronista",
+     "ponto": "castelo"
+    },
+    "z": {
+     "nome": "Operador(a) de comunicações",
+     "ponto": "ponte"
+    },
+    "papel": "support"
+   },
+   {
+    "id": "ator",
+    "x": {
+     "nome": "Ator ou atriz",
+     "ponto": "arte"
+    },
+    "y": {
+     "nome": "Saltimbanco",
+     "ponto": "estrada"
+    },
+    "z": {
+     "nome": "Animador(a) de lazer",
+     "ponto": "alojamentos"
+    },
+    "papel": "support"
+   },
+   {
+    "id": "artista-plastico",
+    "x": {
+     "nome": "Artista plástico ou pintor(a)",
+     "ponto": "arte"
+    },
+    "y": {
+     "nome": "Iluminador(a) de manuscritos",
+     "ponto": "mosteiro"
+    },
+    "z": {
+     "nome": "Designer de hologramas",
+     "ponto": "laboratorio"
+    },
+    "papel": "support"
+   },
+   {
+    "id": "desempregado",
+    "x": {
+     "nome": "Desempregado(a)",
+     "ponto": "casa"
+    },
+    "y": {
+     "nome": "Andarilho(a)",
+     "ponto": "estrada"
+    },
+    "z": {
+     "nome": "Tripulante em licença",
+     "ponto": "alojamentos"
+    },
+    "papel": "tank"
+   },
+   {
+    "id": "aposentado",
+    "x": {
+     "nome": "Aposentado(a)",
+     "ponto": "casa"
+    },
+    "y": {
+     "nome": "Ancião(ã) da vila",
+     "ponto": "vila"
+    },
+    "z": {
+     "nome": "Veterano(a) aposentado(a)",
+     "ponto": "alojamentos"
+    },
+    "papel": "healer"
+   },
+   {
+    "id": "dono",
+    "x": {
+     "nome": "Dono(a) de casa",
+     "ponto": "casa"
+    },
+    "y": {
+     "nome": "Camponês(a)",
+     "ponto": "campo"
+    },
+    "z": {
+     "nome": "Colono(a)",
+     "ponto": "alojamentos"
+    },
+    "papel": "healer"
+   },
+   {
+    "id": "trabalhador",
+    "x": {
+     "nome": "Trabalhador(a) remoto(a)",
+     "ponto": "casa"
+    },
+    "y": {
+     "nome": "Tecelão(ã)",
+     "ponto": "vila"
+    },
+    "z": {
+     "nome": "Técnico(a) do turno da noite",
+     "ponto": "servicos"
+    },
+    "papel": "support"
+   },
+   {
+    "id": "guarda-florestal",
+    "x": {
+     "nome": "Guarda-florestal",
+     "ponto": "rua"
+    },
+    "y": {
+     "nome": "Caçador(a)",
+     "ponto": "floresta"
+    },
+    "z": {
+     "nome": "Técnico(a) de reciclagem de ar",
+     "ponto": "hidroponia"
+    },
+    "papel": "tank"
+   },
+   {
+    "id": "marceneiro",
+    "x": {
+     "nome": "Marceneiro(a)",
+     "ponto": "comercio"
+    },
+    "y": {
+     "nome": "Lenhador(a) ou carpinteiro(a)",
+     "ponto": "floresta"
+    },
+    "z": {
+     "nome": "Técnico(a) de fabricação",
+     "ponto": "servicos"
+    },
+    "papel": "tank"
+   }
+  ]
+ },
+ "prontos.js": {
+  "PRONTOS": [
+   {
+    "id": "frank-brennan",
+    "nome": "Frank Brennan",
+    "idade": "52",
+    "sexo": "homem",
+    "profissao": "bombeiro",
+    "papel": "tank",
+    "resumo": "Bombeiro da Estação 9, a dois anos da aposentadoria. Conhece por dentro cada prédio que já pegou fogo no Eastside.",
+    "tracos": [
+     "Protetor",
+     "Teimosia"
+    ],
+    "atributos": {
+     "corpo": 2,
+     "mente": 1,
+     "essencia": 1
+    },
+    "habs": [
+     "vigor",
+     "combate"
+    ],
+    "itens": [
+     "protecao",
+     "luz",
+     "ferramentas"
+    ]
+   },
+   {
+    "id": "rosa-delgado",
+    "nome": "Rosa Delgado",
+    "idade": "34",
+    "sexo": "mulher",
+    "profissao": "policial",
+    "papel": "tank",
+    "resumo": "Patrulheira do 4º Distrito, turno da noite. Já viu de tudo nas docas, e não acredita em nada que não possa algemar.",
+    "tracos": [
+     "Coragem",
+     "Desconfiança"
+    ],
+    "atributos": {
+     "corpo": 2,
+     "mente": 1,
+     "essencia": 1
+    },
+    "habs": [
+     "combate",
+     "conducao"
+    ],
+    "itens": [
+     "arma_leve",
+     "protecao",
+     "comunicador",
+     "luz"
+    ]
+   },
+   {
+    "id": "marcus-bell",
+    "nome": "Marcus Bell",
+    "idade": "27",
+    "sexo": "homem",
+    "profissao": "entregador",
+    "papel": "tank",
+    "resumo": "Entregador de moto, doze horas por dia cortando o trânsito do centro. Sabe todos os atalhos da cidade, e todas as saídas.",
+    "tracos": [
+     "Instinto de sobrevivência",
+     "Proatividade"
+    ],
+    "atributos": {
+     "corpo": 2,
+     "mente": 0,
+     "essencia": 2
+    },
+    "habs": [
+     "conducao",
+     "vigor",
+     "conversa"
+    ],
+    "itens": [
+     "veiculo",
+     "comunicador"
+    ]
+   },
+   {
+    "id": "denise-carter",
+    "nome": "Denise Carter",
+    "idade": "41",
+    "sexo": "mulher",
+    "profissao": "medico",
+    "papel": "healer",
+    "resumo": "Médica do pronto-socorro do St. Luke's. Mãos firmes, voz calma, e um plantão que já devia ter acabado há seis horas.",
+    "tracos": [
+     "Empatia",
+     "Frieza"
+    ],
+    "atributos": {
+     "corpo": 1,
+     "mente": 2,
+     "essencia": 1
+    },
+    "habs": [
+     "cuidado",
+     "investigacao"
+    ],
+    "itens": [
+     "kit_medico",
+     "luz",
+     "comunicador"
+    ]
+   },
+   {
+    "id": "michael-doyle",
+    "nome": "Michael Doyle",
+    "idade": "63",
+    "sexo": "homem",
+    "profissao": "padre-pastor",
+    "papel": "healer",
+    "resumo": "Padre da St. Brendan's, na beira do porto. Ouve confissões há trinta anos; ultimamente, elas têm sido estranhas.",
+    "tracos": [
+     "Fé",
+     "Empatia"
+    ],
+    "atributos": {
+     "corpo": 0,
+     "mente": 1,
+     "essencia": 3
+    },
+    "habs": [
+     "ancora",
+     "conversa"
+    ],
+    "itens": [
+     "objeto_pessoal",
+     "luz"
+    ]
+   },
+   {
+    "id": "june-albright",
+    "nome": "June Albright",
+    "idade": "71",
+    "sexo": "mulher",
+    "profissao": "aposentado",
+    "papel": "healer",
+    "resumo": "Enfermeira aposentada, viúva, mora sozinha na Maple Street. Os vizinhos ainda batem na porta dela quando alguém se machuca.",
+    "tracos": [
+     "Sensibilidade",
+     "Liderança"
+    ],
+    "atributos": {
+     "corpo": 0,
+     "mente": 2,
+     "essencia": 2
+    },
+    "habs": [
+     "cuidado",
+     "conversa"
+    ],
+    "itens": [
+     "kit_medico",
+     "objeto_pessoal",
+     "comunicador"
+    ]
+   },
+   {
+    "id": "eli-navarro",
+    "nome": "Eli Navarro",
+    "idade": "29",
+    "sexo": "homem",
+    "profissao": "tecnico",
+    "papel": "support",
+    "resumo": "Técnico de radiação da universidade. Foi o primeiro a ver os números subirem, e ninguém quis ouvir.",
+    "tracos": [
+     "Busca conhecimento",
+     "Mãos habilidosas"
+    ],
+    "atributos": {
+     "corpo": 1,
+     "mente": 2,
+     "essencia": 1
+    },
+    "habs": [
+     "simbolos",
+     "investigacao"
+    ],
+    "itens": [
+     "detector",
+     "ferramentas",
+     "comunicador",
+     "luz"
+    ]
+   },
+   {
+    "id": "tess-monroe",
+    "nome": "Tess Monroe",
+    "idade": "38",
+    "sexo": "mulher",
+    "profissao": "jornalista",
+    "papel": "support",
+    "resumo": "Apresenta o programa da madrugada na rádio KPHN. As ligações dos ouvintes começaram a repetir as mesmas palavras.",
+    "tracos": [
+     "Desconfiança",
+     "Busca conhecimento"
+    ],
+    "atributos": {
+     "corpo": 1,
+     "mente": 2,
+     "essencia": 1
+    },
+    "habs": [
+     "investigacao",
+     "conversa",
+     "conducao"
+    ],
+    "itens": [
+     "comunicador",
+     "luz",
+     "objeto_pessoal"
+    ]
+   },
+   {
+    "id": "ray-okafor",
+    "nome": "Ray Okafor",
+    "idade": "45",
+    "sexo": "homem",
+    "profissao": "motorista-de-aplicativo",
+    "papel": "support",
+    "resumo": "Taxista há vinte anos, agora de aplicativo. O carro é a casa dele, e esta noite pode ser a de muita gente.",
+    "tracos": [
+     "Instinto de sobrevivência",
+     "Liderança"
+    ],
+    "atributos": {
+     "corpo": 1,
+     "mente": 1,
+     "essencia": 2
+    },
+    "habs": [
+     "conducao",
+     "conversa",
+     "vigor"
+    ],
+    "itens": [
+     "veiculo",
+     "comunicador"
+    ]
+   }
+  ]
+ },
+ "cidade-x.js": {
+  "CIDADE_X": {
+   "nome": "Port Halden",
+   "centro": {
+    "x": 50,
+    "y": 52,
+    "nome": "Praça Central"
+   },
+   "bairros": {
+    "universidade": {
+     "nome": "Universidade",
+     "x": 52,
+     "y": 20,
+     "forma": [
+      [
+       30.6,
+       22.6
+      ],
+      [
+       34.3,
+       6
+      ],
+      [
+       42.6,
+       1.2
+      ],
+      [
+       55.6,
+       0
+      ],
+      [
+       64.8,
+       4.8
+      ],
+      [
+       70.4,
+       13.1
+      ],
+      [
+       69.4,
+       23.8
+      ],
+      [
+       61.1,
+       28.6
+      ],
+      [
+       42.6,
+       28.6
+      ]
+     ]
+    },
+    "westside": {
+     "nome": "Westside",
+     "x": 26,
+     "y": 29,
+     "forma": [
+      [
+       2.8,
+       32.1
+      ],
+      [
+       7.4,
+       21.4
+      ],
+      [
+       18.5,
+       16.7
+      ],
+      [
+       29.6,
+       20.2
+      ],
+      [
+       32.4,
+       32.1
+      ],
+      [
+       31.5,
+       50
+      ],
+      [
+       25.9,
+       56
+      ],
+      [
+       13.9,
+       57.1
+      ],
+      [
+       4.6,
+       52.4
+      ]
+     ]
+    },
+    "distrito9": {
+     "nome": "9º Distrito",
+     "x": 22,
+     "y": 64,
+     "forma": [
+      [
+       1.9,
+       59.5
+      ],
+      [
+       13.9,
+       58.3
+      ],
+      [
+       27.8,
+       60.1
+      ],
+      [
+       36.1,
+       67.3
+      ],
+      [
+       36.6,
+       78
+      ],
+      [
+       29.6,
+       82.7
+      ],
+      [
+       13.9,
+       83.3
+      ],
+      [
+       2.8,
+       76.2
+      ]
+     ]
+    },
+    "docas": {
+     "nome": "Docas",
+     "x": 47,
+     "y": 79,
+     "forma": [
+      [
+       18.5,
+       83.9
+      ],
+      [
+       32.4,
+       77.4
+      ],
+      [
+       50,
+       76.2
+      ],
+      [
+       61.1,
+       76.8
+      ],
+      [
+       73.1,
+       83.9
+      ],
+      [
+       71.3,
+       92.3
+      ],
+      [
+       50,
+       94.6
+      ],
+      [
+       27.8,
+       93.8
+      ],
+      [
+       18.5,
+       90.5
+      ]
+     ]
+    },
+    "centro": {
+     "nome": "Centro",
+     "x": 51,
+     "y": 38,
+     "forma": [
+      [
+       31.5,
+       32.1
+      ],
+      [
+       35.2,
+       29.2
+      ],
+      [
+       50,
+       28.6
+      ],
+      [
+       66.7,
+       29.2
+      ],
+      [
+       69.9,
+       38.1
+      ],
+      [
+       70.4,
+       58.9
+      ],
+      [
+       63.9,
+       69.6
+      ],
+      [
+       50,
+       73.2
+      ],
+      [
+       34.3,
+       70.8
+      ],
+      [
+       31,
+       59.5
+      ]
+     ]
+    },
+    "maple": {
+     "nome": "Maple Heights",
+     "x": 87,
+     "y": 21,
+     "forma": [
+      [
+       64.8,
+       13.7
+      ],
+      [
+       69.4,
+       7.1
+      ],
+      [
+       79.6,
+       6
+      ],
+      [
+       92.6,
+       8.3
+      ],
+      [
+       99.5,
+       15.5
+      ],
+      [
+       100,
+       26.2
+      ],
+      [
+       97.2,
+       34.5
+      ],
+      [
+       88,
+       35.7
+      ],
+      [
+       74.1,
+       32.7
+      ],
+      [
+       68.5,
+       26.8
+      ]
+     ]
+    },
+    "midtown": {
+     "nome": "Midtown",
+     "x": 87,
+     "y": 45,
+     "forma": [
+      [
+       71.3,
+       40.5
+      ],
+      [
+       78.7,
+       36.3
+      ],
+      [
+       92.6,
+       37.5
+      ],
+      [
+       96.3,
+       46.4
+      ],
+      [
+       93.5,
+       58.9
+      ],
+      [
+       83.3,
+       62.5
+      ],
+      [
+       72.7,
+       60.1
+      ]
+     ]
+    },
+    "eastside": {
+     "nome": "Eastside",
+     "x": 84,
+     "y": 68,
+     "forma": [
+      [
+       59.3,
+       70.2
+      ],
+      [
+       72.2,
+       63.7
+      ],
+      [
+       88.9,
+       64.9
+      ],
+      [
+       99.5,
+       69.6
+      ],
+      [
+       100,
+       83.3
+      ],
+      [
+       92.6,
+       94.6
+      ],
+      [
+       78.7,
+       97
+      ],
+      [
+       74.5,
+       85.7
+      ],
+      [
+       63.9,
+       79.2
+      ]
+     ]
+    }
+   },
+   "lugares": {
+    "universidade": {
+     "nome": "Instituto de Física",
+     "bairro": "universidade",
+     "x": 50,
+     "y": 6,
+     "icone": "Σ"
+    },
+    "laboratorio": {
+     "nome": "Laboratório de Radiação",
+     "bairro": "universidade",
+     "x": 60,
+     "y": 14,
+     "icone": "☢"
+    },
+    "kphn": {
+     "nome": "Rádio KPHN",
+     "bairro": "westside",
+     "x": 15,
+     "y": 35,
+     "icone": "◖"
+    },
+    "hollister": {
+     "nome": "Hollister & Crane",
+     "bairro": "westside",
+     "x": 25,
+     "y": 41,
+     "icone": "▤"
+    },
+    "distrito-4": {
+     "nome": "4º Distrito",
+     "bairro": "westside",
+     "x": 15,
+     "y": 49,
+     "icone": "★"
+    },
+    "galeria": {
+     "nome": "Galeria da 5ª Avenida",
+     "bairro": "westside",
+     "x": 25,
+     "y": 53,
+     "icone": "⌂"
+    },
+    "delegacia-9": {
+     "nome": "Delegacia do 9º Distrito",
+     "bairro": "distrito9",
+     "x": 14,
+     "y": 72,
+     "icone": "★"
+    },
+    "ginasio": {
+     "nome": "Ginásio Lincoln",
+     "bairro": "distrito9",
+     "x": 28,
+     "y": 77,
+     "icone": "▦"
+    },
+    "harbor": {
+     "nome": "Harbor Street",
+     "bairro": "docas",
+     "x": 35,
+     "y": 86,
+     "icone": "⚓"
+    },
+    "st-brendans": {
+     "nome": "St. Brendan's",
+     "bairro": "docas",
+     "x": 45,
+     "y": 88,
+     "icone": "✝"
+    },
+    "metro": {
+     "nome": "Estação Rua 9",
+     "bairro": "docas",
+     "x": 53,
+     "y": 90,
+     "icone": "Ⓜ"
+    },
+    "ponto-linha9": {
+     "nome": "Ponto de táxi da Linha 9",
+     "bairro": "docas",
+     "x": 64,
+     "y": 86,
+     "icone": "◘"
+    },
+    "aurora": {
+     "nome": "Edifício Aurora",
+     "bairro": "centro",
+     "x": 38,
+     "y": 45,
+     "icone": "▲"
+    },
+    "federal": {
+     "nome": "Prédio Federal",
+     "bairro": "centro",
+     "x": 50,
+     "y": 67,
+     "icone": "⊟",
+     "segredo": true
+    },
+    "atlantico": {
+     "nome": "Atlantic Tower",
+     "bairro": "centro",
+     "x": 63,
+     "y": 44,
+     "icone": "▥"
+    },
+    "biblioteca": {
+     "nome": "Biblioteca Municipal",
+     "bairro": "centro",
+     "x": 61,
+     "y": 60,
+     "icone": "❡"
+    },
+    "estacao-central": {
+     "nome": "Estação Central",
+     "bairro": "midtown",
+     "x": 76,
+     "y": 62,
+     "icone": "⇌"
+    },
+    "mercy-vale": {
+     "nome": "Hospital Mercy Vale",
+     "bairro": "westside",
+     "x": 9,
+     "y": 27,
+     "icone": "✚"
+    },
+    "delegacia-porto": {
+     "nome": "Delegacia do Porto",
+     "bairro": "docas",
+     "x": 23,
+     "y": 90,
+     "icone": "★"
+    },
+    "cafe-halden": {
+     "nome": "Café Halden",
+     "bairro": "docas",
+     "x": 71,
+     "y": 93,
+     "icone": "◒"
+    },
+    "mirante": {
+     "nome": "Mirante de Port Halden",
+     "bairro": "universidade",
+     "x": 69,
+     "y": 6,
+     "icone": "◬"
+    },
+    "armazem-16": {
+     "nome": "Armazém 16",
+     "bairro": "eastside",
+     "x": 84,
+     "y": 95,
+     "icone": "▧"
+    },
+    "porto": {
+     "nome": "O Porto (cais)",
+     "bairro": "docas",
+     "x": 62,
+     "y": 96,
+     "icone": "≈"
+    },
+    "feira-viaduto": {
+     "nome": "Feira sob o viaduto",
+     "bairro": "eastside",
+     "x": 95,
+     "y": 69,
+     "icone": "✿"
+    },
+    "campus": {
+     "nome": "Universidade de Port Halden",
+     "bairro": "universidade",
+     "x": 38,
+     "y": 21,
+     "icone": "◫"
+    },
+    "casa": {
+     "nome": "Sua casa",
+     "bairro": "maple",
+     "x": 78,
+     "y": 18,
+     "icone": "⌂"
+    },
+    "comunitario": {
+     "nome": "Centro comunitário",
+     "bairro": "maple",
+     "x": 70,
+     "y": 23,
+     "icone": "♣"
+    },
+    "drogaria": {
+     "nome": "Drogaria Goodwell",
+     "bairro": "maple",
+     "x": 81,
+     "y": 31,
+     "icone": "✚"
+    },
+    "abe": {
+     "nome": "Conveniência do Abe",
+     "bairro": "maple",
+     "x": 90,
+     "y": 32,
+     "icone": "$"
+    },
+    "st-lukes": {
+     "nome": "St. Luke's Memorial",
+     "bairro": "midtown",
+     "x": 80,
+     "y": 52,
+     "icone": "✚"
+    },
+    "st-lukes-ps": {
+     "nome": "Pronto-socorro do St. Luke's",
+     "bairro": "midtown",
+     "x": 89,
+     "y": 57,
+     "icone": "✚"
+    },
+    "estacao-9": {
+     "nome": "Estação 9 dos Bombeiros",
+     "bairro": "eastside",
+     "x": 72,
+     "y": 74,
+     "icone": "♨"
+    },
+    "viaduto": {
+     "nome": "Viaduto Leste",
+     "bairro": "eastside",
+     "x": 88,
+     "y": 75,
+     "icone": "≋"
+    },
+    "predio-eastside": {
+     "nome": "Prédio do Eastside",
+     "bairro": "eastside",
+     "x": 88,
+     "y": 85,
+     "icone": "▣",
+     "segredo": true
+    }
+   }
+  },
+  "LIGACOES_X": {
+   "prologo-x": {
+    "casa": "casa",
+    "hospital": "st-lukes",
+    "delegacia": "delegacia-9",
+    "metro": "metro",
+    "mercado": "abe",
+    "universidade": "universidade",
+    "aurora": "aurora",
+    "atlantico": "atlantico",
+    "viaduto": "viaduto",
+    "farmacia": "drogaria"
+   }
+  },
+  "PONTO_CIDADE_X": {
+   "hospital": "st-lukes-ps",
+   "defesa": "delegacia-9",
+   "universidade": "laboratorio",
+   "comercio": "galeria",
+   "escritorio": "hollister",
+   "rua": "harbor",
+   "arte": "kphn",
+   "casa": "casa"
+  },
+  "CONHECE_X": {
+   "todos": [
+    "casa"
+   ],
+   "frank-brennan": [
+    "estacao-9",
+    "viaduto",
+    "predio-eastside",
+    "st-lukes",
+    "abe",
+    "delegacia-9"
+   ],
+   "rosa-delgado": [
+    "distrito-4",
+    "delegacia-9",
+    "harbor",
+    "ginasio",
+    "atlantico",
+    "galeria"
+   ],
+   "marcus-bell": [
+    "harbor",
+    "aurora",
+    "hollister",
+    "galeria",
+    "abe",
+    "drogaria",
+    "kphn",
+    "atlantico"
+   ],
+   "denise-carter": [
+    "st-lukes-ps",
+    "st-lukes",
+    "drogaria",
+    "comunitario"
+   ],
+   "michael-doyle": [
+    "st-brendans",
+    "harbor",
+    "metro",
+    "comunitario",
+    "ginasio"
+   ],
+   "june-albright": [
+    "comunitario",
+    "drogaria",
+    "abe",
+    "st-lukes"
+   ],
+   "eli-navarro": [
+    "laboratorio",
+    "universidade",
+    "metro",
+    "abe"
+   ],
+   "tess-monroe": [
+    "kphn",
+    "hollister",
+    "galeria",
+    "metro",
+    "aurora"
+   ],
+   "ray-okafor": "tudo"
+  }
+ },
+ "missoes/origens-x.js": {
+  "ORIGENS_X": {
+   "frank-brennan": {
+    "ponto": "defesa",
+    "arte": "estacao-9",
+    "nome": "Estação 9 do Corpo de Bombeiros",
+    "onde": "na Estação 9 do Corpo de Bombeiros",
+    "desc": "O caminhão está lavado, as mangueiras enroladas, o turno quase acabando. Na parede, a placa de sempre: “EVERYONE GOES HOME.” Hoje ninguém da equipe voltou do último chamado.",
+    "abertura": "Frank Brennan está sentado no estribo do caminhão, na Estação 9, com um café que esfriou faz uma hora. Trinta anos de bombeiro. Dois para a aposentadoria.\n\nÀs 21h47 o telefone da parede toca. É o Joe Kessler, o antigo parceiro, aposentado. Ele não liga há dez anos.\n\n“Frank. Tem um prédio pegando fogo no Eastside, eu tô vendo da janela. Liguei pro 911 e disseram que não tem incêndio nenhum. Ele tá queimando, Frank. Só que ninguém está vendo.”\n\nA linha fica muda. O alarme da estação dispara sozinho: três toques curtos, um longo.",
+    "fio": {
+     "id": "fio-frank",
+     "nome": "O fogo que ninguém vê",
+     "prazo": "longa",
+     "nota": "Joe Kessler, o antigo parceiro, ligou depois de dez anos: um prédio do Eastside está queimando e ninguém mais vê."
+    },
+    "acoes": [
+     {
+      "id": "frank-livro",
+      "texto": "Procurar o chamado do Eastside no livro de ocorrências",
+      "palavras": [
+       "livro",
+       "ocorrenc",
+       "eastside",
+       "chamado",
+       "incendio"
+      ],
+      "situacao": "investigar",
+      "sucesso": {
+       "texto": "Na página de hoje, numa letra que não é de ninguém da estação: “Eastside, 21h47. Prédio vazio. Sem vítimas. Sem foco de origem.” Embaixo, a lápis: “as paredes estavam riscadas por dentro.” A letra é do Joe. O Joe não pisa aqui há dez anos.",
+       "pista": "O livro de ocorrências tem um chamado no Eastside, às 21h47, com a letra do Joe: paredes riscadas por dentro.",
+       "efeitos": {
+        "marca": "fogo-eastside",
+        "quest": {
+         "id": "fio-frank",
+         "nome": "O fogo que ninguém vê",
+         "prazo": "longa",
+         "nota": "Um chamado no Eastside, 21h47, paredes riscadas por dentro. A letra no livro é do Joe."
+        }
+       }
+      },
+      "falha": {
+       "texto": "A página de hoje foi arrancada. Sobrou só a beirada, com um pedaço de carimbo: CONTENÇÃO.",
+       "efeitos": {
+        "quest": {
+         "id": "fio-frank",
+         "nome": "O fogo que ninguém vê",
+         "prazo": "longa",
+         "nota": "A página de hoje foi arrancada. Carimbo da Contenção."
+        }
+       }
+      }
+     },
+     {
+      "id": "frank-equipar",
+      "comum": true,
+      "texto": "Vestir a capa de bombeiro e pegar o machado",
+      "palavras": [
+       "capa",
+       "machado",
+       "equip",
+       "vestir"
+      ],
+      "resultado": {
+       "texto": "O peso da capa nos ombros é o único peso que ainda faz sentido hoje. O machado vai junto. Por via das dúvidas.",
+       "efeitos": {
+        "condicao": "-abalado"
+       }
+      }
+     }
+    ],
+    "cidade": "estacao-9"
+   },
+   "rosa-delgado": {
+    "ponto": "defesa",
+    "arte": "viatura-412",
+    "nome": "Viatura 4-12, na frente do 4º Distrito",
+    "onde": "na viatura 4-12, na frente do 4º Distrito",
+    "desc": "O giroflex gira sem som. O rádio está aberto no canal do distrito, mas ninguém responde ao chamado há quarenta minutos. O banco do carona ainda está quente.",
+    "abertura": "A patrulheira Rosa Delgado está ao volante da viatura 4-12, parada na frente do 4º Distrito. O parceiro dela, o policial Dale Pruitt, estava no meio de uma frase quando parou de falar.\n\nEle abriu a porta, saiu do carro e foi andando para o centro, no passo de quem está atrasado para alguma coisa. Deixou o distintivo no painel.\n\nNo rádio, alguém repete o código de chamada da viatura dela, devagar, sem parar: “Quatro... doze. Quatro... doze.”",
+    "fio": {
+     "id": "fio-rosa",
+     "nome": "O parceiro que foi embora",
+     "prazo": "longa",
+     "nota": "Dale Pruitt saiu da viatura no meio de uma frase e foi andando para o centro. Deixou o distintivo."
+    },
+    "acoes": [
+     {
+      "id": "rosa-radio",
+      "texto": "Responder ao rádio que repete “quatro-doze”",
+      "palavras": [
+       "radio",
+       "responder",
+       "quatro",
+       "doze",
+       "412"
+      ],
+      "situacao": "convencer",
+      "sucesso": {
+       "texto": "“Aqui é a 4-12, identifique-se.” Silêncio. Depois, a voz do Dale, calma demais: “Rosa? Tá tudo bem. Vem ver. Daqui dá pra ver tudo.” Ao fundo, uma multidão respirando no mesmo ritmo.",
+       "pista": "Pelo rádio, o parceiro da Rosa chama do centro: “Daqui dá pra ver tudo.”",
+       "efeitos": {
+        "quest": {
+         "id": "fio-rosa",
+         "nome": "O parceiro que foi embora",
+         "prazo": "longa",
+         "nota": "Dale respondeu pelo rádio, do centro. Calmo demais."
+        }
+       }
+      },
+      "falha": {
+       "texto": "A voz para de repetir. Começa a repetir outra coisa: o número do seu distintivo. Você desliga o rádio com a mão tremendo.",
+       "efeitos": {
+        "condicao": "abalado"
+       }
+      }
+     },
+     {
+      "id": "rosa-distintivo",
+      "comum": true,
+      "texto": "Guardar o distintivo do Dale",
+      "palavras": [
+       "distintivo",
+       "guardar",
+       "dale",
+       "pruitt"
+      ],
+      "resultado": {
+       "texto": "Você guarda o distintivo no bolso da camisa, do lado do seu. Um dia você devolve. Olhando nos olhos dele.",
+       "efeitos": {
+        "marca": "distintivo-pruitt"
+       }
+      }
+     }
+    ],
+    "cidade": "distrito-4"
+   },
+   "marcus-bell": {
+    "ponto": "rua",
+    "arte": "harbor-street",
+    "nome": "Harbor Street, em cima da moto",
+    "onde": "em cima da moto, na Harbor Street",
+    "desc": "A bag térmica nas costas, o celular no suporte do guidão, o motor ligado. Os semáforos piscam todos juntos, amarelo, amarelo, amarelo, vermelho.",
+    "abertura": "Marcus Bell está parado na Harbor Street, em cima da moto, com a última entrega do dia na bag térmica.\n\nO aplicativo apita. O endereço de entrega é o telhado do Edifício Aurora. O nome do destinatário é Marcus Bell. O remetente também.\n\nO pacote é pequeno, pesa quase nada e está quente, como se tivesse acabado de sair de um forno. No campo de observações: “Entregar até 21h47 de amanhã. Não abra.”",
+    "fio": {
+     "id": "fio-marcus",
+     "nome": "A entrega para si mesmo",
+     "prazo": "longa",
+     "nota": "Um pacote de Marcus Bell para Marcus Bell. Destino: o telhado do Edifício Aurora. Prazo: 21h47 de amanhã."
+    },
+    "acoes": [
+     {
+      "id": "marcus-pacote",
+      "texto": "Sacudir o pacote, só um pouco",
+      "palavras": [
+       "pacote",
+       "sacudir",
+       "abrir",
+       "caixa"
+      ],
+      "situacao": "perceber",
+      "sucesso": {
+       "texto": "Lá dentro, algo pequeno e duro bate nas paredes da caixa. Faz o barulho de uma fita cassete. E, por baixo, bem baixinho, uma música tocando.",
+       "pista": "O pacote misterioso parece ter uma fita cassete dentro, tocando.",
+       "efeitos": {
+        "flag": "pacote-fita"
+       }
+      },
+      "falha": {
+       "texto": "O pacote esquenta na sua mão até quase queimar. Você o devolve para a bag rápido.",
+       "efeitos": {
+        "exposicao": 1
+       }
+      }
+     },
+     {
+      "id": "marcus-gorjeta",
+      "comum": true,
+      "tempo": 1,
+      "texto": "Fechar o dia no aplicativo e sacar as gorjetas",
+      "palavras": [
+       "gorjeta",
+       "sacar",
+       "aplicativo",
+       "fechar"
+      ],
+      "resultado": {
+       "texto": "Catorze entregas, sete gorjetas. O aplicativo transfere $ 70 e manda uma notificação nova: “Obrigado por entregar o futuro.” Você não lembra de terem mudado o slogan.",
+       "efeitos": {
+        "dinheiro": 70
+       }
+      }
+     }
+    ],
+    "cidade": "harbor"
+   },
+   "denise-carter": {
+    "ponto": "hospital",
+    "arte": "pronto-socorro",
+    "nome": "Pronto-socorro do St. Luke's",
+    "onde": "no pronto-socorro do St. Luke's Memorial",
+    "desc": "Seis horas de hora extra. Macas no corredor, o monitor de alguém apitando em algum lugar, o cheiro de café queimado da sala dos médicos. Ninguém no balcão da triagem.",
+    "abertura": "A Dra. Denise Carter está no pronto-socorro do St. Luke's, seis horas depois do fim do plantão.\n\nNo leito 9 está o Leo, nove anos, em coma há três semanas desde o acidente no ônibus escolar. Às 21h47 ele abriu os olhos, sentou na cama e disse, muito educado:\n\n“A Dra. Carter pode vir? Eu preciso contar uma coisa pra ela antes de todo mundo ir embora.”\n\nQuando a enfermeira foi te chamar, ele já tinha deitado de novo. Olhos fechados. Os dedos riscando o lençol.",
+    "fio": {
+     "id": "fio-denise",
+     "nome": "O menino do leito 9",
+     "prazo": "longa",
+     "nota": "Leo, nove anos, em coma, acordou às 21h47 e chamou pela Dra. Carter. Depois voltou a dormir."
+    },
+    "acoes": [
+     {
+      "id": "denise-leo",
+      "npc": "leo",
+      "texto": "Sentar ao lado do Leo e escutar",
+      "palavras": [
+       "leo",
+       "leito",
+       "menino",
+       "escutar",
+       "sentar"
+      ],
+      "situacao": "acalmar",
+      "sucesso": {
+       "texto": "Os lábios dele se mexem, quase sem som: “Eles não estão indo embora, doutora. Estão indo pra casa. Mas a casa não é aqui.” A mão dele aperta a sua. Gelada.",
+       "pista": "O menino do leito 9 diz que as pessoas “estão indo pra casa, mas a casa não é aqui”.",
+       "efeitos": {
+        "ressonancia": 1,
+        "quest": {
+         "id": "fio-denise",
+         "nome": "O menino do leito 9",
+         "prazo": "longa",
+         "nota": "“Estão indo pra casa. Mas a casa não é aqui.”"
+        }
+       }
+      },
+      "falha": {
+       "texto": "Nada. Só os dedos riscando o lençol, sempre o mesmo traço. Você conta: três curtos, um longo.",
+       "efeitos": {
+        "condicao": "abalado"
+       }
+      }
+     },
+     {
+      "id": "denise-farmacia",
+      "comum": true,
+      "texto": "Pegar remédios no armário da farmácia interna",
+      "palavras": [
+       "remedio",
+       "farmacia",
+       "armario",
+       "pegar"
+      ],
+      "resultado": {
+       "texto": "Você assina o livro de retirada por hábito, mesmo sabendo que ninguém vai conferir hoje. Curativos, analgésicos, um calmante.",
+       "efeitos": {
+        "pertence": {
+         "remedio": 1,
+         "calmante": 1
+        }
+       }
+      }
+     }
+    ],
+    "cidade": "st-lukes-ps"
+   },
+   "michael-doyle": {
+    "ponto": "igreja",
+    "arte": "st-brendans",
+    "nome": "Igreja de St. Brendan's",
+    "onde": "na igreja de St. Brendan's, na beira do porto",
+    "desc": "Velas acesas, bancos vazios, o cheiro de cera e de maresia. A porta do confessionário está entreaberta. Lá fora, a sirene de nevoeiro do porto toca fora de hora.",
+    "abertura": "O padre Michael Doyle está sozinho na St. Brendan's, apagando as velas da missa das oito.\n\nÀs 21h, um homem entrou no confessionário. Não confessou nada que tivesse feito. Confessou o que ia fazer amanhã, às 21h47, em detalhes, com a voz tranquila de quem lê uma lista de compras. Depois agradeceu e foi embora.\n\nNo banco do confessionário ficou um terço. As contas estão riscadas com símbolos pequenos, feitos à unha.",
+    "fio": {
+     "id": "fio-michael",
+     "nome": "A confissão do amanhã",
+     "prazo": "longa",
+     "nota": "Um homem confessou o que vai fazer amanhã às 21h47. Deixou um terço riscado com símbolos."
+    },
+    "acoes": [
+     {
+      "id": "michael-terco",
+      "texto": "Examinar o terço riscado",
+      "palavras": [
+       "terco",
+       "contas",
+       "simbol",
+       "examin"
+      ],
+      "situacao": "ler",
+      "sucesso": {
+       "texto": "Cada conta tem um símbolo. Você reza o terço inteiro passando os dedos por eles, e no fim entende uma frase, como quem lembra de uma oração esquecida: ∃ ψ(t₀). Existe uma mente. Agora.",
+       "pista": "No terço deixado no confessionário: ∃ ψ(t₀), “existe uma mente, agora”.",
+       "efeitos": {
+        "aprenderX": [
+         "existir",
+         "mente",
+         "x-agora"
+        ],
+        "marca": "terco-riscado"
+       }
+      },
+      "falha": {
+       "texto": "As contas esquentam entre os seus dedos, uma a uma, como se alguém do outro lado estivesse rezando junto. Você larga o terço no banco.",
+       "efeitos": {
+        "dissonancia": 1
+       }
+      }
+     },
+     {
+      "id": "michael-sino",
+      "comum": true,
+      "texto": "Tocar o sino para chamar quem estiver na rua",
+      "palavras": [
+       "sino",
+       "tocar",
+       "chamar"
+      ],
+      "resultado": {
+       "texto": "Você puxa a corda. O sino toca, grave, por cima do porto inteiro. Duas pessoas param na calçada, piscam, como quem acorda, e entram na igreja sem saber por quê. Hoje, isso conta.",
+       "efeitos": {
+        "ressonancia": 1,
+        "condicao": "-abalado"
+       }
+      }
+     }
+    ],
+    "cidade": "st-brendans"
+   },
+   "june-albright": {
+    "ponto": "comunitario",
+    "arte": "centro-comunitario",
+    "nome": "Centro comunitário da Maple Street",
+    "onde": "no bingo de terça do centro comunitário da Maple Street",
+    "desc": "Cartelas pela metade, xícaras de chá esfriando, o globo do bingo parado no meio de um giro. Das trinta senhoras de sempre, sobraram você e a Sra. Petrakis.",
+    "abertura": "June Albright foi enfermeira por quarenta anos. Hoje é a voluntária dos primeiros socorros do bingo de terça, no centro comunitário da Maple Street.\n\nÀs 21h47, no meio de uma rodada, todo mundo parou de marcar a cartela ao mesmo tempo. Levantaram, empurraram as cadeiras para baixo da mesa, educados, e saíram em fila.\n\nNa sua bolsa, que ficou o tempo todo no seu colo, tem uma carta que não estava lá antes. A letra é do Harold, o seu marido. O Harold morreu há seis anos. A carta está datada de amanhã.",
+    "fio": {
+     "id": "fio-june",
+     "nome": "A carta do Harold",
+     "prazo": "longa",
+     "nota": "Uma carta do falecido marido, Harold, datada de amanhã, apareceu na bolsa."
+    },
+    "acoes": [
+     {
+      "id": "june-carta",
+      "texto": "Ler a carta do Harold",
+      "palavras": [
+       "carta",
+       "harold",
+       "ler",
+       "marido"
+      ],
+      "situacao": "ler",
+      "sucesso": {
+       "texto": "“Junie. Não vá à praça. Eu sei que você vai, porque você sempre vai aonde precisam de você. Então leve a maleta. E quando a música parar, não solte a mão de quem estiver do seu lado. Te vejo do outro lado. Do outro lado mesmo. — H.”",
+       "pista": "A carta do Harold avisa: quando a música parar, não soltar a mão de quem estiver ao lado.",
+       "efeitos": {
+        "marca": "carta-harold",
+        "quest": {
+         "id": "fio-june",
+         "nome": "A carta do Harold",
+         "prazo": "longa",
+         "nota": "“Te vejo do outro lado. Do outro lado mesmo.”"
+        }
+       }
+      },
+      "falha": {
+       "texto": "As linhas se mexem como se ele ainda estivesse escrevendo. Você dobra a carta e guarda no peito. Hoje, não.",
+       "efeitos": {
+        "condicao": "abalado"
+       }
+      }
+     },
+     {
+      "id": "june-petrakis",
+      "npc": "petrakis",
+      "comum": true,
+      "texto": "Acalmar a Sra. Petrakis",
+      "palavras": [
+       "petrakis",
+       "acalmar",
+       "cha",
+       "senhora"
+      ],
+      "resultado": {
+       "texto": "Ela segura sua mão com força. “June, querida, você viu? Eles nem terminaram o chá. Ninguém sai sem terminar o chá.” Você serve mais uma xícara para as duas. O chá ajuda as duas.",
+       "efeitos": {
+        "condicao": [
+         "-abalado",
+         "-cansaco"
+        ]
+       }
+      }
+     }
+    ],
+    "cidade": "comunitario"
+   },
+   "eli-navarro": {
+    "ponto": "universidade",
+    "arte": "laboratorio",
+    "nome": "Laboratório de Radiação",
+    "onde": "no laboratório de radiação da Universidade de Port Halden",
+    "desc": "Os sensores marcam um pico que não deveria existir. A impressora cospe gráficos sem parar. Ninguém atende o telefone da diretoria.",
+    "abertura": "Eli Navarro está há três dias no laboratório de radiação da universidade. Foi ele quem viu primeiro: os números subindo, sempre às 21h47, sempre no mesmo padrão.\n\nEle mandou os dados para a diretoria na segunda. Na terça, chegou a resposta, de um endereço que não é da universidade:\n\n“Apague os arquivos. Não fale com a imprensa. Obrigado pela colaboração. — C.”\n\nEle não apagou. O pendrive está no bolso dele agora, pesando como se fosse de chumbo.",
+    "fio": {
+     "id": "fio-eli",
+     "nome": "Os números que ninguém quis ouvir",
+     "prazo": "longa",
+     "nota": "Alguém assinando “C.” mandou apagar os dados. Eli guardou tudo num pendrive."
+    },
+    "acoes": [
+     {
+      "id": "eli-email",
+      "texto": "Rastrear de onde veio o e-mail assinado “C.”",
+      "palavras": [
+       "email",
+       "rastrear",
+       "remetente",
+       "assinado"
+      ],
+      "situacao": "investigar",
+      "sucesso": {
+       "texto": "O servidor de origem fica num prédio federal no centro, terceiro subsolo. O nome do domínio: contencao.gov. O e-mail foi enviado às 21h47 de três dias atrás. Antes de você mandar os dados.",
+       "pista": "O e-mail mandando apagar os dados veio da Diretoria de Contenção, antes de Eli enviá-los.",
+       "efeitos": {
+        "marca": "email-contencao",
+        "quest": {
+         "id": "fio-eli",
+         "nome": "Os números que ninguém quis ouvir",
+         "prazo": "longa",
+         "nota": "O e-mail veio da Contenção. E chegou antes dos dados."
+        }
+       }
+      },
+      "falha": {
+       "texto": "A cada tentativa, o e-mail fica mais curto. Na quarta, sobra só a assinatura: “C.” Na quinta, nem ela.",
+       "efeitos": {
+        "exposicao": 1
+       }
+      }
+     },
+     {
+      "id": "eli-copia",
+      "comum": true,
+      "texto": "Fazer uma segunda cópia do pendrive",
+      "palavras": [
+       "copia",
+       "pendrive",
+       "backup",
+       "copiar"
+      ],
+      "resultado": {
+       "texto": "Você copia tudo para um segundo pendrive e esconde dentro do forro do casaco. Se alguém pegar um, ainda sobra o outro.",
+       "efeitos": {
+        "marca": "pendrive-dados"
+       }
+      }
+     }
+    ],
+    "cidade": "laboratorio"
+   },
+   "tess-monroe": {
+    "ponto": "arte",
+    "arte": "kphn",
+    "nome": "Estúdio da rádio KPHN",
+    "onde": "no estúdio da rádio KPHN, ao vivo",
+    "desc": "A luz vermelha de NO AR acesa, o café no copo de papel, o painel de ligações piscando. Todas as linhas piscam ao mesmo tempo. O técnico foi embora sem tirar os fones.",
+    "abertura": "Tess Monroe apresenta o “Port Halden After Dark”, da meia-noite às quatro, na KPHN. Hoje ela entrou mais cedo, porque o programa das nove não teve apresentador.\n\nHá três noites, um ouvinte liga sempre às 21h47 pela linha 3. Nunca fala. Só respira, no ritmo de três curtas e uma longa.\n\nHoje, às 21h47, a linha 3 acende de novo. Dessa vez a voz fala. É a sua voz, Tess, dizendo devagar: “Você vai entender amanhã. Não desliga.”",
+    "fio": {
+     "id": "fio-tess",
+     "nome": "A ligação da linha 3",
+     "prazo": "longa",
+     "nota": "Às 21h47, pela linha 3, uma voz igual à de Tess: “Você vai entender amanhã. Não desliga.”"
+    },
+    "acoes": [
+     {
+      "id": "tess-linha3",
+      "texto": "Não desligar a linha 3",
+      "palavras": [
+       "linha",
+       "nao deslig",
+       "ouvir",
+       "manter"
+      ],
+      "convergencia": 1,
+      "sucesso": {
+       "texto": "Você fica na linha. A sua voz, do outro lado, começa a cantar a melodia da rádio pirata, baixinho. Você percebe que está cantando junto, e que não sabe de onde conhece a letra.",
+       "efeitos": {
+        "flag": "ouviu-ouvinte",
+        "quest": {
+         "id": "fio-tess",
+         "nome": "A ligação da linha 3",
+         "prazo": "longa",
+         "nota": "Você não desligou. A voz cantou a melodia da rádio pirata."
+        }
+       }
+      },
+      "falha": {
+       "texto": "Você bate o telefone. Todas as outras linhas param de piscar ao mesmo tempo. Só a 3 continua acesa.",
+       "efeitos": {
+        "quest": {
+         "id": "fio-tess",
+         "nome": "A ligação da linha 3",
+         "prazo": "longa",
+         "nota": "Você desligou. A linha 3 continuou acesa."
+        }
+       }
+      }
+     },
+     {
+      "id": "tess-aviso",
+      "comum": true,
+      "texto": "Ir ao ar e mandar todo mundo ficar em casa",
+      "palavras": [
+       "ar",
+       "aviso",
+       "microfone",
+       "ficar em casa",
+       "falar"
+      ],
+      "resultado": {
+       "texto": "“Aqui é Tess Monroe, KPHN. Se você está ouvindo isso: tranque a porta. Fique longe do centro. Não siga ninguém.” Você repete três vezes. Na terceira, percebe que falou no ritmo: três curtas, uma longa.",
+       "efeitos": {
+        "ressonancia": 1
+       }
+      }
+     }
+    ],
+    "cidade": "kphn"
+   },
+   "ray-okafor": {
+    "ponto": "rua",
+    "arte": "taxi",
+    "nome": "O seu táxi, na Linha 9",
+    "onde": "no seu táxi, parado no ponto da Linha 9",
+    "desc": "O taxímetro ligado, o rosário pendurado no retrovisor, a foto das filhas no painel. Lá fora, ninguém faz sinal. Todos andam para o mesmo lado.",
+    "abertura": "Ray Okafor dirige táxi em Port Halden há vinte anos. Hoje é motorista de aplicativo, mas o carro ainda é o mesmo, e o taxímetro antigo ainda funciona.\n\nÀs 21h40 entrou um passageiro no banco de trás. Terno cinza, sem bagagem. Pediu “Praça Central, por favor” e não disse mais nada.\n\nÀs 21h47 você olhou pelo retrovisor. O banco de trás está vazio. As portas estão travadas. E o taxímetro continua correndo, como se a corrida ainda não tivesse acabado.",
+    "fio": {
+     "id": "fio-ray",
+     "nome": "O passageiro da Linha 9",
+     "prazo": "longa",
+     "nota": "Um passageiro de terno cinza pediu a Praça Central e sumiu do banco de trás. O taxímetro não para."
+    },
+    "acoes": [
+     {
+      "id": "ray-banco",
+      "texto": "Revistar o banco de trás",
+      "palavras": [
+       "banco",
+       "tras",
+       "revistar",
+       "passageiro"
+      ],
+      "situacao": "perceber",
+      "sucesso": {
+       "texto": "Entre o encosto e o assento, um crachá preso a um cordão azul: “Diretoria de Contenção”. Sem foto. No verso, a lápis: “Corrida paga até o fim. Não pare o taxímetro.”",
+       "pista": "O passageiro que sumiu do táxi tinha um crachá da Diretoria de Contenção.",
+       "efeitos": {
+        "marca": "cracha-contencao",
+        "quest": {
+         "id": "fio-ray",
+         "nome": "O passageiro da Linha 9",
+         "prazo": "longa",
+         "nota": "Ele era da Contenção. “Corrida paga até o fim. Não pare o taxímetro.”"
+        }
+       }
+      },
+      "falha": {
+       "texto": "O banco ainda está morno. No vidro de trás, por dentro, alguém escreveu com o dedo, no embaçado: ∃. Você limpa com a manga. O vidro embaça de novo.",
+       "efeitos": {
+        "exposicao": 1
+       }
+      }
+     },
+     {
+      "id": "ray-filhas",
+      "comum": true,
+      "texto": "Ligar para as filhas",
+      "palavras": [
+       "filhas",
+       "ligar",
+       "telefone",
+       "familia"
+      ],
+      "resultado": {
+       "texto": "A mais velha atende no segundo toque. “Pai? Tá tudo bem aqui. A gente trancou a porta, como você ensinou.” Você respira pela primeira vez em uma hora.",
+       "efeitos": {
+        "condicao": "-abalado"
+       }
+      }
+     }
+    ],
+    "cidade": "ponto-linha9"
+   }
+  }
+ },
+ "vozes.js": {
+  "PERFIS": {
+   "helen": {
+    "f": 230,
+    "onda": "triangle",
+    "ms": 70,
+    "varia": 0.12
+   },
+   "martha": {
+    "f": 205,
+    "onda": "triangle",
+    "ms": 85,
+    "varia": 0.1
+   },
+   "ouvinte-x": {
+    "f": 250,
+    "onda": "sine",
+    "ms": 110,
+    "varia": 0.06
+   },
+   "petrakis": {
+    "f": 245,
+    "onda": "triangle",
+    "ms": 65,
+    "varia": 0.2
+   },
+   "hilde": {
+    "f": 265,
+    "onda": "triangle",
+    "ms": 75,
+    "varia": 0.16
+   },
+   "moore": {
+    "f": 115,
+    "onda": "sawtooth",
+    "ms": 80,
+    "varia": 0.05
+   },
+   "abe": {
+    "f": 105,
+    "onda": "triangle",
+    "ms": 95,
+    "varia": 0.12
+   },
+   "sal": {
+    "f": 95,
+    "onda": "triangle",
+    "ms": 105,
+    "varia": 0.14
+   },
+   "danny": {
+    "f": 160,
+    "onda": "triangle",
+    "ms": 55,
+    "varia": 0.18
+   },
+   "hollis": {
+    "f": 125,
+    "onda": "sine",
+    "ms": 115,
+    "varia": 0.15
+   },
+   "oswald": {
+    "f": 110,
+    "onda": "sine",
+    "ms": 90,
+    "varia": 0.02
+   },
+   "teddy": {
+    "f": 140,
+    "onda": "sine",
+    "ms": 100,
+    "varia": 0
+   },
+   "homem-terno": {
+    "f": 88,
+    "onda": "sine",
+    "ms": 100,
+    "varia": 0
+   },
+   "riscador": {
+    "f": 80,
+    "onda": "sawtooth",
+    "ms": 60,
+    "varia": 0.3,
+    "aspero": true
+   },
+   "rita": {
+    "f": 220,
+    "onda": "triangle",
+    "ms": 65,
+    "varia": 0.12
+   },
+   "guarda": {
+    "f": 120,
+    "onda": "square",
+    "ms": 70,
+    "varia": 0.06
+   },
+   "saqueador": {
+    "f": 135,
+    "onda": "sawtooth",
+    "ms": 55,
+    "varia": 0.2
+   },
+   "walt": {
+    "f": 100,
+    "onda": "triangle",
+    "ms": 95,
+    "varia": 0.08
+   },
+   "leo": {
+    "f": 310,
+    "onda": "sine",
+    "ms": 120,
+    "varia": 0.04
+   }
+  }
+ },
+ "lingua.js": {
+  "RAIZES": {
+   "mente": {
+    "nome": "mente",
+    "tipo": "nucleo",
+    "x": "ψ",
+    "y": "ᛗ",
+    "z": "◌"
+   },
+   "corpo": {
+    "nome": "corpo",
+    "tipo": "nucleo",
+    "x": "σ",
+    "y": "ᚢ",
+    "z": "⬡"
+   },
+   "estrela": {
+    "nome": "estrela / sol",
+    "tipo": "nucleo",
+    "x": "S",
+    "y": "ᛋ",
+    "z": "◉"
+   },
+   "momento": {
+    "nome": "tempo / momento",
+    "tipo": "nucleo",
+    "x": "m",
+    "y": "ᛃ",
+    "z": "⟡"
+   },
+   "evento": {
+    "nome": "evento / destino",
+    "tipo": "nucleo",
+    "x": "e",
+    "y": "ᛈ",
+    "z": "◈"
+   },
+   "observador": {
+    "nome": "observador",
+    "tipo": "nucleo",
+    "x": "Ω",
+    "y": "ᛗᛞ",
+    "z": "⟁"
+   },
+   "interface": {
+    "nome": "interface",
+    "tipo": "nucleo",
+    "x": "ℐ",
+    "y": "ᛗᛜ",
+    "z": "◎"
+   },
+   "campo": {
+    "nome": "campo desconhecido",
+    "tipo": "nucleo",
+    "x": "Φ",
+    "y": "ᛈᚦ",
+    "z": "◍"
+   },
+   "casa": {
+    "nome": "casa / lar",
+    "tipo": "nucleo",
+    "x": "Λ",
+    "y": "ᛟ",
+    "z": "⌂"
+   },
+   "lugar": {
+    "nome": "lugar / espaço",
+    "tipo": "nucleo",
+    "x": "ℝ³",
+    "y": "ᚱᛟ",
+    "z": "⏣"
+   },
+   "objeto": {
+    "nome": "objeto / coisa",
+    "tipo": "nucleo",
+    "x": "θ",
+    "y": "ᚷ",
+    "z": "▢"
+   },
+   "agua": {
+    "nome": "água",
+    "tipo": "nucleo",
+    "x": "≋",
+    "y": "ᛚ",
+    "z": "◒"
+   },
+   "fogo": {
+    "nome": "fogo / calor",
+    "tipo": "nucleo",
+    "x": "Q",
+    "y": "ᚲ",
+    "z": "◓"
+   },
+   "luz": {
+    "nome": "luz",
+    "tipo": "nucleo",
+    "x": "λ",
+    "y": "ᛞ",
+    "z": "◐"
+   },
+   "som": {
+    "nome": "som / voz",
+    "tipo": "nucleo",
+    "x": "ν",
+    "y": "ᚨ",
+    "z": "◔"
+   },
+   "vida": {
+    "nome": "vida",
+    "tipo": "nucleo",
+    "x": "β",
+    "y": "ᛒ",
+    "z": "⊕"
+   },
+   "morte": {
+    "nome": "morte",
+    "tipo": "nucleo",
+    "x": "¬β",
+    "y": "ᛇ",
+    "z": "⊖",
+    "xComposto": true
+   },
+   "maquina": {
+    "nome": "máquina",
+    "tipo": "nucleo",
+    "x": "μ",
+    "y": "ᚷᛖ",
+    "z": "⬢"
+   },
+   "movimento": {
+    "nome": "movimento",
+    "tipo": "nucleo",
+    "x": "v",
+    "y": "ᛖ",
+    "z": "↝"
+   },
+   "caminho": {
+    "nome": "caminho / jornada",
+    "tipo": "nucleo",
+    "x": "γ",
+    "y": "ᚱ",
+    "z": "⤳"
+   },
+   "linguagem": {
+    "nome": "linguagem / palavra",
+    "tipo": "nucleo",
+    "x": "ℒ",
+    "y": "ᚨᚲ",
+    "z": "⌬"
+   },
+   "conhecimento": {
+    "nome": "conhecimento",
+    "tipo": "nucleo",
+    "x": "κ",
+    "y": "ᚲᛗ",
+    "z": "⟐"
+   },
+   "protecao": {
+    "nome": "proteção",
+    "tipo": "nucleo",
+    "x": "Π",
+    "y": "ᛉ",
+    "z": "⊡"
+   },
+   "conflito": {
+    "nome": "conflito / guerra",
+    "tipo": "nucleo",
+    "x": "∇",
+    "y": "ᛏ",
+    "z": "⨯"
+   },
+   "riqueza": {
+    "nome": "riqueza / troca",
+    "tipo": "nucleo",
+    "x": "Σ",
+    "y": "ᚠ",
+    "z": "⊞"
+   },
+   "ordem": {
+    "nome": "ordem / lei",
+    "tipo": "nucleo",
+    "x": "≡",
+    "y": "ᛏᚨ",
+    "z": "≣"
+   },
+   "ruptura": {
+    "nome": "ruptura",
+    "tipo": "nucleo",
+    "x": "∂",
+    "y": "ᚺ",
+    "z": "⋔"
+   },
+   "caos": {
+    "nome": "caos",
+    "tipo": "nucleo",
+    "x": "χ",
+    "y": "ᚦ",
+    "z": "⁂"
+   },
+   "alegria": {
+    "nome": "alegria",
+    "tipo": "nucleo",
+    "x": "η",
+    "y": "ᚹ",
+    "z": "⊹"
+   },
+   "potencial": {
+    "nome": "possível / semente",
+    "tipo": "nucleo",
+    "x": "◇",
+    "y": "ᛜ",
+    "z": "◦"
+   },
+   "necessidade": {
+    "nome": "necessário",
+    "tipo": "nucleo",
+    "x": "□",
+    "y": "ᚾ",
+    "z": "▪"
+   },
+   "existir": {
+    "nome": "existir",
+    "tipo": "nucleo",
+    "x": "∃",
+    "y": "ᛞᛒ",
+    "z": "◆"
+   },
+   "observar": {
+    "nome": "observar / perceber",
+    "tipo": "relacao",
+    "x": "𝒪",
+    "y": "ᛞ",
+    "z": "⟜",
+    "frase": "que observa"
+   },
+   "compreender": {
+    "nome": "compreender",
+    "tipo": "relacao",
+    "x": "𝒞",
+    "y": "ᚲ",
+    "z": "⟛",
+    "frase": "que compreende"
+   },
+   "transformar": {
+    "nome": "transformar",
+    "tipo": "relacao",
+    "x": "𝒯",
+    "y": "ᛇ",
+    "z": "⟠",
+    "frase": "que transforma"
+   },
+   "lembrar": {
+    "nome": "lembrar",
+    "tipo": "relacao",
+    "x": "𝓛",
+    "y": "ᛃ",
+    "z": "⟲",
+    "frase": "que lembra"
+   },
+   "gerar": {
+    "nome": "gerar / criar",
+    "tipo": "relacao",
+    "x": "𝒢",
+    "y": "ᛒ",
+    "z": "⊸",
+    "frase": "que gera"
+   },
+   "fixar": {
+    "nome": "fixar / prender",
+    "tipo": "relacao",
+    "x": "𝒡",
+    "y": "ᛁ",
+    "z": "⊣",
+    "frase": "que fixa"
+   },
+   "conter": {
+    "nome": "conter / ter",
+    "tipo": "relacao",
+    "x": "∋",
+    "y": "ᛟ",
+    "z": "⊃",
+    "frase": "que contém"
+   },
+   "emergir": {
+    "nome": "emergir de",
+    "tipo": "relacao",
+    "x": "⊢",
+    "y": "ᛜ",
+    "z": "≺",
+    "frase": "que emerge de"
+   },
+   "sincronizar": {
+    "nome": "sincronizar",
+    "tipo": "relacao",
+    "x": "≅",
+    "y": "ᚷ",
+    "z": "⟡⟡",
+    "frase": "em sincronia com"
+   },
+   "resistir": {
+    "nome": "resistir",
+    "tipo": "relacao",
+    "x": "⊥",
+    "y": "ᛉ",
+    "z": "⟞",
+    "frase": "que resiste a"
+   },
+   "aproximar": {
+    "nome": "aproximar",
+    "tipo": "relacao",
+    "x": "⇀",
+    "y": "ᛖ",
+    "z": "⇢",
+    "frase": "que se aproxima de"
+   },
+   "ativo": {
+    "nome": "ativo",
+    "tipo": "estado",
+    "x": "⁺",
+    "y": "ᛞ",
+    "z": "↑"
+   },
+   "latente": {
+    "nome": "latente",
+    "tipo": "estado",
+    "x": "⁰",
+    "y": "ᛁ",
+    "z": "~"
+   },
+   "instavel": {
+    "nome": "instável",
+    "tipo": "estado",
+    "x": "Δ",
+    "y": "ᚺ",
+    "z": "≈"
+   },
+   "colapso": {
+    "nome": "colapso",
+    "tipo": "estado",
+    "x": "⌀",
+    "y": "ᛇ",
+    "z": "⨂"
+   },
+   "integracao": {
+    "nome": "integração",
+    "tipo": "estado",
+    "x": "I",
+    "y": "ᛜ",
+    "z": "⊚"
+   },
+   "desconhecido": {
+    "nome": "desconhecido",
+    "tipo": "estado",
+    "x": "?",
+    "y": "ᛈ",
+    "z": "⋯"
+   },
+   "nao": {
+    "nome": "não / sem",
+    "tipo": "modo",
+    "x": "¬",
+    "y": "ᚾ",
+    "z": "⊘"
+   },
+   "muito": {
+    "nome": "muito / muitos",
+    "tipo": "modo",
+    "x": "ⁿ",
+    "y": "(runa dobrada)",
+    "z": "⇈"
+   },
+   "pouco": {
+    "nome": "pouco / pequeno",
+    "tipo": "modo",
+    "x": "√",
+    "y": "᛫",
+    "z": "↓"
+   }
+  },
+  "X_EXTRAS": [
+   {
+    "s": "t₀",
+    "nome": "agora",
+    "tipo": "tempo"
+   },
+   {
+    "s": "t₋",
+    "nome": "passado",
+    "tipo": "tempo"
+   },
+   {
+    "s": "t₊",
+    "nome": "futuro",
+    "tipo": "tempo"
+   },
+   {
+    "s": "tᵢ",
+    "nome": "começo",
+    "tipo": "tempo",
+    "id": "x-comeco"
+   },
+   {
+    "s": "∮(t)",
+    "nome": "laço do tempo",
+    "tipo": "operador",
+    "id": "x-laco"
+   },
+   {
+    "s": "∫",
+    "nome": "acumular (integral)",
+    "tipo": "operador"
+   },
+   {
+    "s": "∑",
+    "nome": "conjunto de todos (soma)",
+    "tipo": "operador"
+   },
+   {
+    "s": "∀",
+    "nome": "para todo / sempre",
+    "tipo": "operador"
+   },
+   {
+    "s": "∄",
+    "nome": "não existe",
+    "tipo": "operador"
+   }
+  ],
+  "RUNAS_EXTRAS": {
+   "ᚦ": "TH (caos)",
+   "ᛜ": "NG (semente)"
+  },
+  "NOMES_X": "𝔸𝔹ℂ𝔻𝔼𝔽𝔾ℍ𝕀𝕁𝕂𝕃𝕄ℕ𝕆ℙℚℝ𝕊𝕋𝕌𝕍𝕎𝕏𝕐ℤ",
+  "NOMES_Z": "⠁⠃⠉⠙⠑⠋⠛⠓⠊⠚⠅⠇⠍⠝⠕⠏⠟⠗⠎⠞⠥⠧⠺⠭⠽⠵",
+  "CONCEITOS": [
+   {
+    "id": "convergencia",
+    "cat": "Convergência",
+    "pt": [
+     "converg"
+    ],
+    "f": {
+     "r": "aproximar",
+     "a": "mundo"
+    },
+    "x": "∑ℝ³ → ℝ³"
+   },
+   {
+    "id": "entidade",
+    "cat": "Convergência",
+    "pt": [
+     "entidade"
+    ],
+    "f": {
+     "n": [
+      "estrela",
+      "mente"
+     ]
+    }
+   },
+   {
+    "id": "ecoado",
+    "cat": "Convergência",
+    "pt": [
+     "ecoad",
+     "eco$",
+     "ecos$"
+    ],
+    "f": {
+     "n": "pessoa",
+     "r": "sincronizar",
+     "a": "estrela"
+    }
+   },
+   {
+    "id": "desperto",
+    "cat": "Convergência",
+    "pt": [
+     "despert"
+    ],
+    "f": {
+     "n": "pessoa",
+     "e": "ativo",
+     "r": "observar",
+     "a": "estrela"
+    }
+   },
+   {
+    "id": "runatico",
+    "cat": "Convergência",
+    "pt": [
+     "runatic"
+    ],
+    "f": {
+     "n": "pessoa",
+     "e": "instavel",
+     "r": "gerar",
+     "a": "runa"
+    }
+   },
+   {
+    "id": "interface",
+    "cat": "Convergência",
+    "pt": [
+     "interface"
+    ],
+    "f": {
+     "n": "interface"
+    }
+   },
+   {
+    "id": "lime",
+    "cat": "Convergência",
+    "pt": [
+     "lime$",
+     "limes$",
+     "fenda",
+     "rasgo"
+    ],
+    "f": {
+     "n": "lugar",
+     "e": "instavel",
+     "r": "emergir",
+     "a": "campo"
+    }
+   },
+   {
+    "id": "tabula",
+    "cat": "Convergência",
+    "pt": [
+     "tabula"
+    ],
+    "f": {
+     "n": "objeto",
+     "e": "ativo",
+     "r": "conter",
+     "a": "runa"
+    }
+   },
+   {
+    "id": "runa",
+    "cat": "Convergência",
+    "pt": [
+     "runa",
+     "simbolo",
+     "glifo"
+    ],
+    "f": {
+     "n": [
+      "linguagem",
+      "objeto"
+     ]
+    }
+   },
+   {
+    "id": "ressonancia",
+    "cat": "Convergência",
+    "pt": [
+     "resson"
+    ],
+    "f": {
+     "n": "som",
+     "r": "sincronizar",
+     "a": "estrela"
+    }
+   },
+   {
+    "id": "dissonancia",
+    "cat": "Convergência",
+    "pt": [
+     "disson"
+    ],
+    "f": {
+     "n": "som",
+     "r": "resistir",
+     "a": "estrela"
+    }
+   },
+   {
+    "id": "radiacao",
+    "cat": "Convergência",
+    "pt": [
+     "radiac",
+     "radioativ"
+    ],
+    "f": {
+     "n": "luz",
+     "e": "instavel",
+     "r": "emergir",
+     "a": "estrela"
+    }
+   },
+   {
+    "id": "sinal",
+    "cat": "Convergência",
+    "pt": [
+     "sinal",
+     "sinais"
+    ],
+    "f": {
+     "n": "luz",
+     "r": "conter",
+     "a": "linguagem"
+    }
+   },
+   {
+    "id": "padrao",
+    "cat": "Convergência",
+    "pt": [
+     "padr"
+    ],
+    "f": {
+     "n": "ordem",
+     "mod": "muito"
+    }
+   },
+   {
+    "id": "pulso",
+    "cat": "Convergência",
+    "pt": [
+     "pulso",
+     "pulsa"
+    ],
+    "f": {
+     "n": "movimento",
+     "e": "ativo"
+    }
+   },
+   {
+    "id": "campo",
+    "cat": "Convergência",
+    "pt": [
+     "campo"
+    ],
+    "f": {
+     "n": "campo"
+    }
+   },
+   {
+    "id": "observador",
+    "cat": "Convergência",
+    "pt": [
+     "observador"
+    ],
+    "f": {
+     "n": "observador"
+    }
+   },
+   {
+    "id": "mudanca",
+    "cat": "Convergência",
+    "pt": [
+     "mudanc"
+    ],
+    "f": {
+     "n": "ruptura"
+    },
+    "x": "Δ",
+    "tipo": "resultado"
+   },
+   {
+    "id": "vazio",
+    "cat": "Convergência",
+    "pt": [
+     "vazi",
+     "nada$",
+     "ausenc"
+    ],
+    "f": {
+     "n": "existir",
+     "neg": true
+    },
+    "x": "⌀",
+    "tipo": "resultado"
+   },
+   {
+    "id": "existir",
+    "cat": "Convergência",
+    "pt": [
+     "exist",
+     "ha$",
+     "haver"
+    ],
+    "f": {
+     "n": "existir"
+    },
+    "tipo": "existir"
+   },
+   {
+    "id": "pessoa",
+    "cat": "Pessoas",
+    "pt": [
+     "pessoa",
+     "gente",
+     "human",
+     "individuo",
+     "alguem",
+     "homem",
+     "homens",
+     "mulher",
+     "ele$",
+     "ela$",
+     "eles$",
+     "elas$"
+    ],
+    "f": {
+     "n": [
+      "mente",
+      "corpo"
+     ]
+    }
+   },
+   {
+    "id": "eu",
+    "cat": "Pessoas",
+    "pt": [
+     "eu$",
+     "me$",
+     "mim$",
+     "comigo"
+    ],
+    "f": {
+     "n": "mente"
+    }
+   },
+   {
+    "id": "voce",
+    "cat": "Pessoas",
+    "pt": [
+     "voce",
+     "tu$",
+     "te$",
+     "ti$",
+     "contigo"
+    ],
+    "f": {
+     "n": "observador"
+    }
+   },
+   {
+    "id": "crianca",
+    "cat": "Pessoas",
+    "pt": [
+     "crianc",
+     "menin",
+     "bebe",
+     "garot"
+    ],
+    "f": {
+     "n": "pessoa",
+     "mod": "pouco"
+    }
+   },
+   {
+    "id": "velho",
+    "cat": "Pessoas",
+    "pt": [
+     "velh",
+     "idos",
+     "ancia"
+    ],
+    "f": {
+     "n": "pessoa",
+     "r": "conter",
+     "a": "passado"
+    }
+   },
+   {
+    "id": "amigo",
+    "cat": "Pessoas",
+    "pt": [
+     "amig",
+     "aliad",
+     "companheir"
+    ],
+    "f": {
+     "n": "pessoa",
+     "r": "conter",
+     "a": "alegria"
+    }
+   },
+   {
+    "id": "inimigo",
+    "cat": "Pessoas",
+    "pt": [
+     "inimig",
+     "adversari"
+    ],
+    "f": {
+     "n": "pessoa",
+     "r": "gerar",
+     "a": "conflito"
+    }
+   },
+   {
+    "id": "familia",
+    "cat": "Pessoas",
+    "pt": [
+     "famili",
+     "pai$",
+     "mae$",
+     "irma",
+     "filh",
+     "parente"
+    ],
+    "f": {
+     "n": "casa",
+     "r": "conter",
+     "a": "vida"
+    }
+   },
+   {
+    "id": "doente",
+    "cat": "Pessoas",
+    "pt": [
+     "doente",
+     "enfermo",
+     "paciente"
+    ],
+    "f": {
+     "n": "pessoa",
+     "e": "instavel"
+    }
+   },
+   {
+    "id": "multidao",
+    "cat": "Pessoas",
+    "pt": [
+     "multid",
+     "povo",
+     "populac",
+     "turba",
+     "aglomer",
+     "mob$",
+     "mobs$"
+    ],
+    "f": {
+     "n": "pessoa",
+     "mod": "muito"
+    }
+   },
+   {
+    "id": "medico",
+    "cat": "Pessoas",
+    "pt": [
+     "medic",
+     "doutor",
+     "enfermeir",
+     "curandeir",
+     "psiquiatra"
+    ],
+    "f": {
+     "n": "pessoa",
+     "r": "transformar",
+     "a": "doenca"
+    }
+   },
+   {
+    "id": "soldado",
+    "cat": "Pessoas",
+    "pt": [
+     "soldad",
+     "guerreir",
+     "cavaleir",
+     "policia",
+     "guarda$",
+     "guardas$",
+     "militar",
+     "agente"
+    ],
+    "f": {
+     "n": "pessoa",
+     "r": "conter",
+     "a": "conflito"
+    }
+   },
+   {
+    "id": "sacerdote",
+    "cat": "Pessoas",
+    "pt": [
+     "monge",
+     "padre",
+     "sacerdot",
+     "pastor",
+     "freira",
+     "religios",
+     "oraculo"
+    ],
+    "f": {
+     "n": "pessoa",
+     "r": "observar",
+     "a": "deus"
+    }
+   },
+   {
+    "id": "lider",
+    "cat": "Pessoas",
+    "pt": [
+     "rei$",
+     "rainha",
+     "lider",
+     "chefe",
+     "governant",
+     "comandant",
+     "capitao",
+     "abade"
+    ],
+    "f": {
+     "n": "pessoa",
+     "r": "conter",
+     "a": "ordem"
+    }
+   },
+   {
+    "id": "estranho",
+    "cat": "Pessoas",
+    "pt": [
+     "estranh"
+    ],
+    "f": {
+     "n": "pessoa",
+     "e": "desconhecido"
+    }
+   },
+   {
+    "id": "tripulacao",
+    "cat": "Pessoas",
+    "pt": [
+     "tripula",
+     "equipe"
+    ],
+    "f": {
+     "n": "pessoa",
+     "mod": "muito",
+     "r": "conter",
+     "a": "nave"
+    }
+   },
+   {
+    "id": "astronauta",
+    "cat": "Pessoas",
+    "pt": [
+     "astronaut",
+     "cosmonaut"
+    ],
+    "f": {
+     "n": "pessoa",
+     "r": "aproximar",
+     "a": "estrela"
+    }
+   },
+   {
+    "id": "cientista",
+    "cat": "Pessoas",
+    "pt": [
+     "cientist",
+     "pesquisador",
+     "analista",
+     "estudios",
+     "sabio"
+    ],
+    "f": {
+     "n": "pessoa",
+     "r": "compreender",
+     "a": "evento"
+    }
+   },
+   {
+    "id": "corpo",
+    "cat": "Corpo e mente",
+    "pt": [
+     "corpo"
+    ],
+    "f": {
+     "n": "corpo"
+    }
+   },
+   {
+    "id": "mente",
+    "cat": "Corpo e mente",
+    "pt": [
+     "mente$",
+     "mentes$",
+     "mental",
+     "consciencia",
+     "psique",
+     "alma"
+    ],
+    "f": {
+     "n": "mente"
+    }
+   },
+   {
+    "id": "cabeca",
+    "cat": "Corpo e mente",
+    "pt": [
+     "cabec",
+     "cerebr"
+    ],
+    "f": {
+     "n": "corpo",
+     "r": "conter",
+     "a": "mente"
+    }
+   },
+   {
+    "id": "olho",
+    "cat": "Corpo e mente",
+    "pt": [
+     "olho",
+     "olhos",
+     "olhar"
+    ],
+    "f": {
+     "n": "corpo",
+     "r": "observar"
+    }
+   },
+   {
+    "id": "mao",
+    "cat": "Corpo e mente",
+    "pt": [
+     "mao$",
+     "maos$",
+     "dedo"
+    ],
+    "f": {
+     "n": "corpo",
+     "r": "fixar"
+    }
+   },
+   {
+    "id": "boca",
+    "cat": "Corpo e mente",
+    "pt": [
+     "boca",
+     "labio"
+    ],
+    "f": {
+     "n": "corpo",
+     "r": "gerar",
+     "a": "som"
+    }
+   },
+   {
+    "id": "sangue",
+    "cat": "Corpo e mente",
+    "pt": [
+     "sangue"
+    ],
+    "f": {
+     "n": "agua",
+     "r": "conter",
+     "a": "vida"
+    }
+   },
+   {
+    "id": "coracao",
+    "cat": "Corpo e mente",
+    "pt": [
+     "coracao"
+    ],
+    "f": {
+     "n": [
+      "corpo",
+      "vida"
+     ]
+    }
+   },
+   {
+    "id": "sonho",
+    "cat": "Corpo e mente",
+    "pt": [
+     "sonh",
+     "visao",
+     "visoes"
+    ],
+    "f": {
+     "n": "mente",
+     "e": "latente",
+     "r": "gerar",
+     "a": "lugar"
+    }
+   },
+   {
+    "id": "memoria",
+    "cat": "Corpo e mente",
+    "pt": [
+     "memori",
+     "lembranc",
+     "recordac"
+    ],
+    "f": {
+     "n": "mente",
+     "r": "conter",
+     "a": "passado"
+    },
+    "x": "∫ψdt"
+   },
+   {
+    "id": "pensamento",
+    "cat": "Corpo e mente",
+    "pt": [
+     "pensa",
+     "ideia",
+     "razao"
+    ],
+    "f": {
+     "n": "mente",
+     "e": "ativo"
+    }
+   },
+   {
+    "id": "sono",
+    "cat": "Corpo e mente",
+    "pt": [
+     "sono",
+     "dorm"
+    ],
+    "f": {
+     "n": "mente",
+     "e": "latente"
+    }
+   },
+   {
+    "id": "doenca",
+    "cat": "Corpo e mente",
+    "pt": [
+     "doen",
+     "enferm",
+     "ferid",
+     "machuc",
+     "epidemi",
+     "infecc"
+    ],
+    "f": {
+     "n": "vida",
+     "e": "instavel"
+    }
+   },
+   {
+    "id": "loucura",
+    "cat": "Corpo e mente",
+    "pt": [
+     "louc",
+     "insan",
+     "delir",
+     "surto"
+    ],
+    "f": {
+     "n": "mente",
+     "e": "instavel"
+    }
+   },
+   {
+    "id": "dor",
+    "cat": "Corpo e mente",
+    "pt": [
+     "dor$",
+     "dores",
+     "sofr"
+    ],
+    "f": {
+     "n": "corpo",
+     "e": "instavel"
+    }
+   },
+   {
+    "id": "cura",
+    "cat": "Corpo e mente",
+    "pt": [
+     "cura",
+     "curar",
+     "sarar",
+     "tratament"
+    ],
+    "f": {
+     "r": "transformar",
+     "a": "doenca"
+    }
+   },
+   {
+    "id": "lugar",
+    "cat": "Lugares",
+    "pt": [
+     "lugar",
+     "local",
+     "sitio",
+     "zona",
+     "area$",
+     "regiao"
+    ],
+    "f": {
+     "n": "lugar"
+    }
+   },
+   {
+    "id": "mundo",
+    "cat": "Lugares",
+    "pt": [
+     "mundo",
+     "realidade",
+     "universo",
+     "eixo",
+     "dominio"
+    ],
+    "f": {
+     "n": "lugar",
+     "mod": "muito"
+    },
+    "x": "∑ℝ³"
+   },
+   {
+    "id": "casa",
+    "cat": "Lugares",
+    "pt": [
+     "casa",
+     "lar$",
+     "moradia",
+     "residenc",
+     "apartament",
+     "predio"
+    ],
+    "f": {
+     "n": "casa"
+    }
+   },
+   {
+    "id": "cidade",
+    "cat": "Lugares",
+    "pt": [
+     "cidade",
+     "urban",
+     "metropol",
+     "vila$",
+     "aldeia"
+    ],
+    "f": {
+     "n": "casa",
+     "mod": "muito"
+    }
+   },
+   {
+    "id": "rua",
+    "cat": "Lugares",
+    "pt": [
+     "rua$",
+     "ruas$",
+     "estrada",
+     "avenida",
+     "caminho",
+     "trilha",
+     "corredor",
+     "passagem"
+    ],
+    "f": {
+     "n": "caminho"
+    }
+   },
+   {
+    "id": "hospital",
+    "cat": "Lugares",
+    "pt": [
+     "hospital",
+     "clinica",
+     "enfermaria"
+    ],
+    "f": {
+     "n": "casa",
+     "r": "conter",
+     "a": "doente"
+    }
+   },
+   {
+    "id": "escola",
+    "cat": "Lugares",
+    "pt": [
+     "escola",
+     "universidade",
+     "faculdade",
+     "academia"
+    ],
+    "f": {
+     "n": "casa",
+     "r": "conter",
+     "a": "livro"
+    }
+   },
+   {
+    "id": "biblioteca",
+    "cat": "Lugares",
+    "pt": [
+     "bibliotec",
+     "arquivo"
+    ],
+    "f": {
+     "n": "casa",
+     "r": "conter",
+     "a": "conhecimento"
+    }
+   },
+   {
+    "id": "mercado",
+    "cat": "Lugares",
+    "pt": [
+     "mercado",
+     "loja",
+     "comercio",
+     "feira",
+     "concessionaria",
+     "taverna"
+    ],
+    "f": {
+     "n": "casa",
+     "r": "conter",
+     "a": "riqueza"
+    }
+   },
+   {
+    "id": "delegacia",
+    "cat": "Lugares",
+    "pt": [
+     "delegacia",
+     "tribunal",
+     "quartel"
+    ],
+    "f": {
+     "n": "casa",
+     "r": "conter",
+     "a": "lei"
+    }
+   },
+   {
+    "id": "prisao",
+    "cat": "Lugares",
+    "pt": [
+     "prisao",
+     "cela",
+     "cadeia",
+     "masmorra"
+    ],
+    "f": {
+     "n": "casa",
+     "r": "fixar",
+     "a": "pessoa"
+    }
+   },
+   {
+    "id": "templo",
+    "cat": "Lugares",
+    "pt": [
+     "templo",
+     "igreja",
+     "mosteiro",
+     "capela",
+     "santuario",
+     "catedral"
+    ],
+    "f": {
+     "n": "casa",
+     "r": "conter",
+     "a": "deus"
+    }
+   },
+   {
+    "id": "castelo",
+    "cat": "Lugares",
+    "pt": [
+     "castelo",
+     "fortaleza",
+     "muralha"
+    ],
+    "f": {
+     "n": "casa",
+     "r": "conter",
+     "a": "protecao"
+    }
+   },
+   {
+    "id": "metro",
+    "cat": "Lugares",
+    "pt": [
+     "metro",
+     "estacao",
+     "plataforma",
+     "tunel",
+     "subterran"
+    ],
+    "f": {
+     "n": "caminho",
+     "r": "conter",
+     "a": "maquina"
+    }
+   },
+   {
+    "id": "porta",
+    "cat": "Lugares",
+    "pt": [
+     "porta",
+     "portao",
+     "entrada",
+     "saida"
+    ],
+    "f": {
+     "n": "objeto",
+     "r": "conter",
+     "a": "caminho"
+    }
+   },
+   {
+    "id": "cripta",
+    "cat": "Lugares",
+    "pt": [
+     "cripta",
+     "tumul",
+     "cemiteri",
+     "sepult"
+    ],
+    "f": {
+     "n": "casa",
+     "r": "conter",
+     "a": "morte"
+    }
+   },
+   {
+    "id": "floresta",
+    "cat": "Lugares",
+    "pt": [
+     "floresta",
+     "bosque",
+     "arvore",
+     "selva"
+    ],
+    "f": {
+     "n": "lugar",
+     "mod": "muito",
+     "r": "conter",
+     "a": "vida"
+    }
+   },
+   {
+    "id": "ceu",
+    "cat": "Lugares",
+    "pt": [
+     "ceu",
+     "espaco",
+     "cosmo",
+     "kosmo",
+     "firmamento"
+    ],
+    "f": {
+     "n": "lugar",
+     "r": "conter",
+     "a": "estrela"
+    }
+   },
+   {
+    "id": "planeta",
+    "cat": "Lugares",
+    "pt": [
+     "planeta",
+     "terra$",
+     "lua$",
+     "luas$"
+    ],
+    "f": {
+     "n": [
+      "lugar",
+      "objeto"
+     ],
+     "r": "aproximar",
+     "a": "estrela"
+    }
+   },
+   {
+    "id": "nave",
+    "cat": "Lugares",
+    "pt": [
+     "nave",
+     "modulo",
+     "foguete",
+     "base$"
+    ],
+    "f": {
+     "n": "maquina",
+     "r": "aproximar",
+     "a": "estrela"
+    }
+   },
+   {
+    "id": "agua",
+    "cat": "Natureza",
+    "pt": [
+     "agua",
+     "chuva"
+    ],
+    "f": {
+     "n": "agua"
+    }
+   },
+   {
+    "id": "mar",
+    "cat": "Natureza",
+    "pt": [
+     "mar$",
+     "mares",
+     "oceano",
+     "rio$",
+     "rios$",
+     "lago"
+    ],
+    "f": {
+     "n": "agua",
+     "mod": "muito"
+    }
+   },
+   {
+    "id": "fogo",
+    "cat": "Natureza",
+    "pt": [
+     "fogo",
+     "chama",
+     "incend",
+     "calor",
+     "queim",
+     "quente"
+    ],
+    "f": {
+     "n": "fogo"
+    }
+   },
+   {
+    "id": "frio",
+    "cat": "Natureza",
+    "pt": [
+     "frio",
+     "gelo",
+     "neve",
+     "congel",
+     "gelad"
+    ],
+    "f": {
+     "n": "fogo",
+     "neg": true
+    }
+   },
+   {
+    "id": "luz",
+    "cat": "Natureza",
+    "pt": [
+     "luz",
+     "luzes",
+     "brilh",
+     "clar",
+     "ilumin"
+    ],
+    "f": {
+     "n": "luz"
+    }
+   },
+   {
+    "id": "escuridao",
+    "cat": "Natureza",
+    "pt": [
+     "escur",
+     "sombra",
+     "treva"
+    ],
+    "f": {
+     "n": "luz",
+     "neg": true
+    }
+   },
+   {
+    "id": "estrela",
+    "cat": "Natureza",
+    "pt": [
+     "estrel",
+     "sol$",
+     "astro"
+    ],
+    "f": {
+     "n": "estrela"
+    }
+   },
+   {
+    "id": "som",
+    "cat": "Natureza",
+    "pt": [
+     "som$",
+     "sons$",
+     "ruido",
+     "barulho",
+     "voz$",
+     "vozes",
+     "grito",
+     "frequenc"
+    ],
+    "f": {
+     "n": "som"
+    }
+   },
+   {
+    "id": "musica",
+    "cat": "Natureza",
+    "pt": [
+     "music",
+     "cancao",
+     "melodi",
+     "refrao",
+     "radio$"
+    ],
+    "f": {
+     "n": "som",
+     "r": "sincronizar",
+     "a": "alegria"
+    }
+   },
+   {
+    "id": "silencio",
+    "cat": "Natureza",
+    "pt": [
+     "silenc",
+     "quiet"
+    ],
+    "f": {
+     "n": "som",
+     "neg": true
+    }
+   },
+   {
+    "id": "ar",
+    "cat": "Natureza",
+    "pt": [
+     "ar$",
+     "vento",
+     "respir"
+    ],
+    "f": {
+     "n": "movimento",
+     "e": "latente"
+    }
+   },
+   {
+    "id": "pedra",
+    "cat": "Natureza",
+    "pt": [
+     "pedra",
+     "rocha",
+     "metal",
+     "ferro",
+     "aco$"
+    ],
+    "f": {
+     "n": "objeto",
+     "r": "fixar"
+    }
+   },
+   {
+    "id": "vida",
+    "cat": "Natureza",
+    "pt": [
+     "vida",
+     "viv"
+    ],
+    "f": {
+     "n": "vida"
+    }
+   },
+   {
+    "id": "morte",
+    "cat": "Natureza",
+    "pt": [
+     "mort",
+     "morre",
+     "morri",
+     "falec",
+     "cadaver"
+    ],
+    "f": {
+     "n": "morte"
+    }
+   },
+   {
+    "id": "animal",
+    "cat": "Natureza",
+    "pt": [
+     "animal",
+     "bicho",
+     "ave$",
+     "aves$"
+    ],
+    "f": {
+     "n": [
+      "corpo",
+      "vida"
+     ]
+    }
+   },
+   {
+    "id": "tempo",
+    "cat": "Tempo",
+    "pt": [
+     "tempo",
+     "hora",
+     "instante",
+     "momento"
+    ],
+    "f": {
+     "n": "momento"
+    }
+   },
+   {
+    "id": "agora",
+    "cat": "Tempo",
+    "pt": [
+     "agora",
+     "presente$",
+     "hoje"
+    ],
+    "f": {
+     "n": "momento",
+     "e": "ativo"
+    },
+    "x": "t₀",
+    "tipo": "tempo"
+   },
+   {
+    "id": "passado",
+    "cat": "Tempo",
+    "pt": [
+     "passad",
+     "antes$",
+     "ontem",
+     "antig"
+    ],
+    "f": {
+     "n": "momento",
+     "e": "latente"
+    },
+    "x": "t₋",
+    "tipo": "tempo"
+   },
+   {
+    "id": "futuro",
+    "cat": "Tempo",
+    "pt": [
+     "futur",
+     "depois$",
+     "amanha",
+     "proxim"
+    ],
+    "f": {
+     "n": "momento",
+     "r": "aproximar"
+    },
+    "x": "t₊",
+    "tipo": "tempo"
+   },
+   {
+    "id": "nunca",
+    "cat": "Tempo",
+    "pt": [
+     "nunca",
+     "jamais"
+    ],
+    "f": {
+     "n": "momento",
+     "neg": true
+    },
+    "x": "∄t",
+    "tipo": "tempo"
+   },
+   {
+    "id": "sempre",
+    "cat": "Tempo",
+    "pt": [
+     "sempre",
+     "etern",
+     "infinit"
+    ],
+    "f": {
+     "n": "momento",
+     "mod": "muito"
+    },
+    "x": "∀t"
+   },
+   {
+    "id": "dia",
+    "cat": "Tempo",
+    "pt": [
+     "dia$",
+     "dias$",
+     "manha$",
+     "amanhec"
+    ],
+    "f": {
+     "n": "momento",
+     "r": "conter",
+     "a": "luz"
+    }
+   },
+   {
+    "id": "noite",
+    "cat": "Tempo",
+    "pt": [
+     "noite",
+     "madrugad"
+    ],
+    "f": {
+     "n": "momento",
+     "r": "conter",
+     "a": "escuridao"
+    }
+   },
+   {
+    "id": "ciclo",
+    "cat": "Tempo",
+    "pt": [
+     "ano$",
+     "anos$"
+    ],
+    "f": {
+     "n": "momento",
+     "r": "lembrar"
+    }
+   },
+   {
+    "id": "laco",
+    "cat": "Tempo",
+    "pt": [
+     "ciclo",
+     "laco$",
+     "lacos$",
+     "loop",
+     "loops$"
+    ],
+    "f": {
+     "n": "caminho",
+     "r": "lembrar",
+     "a": "momento"
+    },
+    "x": "∮(t)"
+   },
+   {
+    "id": "fim",
+    "cat": "Tempo",
+    "pt": [
+     "fim$",
+     "final",
+     "termin",
+     "acab"
+    ],
+    "f": {
+     "n": "momento",
+     "e": "colapso"
+    }
+   },
+   {
+    "id": "inicio",
+    "cat": "Tempo",
+    "pt": [
+     "inicio",
+     "comec",
+     "origem"
+    ],
+    "f": {
+     "n": "momento",
+     "r": "emergir"
+    },
+    "x": "tᵢ",
+    "tipo": "tempo"
+   },
+   {
+    "id": "objeto",
+    "cat": "Objetos",
+    "pt": [
+     "objeto",
+     "coisa",
+     "item"
+    ],
+    "f": {
+     "n": "objeto"
+    }
+   },
+   {
+    "id": "arma",
+    "cat": "Objetos",
+    "pt": [
+     "arma",
+     "espada",
+     "pistola",
+     "faca",
+     "adaga",
+     "lanca",
+     "rifle",
+     "espingarda",
+     "machado"
+    ],
+    "f": {
+     "n": "objeto",
+     "r": "gerar",
+     "a": "conflito"
+    }
+   },
+   {
+    "id": "armadura",
+    "cat": "Objetos",
+    "pt": [
+     "escudo",
+     "armadura",
+     "colete",
+     "elmo",
+     "capacete",
+     "traje"
+    ],
+    "f": {
+     "n": "objeto",
+     "r": "conter",
+     "a": "protecao"
+    }
+   },
+   {
+    "id": "livro",
+    "cat": "Objetos",
+    "pt": [
+     "livro",
+     "pergaminh",
+     "carta$",
+     "cartas$",
+     "papel",
+     "documento",
+     "diario",
+     "registro"
+    ],
+    "f": {
+     "n": "objeto",
+     "r": "conter",
+     "a": "linguagem"
+    }
+   },
+   {
+    "id": "chave",
+    "cat": "Objetos",
+    "pt": [
+     "chave"
+    ],
+    "f": {
+     "n": "objeto",
+     "r": "transformar",
+     "a": "porta"
+    }
+   },
+   {
+    "id": "telefone",
+    "cat": "Objetos",
+    "pt": [
+     "telefon",
+     "celular",
+     "smartphone",
+     "comunicador"
+    ],
+    "f": {
+     "n": "maquina",
+     "r": "gerar",
+     "a": "som"
+    }
+   },
+   {
+    "id": "tela",
+    "cat": "Objetos",
+    "pt": [
+     "televis",
+     "tv$",
+     "tela",
+     "monitor",
+     "telejornal"
+    ],
+    "f": {
+     "n": "maquina",
+     "r": "gerar",
+     "a": "luz"
+    }
+   },
+   {
+    "id": "carro",
+    "cat": "Objetos",
+    "pt": [
+     "carro",
+     "veiculo",
+     "onibus",
+     "caminhao",
+     "trem$",
+     "moto$"
+    ],
+    "f": {
+     "n": "maquina",
+     "r": "gerar",
+     "a": "movimento"
+    }
+   },
+   {
+    "id": "dinheiro",
+    "cat": "Objetos",
+    "pt": [
+     "dinheir",
+     "moeda",
+     "ouro",
+     "prata",
+     "riqueza",
+     "pagar"
+    ],
+    "f": {
+     "n": "riqueza"
+    }
+   },
+   {
+    "id": "vela",
+    "cat": "Objetos",
+    "pt": [
+     "vela$",
+     "velas$",
+     "tocha",
+     "lampada",
+     "lanterna"
+    ],
+    "f": {
+     "n": "objeto",
+     "r": "gerar",
+     "a": "luz"
+    }
+   },
+   {
+    "id": "computador",
+    "cat": "Objetos",
+    "pt": [
+     "computador",
+     "dados$",
+     "sistema",
+     "programa",
+     "codigo"
+    ],
+    "f": {
+     "n": "maquina",
+     "r": "conter",
+     "a": "conhecimento"
+    }
+   },
+   {
+    "id": "medidor",
+    "cat": "Objetos",
+    "pt": [
+     "medidor",
+     "sensor",
+     "detector",
+     "geiger",
+     "contador"
+    ],
+    "f": {
+     "n": "maquina",
+     "r": "observar",
+     "a": "radiacao"
+    }
+   },
+   {
+    "id": "observar",
+    "cat": "Ações",
+    "pt": [
+     "observ",
+     "olha",
+     "ver$",
+     "vendo",
+     "viu$",
+     "vi$",
+     "viram",
+     "vimos",
+     "visto",
+     "vej",
+     "enxerg",
+     "perceb",
+     "percep",
+     "assist"
+    ],
+    "f": {
+     "r": "observar"
+    }
+   },
+   {
+    "id": "compreender",
+    "cat": "Ações",
+    "pt": [
+     "compreend",
+     "entend",
+     "saber",
+     "sabe$",
+     "sei$",
+     "conhec"
+    ],
+    "f": {
+     "r": "compreender"
+    }
+   },
+   {
+    "id": "transformar",
+    "cat": "Ações",
+    "pt": [
+     "transform",
+     "mudar",
+     "muda$",
+     "mudou",
+     "mudando",
+     "alter",
+     "virou"
+    ],
+    "f": {
+     "r": "transformar"
+    }
+   },
+   {
+    "id": "lembrar",
+    "cat": "Ações",
+    "pt": [
+     "lembr",
+     "record"
+    ],
+    "f": {
+     "r": "lembrar"
+    }
+   },
+   {
+    "id": "esquecer",
+    "cat": "Ações",
+    "pt": [
+     "esquec"
+    ],
+    "f": {
+     "r": "lembrar",
+     "neg": true
+    }
+   },
+   {
+    "id": "gerar",
+    "cat": "Ações",
+    "pt": [
+     "gera$",
+     "gerar",
+     "gerou",
+     "gerando",
+     "geram",
+     "criar",
+     "criou",
+     "cria$",
+     "produz",
+     "fabric"
+    ],
+    "f": {
+     "r": "gerar"
+    }
+   },
+   {
+    "id": "fixar",
+    "cat": "Ações",
+    "pt": [
+     "fix",
+     "prend",
+     "parar",
+     "parou"
+    ],
+    "f": {
+     "r": "fixar"
+    }
+   },
+   {
+    "id": "conter",
+    "cat": "Ações",
+    "pt": [
+     "contem",
+     "conter",
+     "guardar",
+     "ter$",
+     "tem$",
+     "tinha",
+     "possu"
+    ],
+    "f": {
+     "r": "conter"
+    }
+   },
+   {
+    "id": "emergir",
+    "cat": "Ações",
+    "pt": [
+     "emerg",
+     "surg",
+     "aparec",
+     "brot",
+     "nasc"
+    ],
+    "f": {
+     "r": "emergir"
+    }
+   },
+   {
+    "id": "sincronizar",
+    "cat": "Ações",
+    "pt": [
+     "sincron",
+     "junt",
+     "unir",
+     "uniu"
+    ],
+    "f": {
+     "r": "sincronizar"
+    }
+   },
+   {
+    "id": "resistir",
+    "cat": "Ações",
+    "pt": [
+     "resist"
+    ],
+    "f": {
+     "r": "resistir"
+    }
+   },
+   {
+    "id": "aproximar",
+    "cat": "Ações",
+    "pt": [
+     "aproxim",
+     "cheg",
+     "vir$",
+     "vem$",
+     "venh",
+     "veio"
+    ],
+    "f": {
+     "r": "aproximar"
+    }
+   },
+   {
+    "id": "andar",
+    "cat": "Ações",
+    "pt": [
+     "anda",
+     "andar",
+     "camin",
+     "mov"
+    ],
+    "f": {
+     "n": "movimento",
+     "e": "ativo"
+    }
+   },
+   {
+    "id": "fugir",
+    "cat": "Ações",
+    "pt": [
+     "fug",
+     "escap"
+    ],
+    "f": {
+     "r": "resistir",
+     "a": "perigo"
+    }
+   },
+   {
+    "id": "falar",
+    "cat": "Ações",
+    "pt": [
+     "falar",
+     "falou",
+     "fala$",
+     "falando",
+     "falam",
+     "dizer",
+     "disse",
+     "diz$",
+     "conversa",
+     "pergunt",
+     "respond"
+    ],
+    "f": {
+     "r": "gerar",
+     "a": "linguagem"
+    }
+   },
+   {
+    "id": "ouvir",
+    "cat": "Ações",
+    "pt": [
+     "ouv",
+     "escut"
+    ],
+    "f": {
+     "r": "observar",
+     "a": "som"
+    }
+   },
+   {
+    "id": "ler",
+    "cat": "Ações",
+    "pt": [
+     "ler$",
+     "leu$",
+     "lendo",
+     "leitura"
+    ],
+    "f": {
+     "r": "compreender",
+     "a": "linguagem"
+    }
+   },
+   {
+    "id": "escrever",
+    "cat": "Ações",
+    "pt": [
+     "escrev",
+     "escrit"
+    ],
+    "f": {
+     "r": "fixar",
+     "a": "linguagem"
+    }
+   },
+   {
+    "id": "lutar",
+    "cat": "Ações",
+    "pt": [
+     "lut",
+     "atac",
+     "agred",
+     "bater",
+     "golpe"
+    ],
+    "f": {
+     "r": "gerar",
+     "a": "conflito"
+    }
+   },
+   {
+    "id": "proteger",
+    "cat": "Ações",
+    "pt": [
+     "proteg",
+     "defend",
+     "salv"
+    ],
+    "f": {
+     "n": "protecao",
+     "e": "ativo"
+    }
+   },
+   {
+    "id": "matar",
+    "cat": "Ações",
+    "pt": [
+     "matar",
+     "matou",
+     "mata$",
+     "matando",
+     "assassin"
+    ],
+    "f": {
+     "r": "gerar",
+     "a": "morte"
+    }
+   },
+   {
+    "id": "ajudar",
+    "cat": "Ações",
+    "pt": [
+     "ajud",
+     "socorr"
+    ],
+    "f": {
+     "r": "gerar",
+     "a": "protecao"
+    }
+   },
+   {
+    "id": "sentir",
+    "cat": "Ações",
+    "pt": [
+     "sent"
+    ],
+    "f": {
+     "r": "observar",
+     "a": "corpo"
+    }
+   },
+   {
+    "id": "cantar",
+    "cat": "Ações",
+    "pt": [
+     "cant"
+    ],
+    "f": {
+     "r": "gerar",
+     "a": "musica"
+    }
+   },
+   {
+    "id": "abrir",
+    "cat": "Ações",
+    "pt": [
+     "abr"
+    ],
+    "f": {
+     "r": "transformar",
+     "a": "porta"
+    }
+   },
+   {
+    "id": "fechar",
+    "cat": "Ações",
+    "pt": [
+     "fech",
+     "tranc"
+    ],
+    "f": {
+     "r": "fixar",
+     "a": "porta"
+    }
+   },
+   {
+    "id": "voltar",
+    "cat": "Ações",
+    "pt": [
+     "volt",
+     "retorn"
+    ],
+    "f": {
+     "r": "lembrar",
+     "a": "caminho"
+    }
+   },
+   {
+    "id": "esperar",
+    "cat": "Ações",
+    "pt": [
+     "esper",
+     "aguard"
+    ],
+    "f": {
+     "r": "fixar",
+     "a": "momento"
+    }
+   },
+   {
+    "id": "procurar",
+    "cat": "Ações",
+    "pt": [
+     "procur",
+     "busc",
+     "investig",
+     "pesquis"
+    ],
+    "f": {
+     "r": "compreender",
+     "a": "evento"
+    }
+   },
+   {
+    "id": "chamar",
+    "cat": "Ações",
+    "pt": [
+     "chamar",
+     "chamou",
+     "chamado",
+     "convoc"
+    ],
+    "f": {
+     "r": "aproximar",
+     "a": "som"
+    }
+   },
+   {
+    "id": "medo",
+    "cat": "Sentimentos",
+    "pt": [
+     "medo",
+     "pavor",
+     "terror",
+     "horror",
+     "panico",
+     "assust"
+    ],
+    "f": {
+     "n": "mente",
+     "r": "resistir",
+     "a": "escuridao"
+    }
+   },
+   {
+    "id": "amor",
+    "cat": "Sentimentos",
+    "pt": [
+     "amor",
+     "amar$",
+     "amo$",
+     "ama$",
+     "amad",
+     "carinh",
+     "paix"
+    ],
+    "f": {
+     "n": "mente",
+     "r": "sincronizar",
+     "a": "mente"
+    }
+   },
+   {
+    "id": "raiva",
+    "cat": "Sentimentos",
+    "pt": [
+     "odio",
+     "raiv",
+     "furi",
+     "ira$"
+    ],
+    "f": {
+     "n": "mente",
+     "r": "gerar",
+     "a": "conflito"
+    }
+   },
+   {
+    "id": "alegria",
+    "cat": "Sentimentos",
+    "pt": [
+     "alegr",
+     "feliz",
+     "felicid",
+     "riso",
+     "rir$",
+     "sorri"
+    ],
+    "f": {
+     "n": "alegria"
+    }
+   },
+   {
+    "id": "tristeza",
+    "cat": "Sentimentos",
+    "pt": [
+     "trist",
+     "chor",
+     "luto",
+     "saudade"
+    ],
+    "f": {
+     "n": "alegria",
+     "neg": true
+    }
+   },
+   {
+    "id": "esperanca",
+    "cat": "Sentimentos",
+    "pt": [
+     "esperanc",
+     "fe$",
+     "crenca",
+     "acredit"
+    ],
+    "f": {
+     "n": "mente",
+     "r": "aproximar",
+     "a": "futuro"
+    }
+   },
+   {
+    "id": "solidao",
+    "cat": "Sentimentos",
+    "pt": [
+     "sozinh",
+     "solidao",
+     "isolad"
+    ],
+    "f": {
+     "n": "mente",
+     "r": "conter",
+     "a": "vazio"
+    }
+   },
+   {
+    "id": "confianca",
+    "cat": "Sentimentos",
+    "pt": [
+     "confi"
+    ],
+    "f": {
+     "n": "mente",
+     "r": "sincronizar",
+     "a": "pessoa"
+    }
+   },
+   {
+    "id": "desconfianca",
+    "cat": "Sentimentos",
+    "pt": [
+     "desconfi",
+     "suspeit",
+     "duvid"
+    ],
+    "f": {
+     "n": "mente",
+     "neg": true,
+     "r": "sincronizar",
+     "a": "pessoa"
+    }
+   },
+   {
+    "id": "coragem",
+    "cat": "Sentimentos",
+    "pt": [
+     "corag",
+     "bravur",
+     "ousad"
+    ],
+    "f": {
+     "n": "mente",
+     "r": "resistir",
+     "a": "medo"
+    }
+   },
+   {
+    "id": "deus",
+    "cat": "Sociedade",
+    "pt": [
+     "deus",
+     "deuses",
+     "divin",
+     "sagrad",
+     "santo"
+    ],
+    "f": {
+     "n": "luz",
+     "mod": "muito",
+     "r": "conter",
+     "a": "mente"
+    }
+   },
+   {
+    "id": "magia",
+    "cat": "Sociedade",
+    "pt": [
+     "magia",
+     "magic",
+     "feitic",
+     "encant",
+     "bruxa"
+    ],
+    "f": {
+     "n": "runa",
+     "e": "ativo"
+    }
+   },
+   {
+    "id": "lei",
+    "cat": "Sociedade",
+    "pt": [
+     "lei$",
+     "leis$",
+     "regra",
+     "ordem",
+     "justic"
+    ],
+    "f": {
+     "n": "ordem"
+    }
+   },
+   {
+    "id": "guerra",
+    "cat": "Sociedade",
+    "pt": [
+     "guerra",
+     "batalha",
+     "combate",
+     "conflito"
+    ],
+    "f": {
+     "n": "conflito",
+     "mod": "muito"
+    }
+   },
+   {
+    "id": "trabalho",
+    "cat": "Sociedade",
+    "pt": [
+     "trabalh",
+     "emprego",
+     "oficio",
+     "profiss",
+     "servico"
+    ],
+    "f": {
+     "n": "corpo",
+     "r": "gerar",
+     "a": "riqueza"
+    }
+   },
+   {
+    "id": "noticia",
+    "cat": "Sociedade",
+    "pt": [
+     "noticia",
+     "jornal",
+     "informac",
+     "boato",
+     "rumor",
+     "mensag"
+    ],
+    "f": {
+     "n": "linguagem",
+     "r": "aproximar",
+     "a": "pessoa"
+    }
+   },
+   {
+    "id": "segredo",
+    "cat": "Sociedade",
+    "pt": [
+     "segred",
+     "ocult",
+     "escondid",
+     "proibid"
+    ],
+    "f": {
+     "n": "conhecimento",
+     "e": "latente"
+    }
+   },
+   {
+    "id": "heresia",
+    "cat": "Sociedade",
+    "pt": [
+     "heresi",
+     "herege",
+     "blasfem"
+    ],
+    "f": {
+     "n": "linguagem",
+     "r": "resistir",
+     "a": "deus"
+    }
+   },
+   {
+    "id": "ritual",
+    "cat": "Sociedade",
+    "pt": [
+     "culto",
+     "seita",
+     "ritual",
+     "rito$",
+     "oracao",
+     "rezar"
+    ],
+    "f": {
+     "n": "multidao",
+     "r": "observar",
+     "a": "deus"
+    }
+   },
+   {
+    "id": "governo",
+    "cat": "Sociedade",
+    "pt": [
+     "governo",
+     "conselho",
+     "reino",
+     "imperio"
+    ],
+    "f": {
+     "n": "ordem",
+     "r": "conter",
+     "a": "multidao"
+    }
+   },
+   {
+    "id": "conhecimento",
+    "cat": "Sociedade",
+    "pt": [
+     "conhecimento",
+     "sabedoria",
+     "ciencia",
+     "estudo"
+    ],
+    "f": {
+     "n": "conhecimento"
+    }
+   },
+   {
+    "id": "linguagem",
+    "cat": "Sociedade",
+    "pt": [
+     "lingua",
+     "idioma",
+     "palavra",
+     "alfabeto",
+     "escrita"
+    ],
+    "f": {
+     "n": "linguagem"
+    }
+   },
+   {
+    "id": "perigo",
+    "cat": "Qualidades",
+    "pt": [
+     "perig",
+     "ameac",
+     "risco"
+    ],
+    "f": {
+     "n": "evento",
+     "r": "aproximar",
+     "a": "morte"
+    }
+   },
+   {
+    "id": "verdade",
+    "cat": "Qualidades",
+    "pt": [
+     "verdad",
+     "real$",
+     "certo"
+    ],
+    "f": {
+     "n": "conhecimento",
+     "r": "fixar"
+    }
+   },
+   {
+    "id": "mentira",
+    "cat": "Qualidades",
+    "pt": [
+     "mentir",
+     "falso",
+     "falsa",
+     "engan"
+    ],
+    "f": {
+     "n": "conhecimento",
+     "neg": true
+    }
+   },
+   {
+    "id": "possivel",
+    "cat": "Qualidades",
+    "pt": [
+     "possiv",
+     "talvez",
+     "pode$",
+     "poder"
+    ],
+    "f": {
+     "n": "potencial"
+    }
+   },
+   {
+    "id": "necessario",
+    "cat": "Qualidades",
+    "pt": [
+     "necessar",
+     "precis",
+     "deve$",
+     "dever"
+    ],
+    "f": {
+     "n": "necessidade"
+    }
+   },
+   {
+    "id": "caos",
+    "cat": "Qualidades",
+    "pt": [
+     "caos",
+     "caotic",
+     "desordem"
+    ],
+    "f": {
+     "n": "caos"
+    }
+   },
+   {
+    "id": "novo",
+    "cat": "Qualidades",
+    "pt": [
+     "novo$",
+     "nova$",
+     "novos$",
+     "novas$"
+    ],
+    "f": {
+     "n": "potencial",
+     "e": "ativo"
+    }
+   },
+   {
+    "id": "planta",
+    "cat": "Natureza",
+    "pt": [
+     "planta",
+     "erva",
+     "flor$",
+     "flores$",
+     "folha"
+    ],
+    "f": {
+     "n": "vida",
+     "r": "emergir",
+     "a": "lugar"
+    }
+   },
+   {
+    "id": "comida",
+    "cat": "Objetos",
+    "pt": [
+     "comida",
+     "alimento",
+     "pao$",
+     "refeic"
+    ],
+    "f": {
+     "n": "objeto",
+     "r": "gerar",
+     "a": "vida"
+    }
+   },
+   {
+    "id": "roupa",
+    "cat": "Objetos",
+    "pt": [
+     "roupa",
+     "vestido",
+     "camisa",
+     "manto",
+     "capa$"
+    ],
+    "f": {
+     "n": "objeto",
+     "r": "conter",
+     "a": "corpo"
+    }
+   },
+   {
+    "id": "materia",
+    "cat": "Objetos",
+    "pt": [
+     "materia",
+     "material",
+     "substancia"
+    ],
+    "f": {
+     "n": "objeto",
+     "e": "latente"
+    }
+   },
+   {
+    "id": "ferramenta",
+    "cat": "Objetos",
+    "pt": [
+     "ferrament",
+     "martelo",
+     "utensilio"
+    ],
+    "f": {
+     "n": "objeto",
+     "r": "transformar"
+    }
+   },
+   {
+    "id": "instrumento",
+    "cat": "Objetos",
+    "pt": [
+     "instrument",
+     "violao",
+     "guitarra",
+     "piano",
+     "tambor"
+    ],
+    "f": {
+     "n": "objeto",
+     "r": "gerar",
+     "a": "musica"
+    }
+   },
+   {
+    "id": "cor",
+    "cat": "Natureza",
+    "pt": [
+     "cor$",
+     "cores$"
+    ],
+    "f": {
+     "n": "luz",
+     "r": "conter",
+     "a": "objeto"
+    }
+   },
+   {
+    "id": "comer",
+    "cat": "Ações",
+    "pt": [
+     "comer",
+     "comeu",
+     "come$",
+     "comendo"
+    ],
+    "f": {
+     "r": "transformar",
+     "a": "comida"
+    }
+   },
+   {
+    "id": "beber",
+    "cat": "Ações",
+    "pt": [
+     "beber",
+     "bebeu",
+     "bebe$",
+     "bebendo"
+    ],
+    "f": {
+     "r": "transformar",
+     "a": "agua"
+    }
+   },
+   {
+    "id": "destruir",
+    "cat": "Ações",
+    "pt": [
+     "destrui",
+     "destroi",
+     "aniquil"
+    ],
+    "f": {
+     "r": "transformar",
+     "a": "vazio"
+    }
+   },
+   {
+    "id": "ativo",
+    "cat": "Estados",
+    "pt": [
+     "ativ",
+     "acordad"
+    ],
+    "f": {
+     "e": "ativo"
+    },
+    "tipo": "estado"
+   },
+   {
+    "id": "latente",
+    "cat": "Estados",
+    "pt": [
+     "latent",
+     "adormec",
+     "dormente"
+    ],
+    "f": {
+     "e": "latente"
+    },
+    "tipo": "estado"
+   },
+   {
+    "id": "instavel",
+    "cat": "Estados",
+    "pt": [
+     "instav",
+     "instabil"
+    ],
+    "f": {
+     "e": "instavel"
+    },
+    "tipo": "estado"
+   },
+   {
+    "id": "colapso",
+    "cat": "Estados",
+    "pt": [
+     "colaps",
+     "desmoron"
+    ],
+    "f": {
+     "e": "colapso"
+    },
+    "tipo": "estado"
+   },
+   {
+    "id": "integracao",
+    "cat": "Estados",
+    "pt": [
+     "integr"
+    ],
+    "f": {
+     "e": "integracao"
+    },
+    "tipo": "estado"
+   },
+   {
+    "id": "desconhecido",
+    "cat": "Estados",
+    "pt": [
+     "desconhecid",
+     "misteri",
+     "incognit"
+    ],
+    "f": {
+     "e": "desconhecido"
+    },
+    "tipo": "estado"
+   }
+  ],
+  "ROTULOS": {
+   "convergencia": "Convergência",
+   "ressonancia": "Ressonância",
+   "dissonancia": "Dissonância",
+   "radiacao": "Radiação",
+   "padrao": "Padrão",
+   "runatico": "Runático",
+   "mudanca": "Mudança",
+   "eu": "Eu",
+   "voce": "Você",
+   "crianca": "Criança",
+   "multidao": "Multidão",
+   "medico": "Médico / curandeiro",
+   "soldado": "Soldado / guerreiro",
+   "sacerdote": "Sacerdote / monge",
+   "lider": "Líder / rei",
+   "tripulacao": "Tripulação",
+   "cabeca": "Cabeça",
+   "olho": "Olho",
+   "mao": "Mão",
+   "coracao": "Coração",
+   "memoria": "Memória",
+   "prisao": "Prisão",
+   "doente": "Doente",
+   "doenca": "Doença / ferida",
+   "ceu": "Céu / espaço",
+   "agua": "Água",
+   "escuridao": "Escuridão",
+   "musica": "Música",
+   "silencio": "Silêncio",
+   "inicio": "Começo",
+   "laco": "Laço do tempo",
+   "metro": "Metrô / túnel",
+   "noticia": "Notícia / mensagem",
+   "esperanca": "Esperança",
+   "solidao": "Solidão",
+   "confianca": "Confiança",
+   "desconfianca": "Desconfiança",
+   "possivel": "Possível",
+   "necessario": "Necessário",
+   "instavel": "Instável",
+   "integracao": "Integração",
+   "ciclo": "Ciclo / ano",
+   "tela": "Tela / televisão",
+   "telefone": "Telefone / rádio",
+   "vela": "Vela / tocha",
+   "armadura": "Armadura / escudo",
+   "livro": "Livro / documento",
+   "arma": "Arma",
+   "raiva": "Raiva / ódio",
+   "templo": "Templo / mosteiro"
+  },
+  "PALAVRAS_LIGACAO": [
+   "o",
+   "a",
+   "os",
+   "as",
+   "um",
+   "uma",
+   "uns",
+   "umas",
+   "de",
+   "do",
+   "da",
+   "dos",
+   "das",
+   "no",
+   "na",
+   "nos",
+   "nas",
+   "num",
+   "numa",
+   "em",
+   "e",
+   "é",
+   "ser",
+   "era",
+   "foi",
+   "sao",
+   "sou",
+   "somos",
+   "seja",
+   "que",
+   "se",
+   "por",
+   "pelo",
+   "pela",
+   "pelos",
+   "pelas",
+   "para",
+   "pra",
+   "pro",
+   "com",
+   "como",
+   "mas",
+   "ou",
+   "ao",
+   "aos",
+   "à",
+   "às",
+   "este",
+   "esta",
+   "estes",
+   "estas",
+   "isso",
+   "isto",
+   "esse",
+   "essa",
+   "esses",
+   "essas",
+   "aquele",
+   "aquela",
+   "aquilo",
+   "meu",
+   "minha",
+   "meus",
+   "minhas",
+   "seu",
+   "sua",
+   "seus",
+   "suas",
+   "teu",
+   "tua",
+   "nosso",
+   "nossa",
+   "lhe",
+   "la",
+   "lá",
+   "aqui",
+   "ali",
+   "entao",
+   "quando",
+   "onde",
+   "porque",
+   "pois",
+   "tambem",
+   "so",
+   "ainda",
+   "estou",
+   "estava",
+   "estao",
+   "estar",
+   "já",
+   "ja",
+   "quem",
+   "qual",
+   "sobre",
+   "entre",
+   "ate",
+   "até",
+   "mesmo",
+   "cada",
+   "outro",
+   "outra",
+   "outros",
+   "outras",
+   "algo",
+   "apenas",
+   "naquilo",
+   "nisso",
+   "nisto",
+   "disso",
+   "disto",
+   "daquilo",
+   "for",
+   "fosse",
+   "fossem",
+   "esteve",
+   "estive",
+   "estiveram",
+   "estivesse",
+   "enquanto",
+   "seria",
+   "sera",
+   "serao",
+   "sido",
+   "estado",
+   "vez"
+  ],
+  "MODIFICADORES": {
+   "muito": {
+    "antes": [
+     "muito",
+     "muita",
+     "muitos",
+     "muitas",
+     "tanto",
+     "tanta",
+     "tantos",
+     "tantas",
+     "many",
+     "much",
+     "lots",
+     "muchos",
+     "muchas",
+     "mucho",
+     "mucha",
+     "beaucoup",
+     "tant",
+     "molti",
+     "molte",
+     "molto",
+     "tanti"
+    ],
+    "depois": [
+     "grande",
+     "grandes",
+     "enorme",
+     "enormes",
+     "imenso",
+     "imensa",
+     "gigante",
+     "gigantes",
+     "big",
+     "large",
+     "huge",
+     "giant",
+     "enormous",
+     "grand",
+     "grande",
+     "grands",
+     "grandes",
+     "enorme",
+     "enormes",
+     "enorme",
+     "gros"
+    ]
+   },
+   "pouco": {
+    "antes": [
+     "pouco",
+     "pouca",
+     "poucos",
+     "poucas",
+     "quase",
+     "few",
+     "little",
+     "pocos",
+     "pocas",
+     "poco",
+     "poca",
+     "peu",
+     "pochi",
+     "poche",
+     "poco"
+    ],
+    "depois": [
+     "pequeno",
+     "pequena",
+     "pequenos",
+     "pequenas",
+     "small",
+     "tiny",
+     "pequeno",
+     "pequena",
+     "pequenos",
+     "pequenas",
+     "petit",
+     "petite",
+     "petits",
+     "petites",
+     "piccolo",
+     "piccola",
+     "piccoli"
+    ]
+   },
+   "todo": {
+    "antes": [
+     "todo",
+     "toda",
+     "todos",
+     "todas",
+     "cada",
+     "all",
+     "every",
+     "each",
+     "todos",
+     "todas",
+     "cada",
+     "tous",
+     "toutes",
+     "tout",
+     "toute",
+     "chaque",
+     "tutti",
+     "tutte",
+     "tutto",
+     "ogni"
+    ],
+    "depois": []
+   },
+   "nenhum": {
+    "antes": [
+     "nenhum",
+     "nenhuma",
+     "ninguem",
+     "no",
+     "none",
+     "nobody",
+     "nothing",
+     "ninguno",
+     "ninguna",
+     "nadie",
+     "aucun",
+     "aucune",
+     "personne",
+     "nessuno",
+     "nessuna"
+    ],
+    "depois": []
+   },
+   "nao": {
+    "antes": [
+     "nao",
+     "nem",
+     "sem",
+     "not",
+     "without",
+     "dont",
+     "never",
+     "sin",
+     "pas",
+     "sans",
+     "jamais",
+     "senza",
+     "mai"
+    ],
+    "depois": []
+   }
+  },
+  "LIGACAO_IDIOMA": {
+   "pt": [
+    "o",
+    "a",
+    "os",
+    "as",
+    "um",
+    "uma",
+    "uns",
+    "umas",
+    "de",
+    "do",
+    "da",
+    "dos",
+    "das",
+    "no",
+    "na",
+    "nos",
+    "nas",
+    "num",
+    "numa",
+    "em",
+    "e",
+    "é",
+    "ser",
+    "era",
+    "foi",
+    "sao",
+    "sou",
+    "somos",
+    "seja",
+    "que",
+    "se",
+    "por",
+    "pelo",
+    "pela",
+    "pelos",
+    "pelas",
+    "para",
+    "pra",
+    "pro",
+    "com",
+    "como",
+    "mas",
+    "ou",
+    "ao",
+    "aos",
+    "à",
+    "às",
+    "este",
+    "esta",
+    "estes",
+    "estas",
+    "isso",
+    "isto",
+    "esse",
+    "essa",
+    "esses",
+    "essas",
+    "aquele",
+    "aquela",
+    "aquilo",
+    "meu",
+    "minha",
+    "meus",
+    "minhas",
+    "seu",
+    "sua",
+    "seus",
+    "suas",
+    "teu",
+    "tua",
+    "nosso",
+    "nossa",
+    "lhe",
+    "la",
+    "lá",
+    "aqui",
+    "ali",
+    "entao",
+    "quando",
+    "onde",
+    "porque",
+    "pois",
+    "tambem",
+    "so",
+    "ainda",
+    "estou",
+    "estava",
+    "estao",
+    "estar",
+    "já",
+    "ja",
+    "quem",
+    "qual",
+    "sobre",
+    "entre",
+    "ate",
+    "até",
+    "mesmo",
+    "cada",
+    "outro",
+    "outra",
+    "outros",
+    "outras",
+    "algo",
+    "apenas",
+    "naquilo",
+    "nisso",
+    "nisto",
+    "disso",
+    "disto",
+    "daquilo",
+    "for",
+    "fosse",
+    "fossem",
+    "esteve",
+    "estive",
+    "estiveram",
+    "estivesse",
+    "enquanto",
+    "seria",
+    "sera",
+    "serao",
+    "sido",
+    "estado",
+    "vez"
+   ],
+   "en": [
+    "the",
+    "a",
+    "an",
+    "of",
+    "and",
+    "or",
+    "to",
+    "in",
+    "on",
+    "at",
+    "by",
+    "for",
+    "from",
+    "with",
+    "as",
+    "is",
+    "are",
+    "was",
+    "were",
+    "be",
+    "been",
+    "being",
+    "that",
+    "which",
+    "who",
+    "whom",
+    "this",
+    "these",
+    "those",
+    "it",
+    "its",
+    "he",
+    "she",
+    "they",
+    "we",
+    "you",
+    "i",
+    "me",
+    "my",
+    "your",
+    "his",
+    "her",
+    "their",
+    "our",
+    "him",
+    "them",
+    "us",
+    "but",
+    "if",
+    "then",
+    "so",
+    "than",
+    "there",
+    "here",
+    "what",
+    "when",
+    "where",
+    "why",
+    "how",
+    "do",
+    "does",
+    "did",
+    "has",
+    "have",
+    "had",
+    "will",
+    "would",
+    "can",
+    "could",
+    "should",
+    "may",
+    "might",
+    "must",
+    "shall",
+    "up",
+    "out",
+    "about",
+    "into",
+    "over",
+    "after",
+    "before",
+    "just",
+    "also",
+    "only",
+    "very"
+   ],
+   "es": [
+    "el",
+    "la",
+    "los",
+    "las",
+    "un",
+    "una",
+    "unos",
+    "unas",
+    "de",
+    "del",
+    "y",
+    "e",
+    "o",
+    "u",
+    "a",
+    "al",
+    "en",
+    "con",
+    "por",
+    "para",
+    "que",
+    "es",
+    "son",
+    "era",
+    "fue",
+    "ser",
+    "estar",
+    "esta",
+    "estan",
+    "este",
+    "esto",
+    "estos",
+    "estas",
+    "ese",
+    "esa",
+    "eso",
+    "lo",
+    "le",
+    "les",
+    "se",
+    "su",
+    "sus",
+    "mi",
+    "mis",
+    "tu",
+    "tus",
+    "nos",
+    "pero",
+    "si",
+    "como",
+    "mas",
+    "ya",
+    "muy",
+    "tambien",
+    "yo",
+    "ella",
+    "ellos",
+    "ellas",
+    "usted"
+   ],
+   "fr": [
+    "le",
+    "la",
+    "les",
+    "l",
+    "un",
+    "une",
+    "des",
+    "de",
+    "du",
+    "d",
+    "et",
+    "ou",
+    "a",
+    "au",
+    "aux",
+    "en",
+    "dans",
+    "par",
+    "pour",
+    "que",
+    "qui",
+    "qu",
+    "est",
+    "sont",
+    "etait",
+    "etre",
+    "ce",
+    "cet",
+    "cette",
+    "ces",
+    "il",
+    "elle",
+    "ils",
+    "elles",
+    "je",
+    "j",
+    "tu",
+    "nous",
+    "vous",
+    "on",
+    "se",
+    "sa",
+    "son",
+    "ses",
+    "mon",
+    "ma",
+    "mes",
+    "ton",
+    "ta",
+    "tes",
+    "ne",
+    "n",
+    "plus",
+    "mais",
+    "si",
+    "comme",
+    "sur",
+    "avec",
+    "y"
+   ],
+   "it": [
+    "il",
+    "lo",
+    "la",
+    "i",
+    "gli",
+    "le",
+    "l",
+    "un",
+    "uno",
+    "una",
+    "di",
+    "del",
+    "dello",
+    "della",
+    "dei",
+    "degli",
+    "delle",
+    "e",
+    "ed",
+    "o",
+    "a",
+    "al",
+    "alla",
+    "in",
+    "nel",
+    "nella",
+    "con",
+    "per",
+    "che",
+    "sono",
+    "era",
+    "essere",
+    "questo",
+    "questa",
+    "questi",
+    "queste",
+    "quello",
+    "quella",
+    "si",
+    "suo",
+    "sua",
+    "suoi",
+    "mio",
+    "mia",
+    "tuo",
+    "tua",
+    "ma",
+    "se",
+    "come",
+    "piu",
+    "su",
+    "da",
+    "io",
+    "lui",
+    "lei",
+    "noi",
+    "voi",
+    "loro"
+   ]
+  },
+  "IDIOMAS": {
+   "pt": "Português",
+   "en": "English",
+   "es": "Español",
+   "fr": "Français",
+   "it": "Italiano"
+  },
+  "QUANTIFICADORES": {
+   "todo": {
+    "y": "ᛟ",
+    "z": "⇈"
+   },
+   "nenhum": {
+    "y": "ᚾ",
+    "z": "⊘"
+   }
+  },
+  "elementos": {
+   "x": [
+    {
+     "s": "ψ",
+     "nome": "mente",
+     "tipo": "nucleo",
+     "id": "mente"
+    },
+    {
+     "s": "σ",
+     "nome": "corpo",
+     "tipo": "nucleo",
+     "id": "corpo"
+    },
+    {
+     "s": "S",
+     "nome": "estrela / sol",
+     "tipo": "nucleo",
+     "id": "estrela"
+    },
+    {
+     "s": "m",
+     "nome": "tempo / momento",
+     "tipo": "nucleo",
+     "id": "momento"
+    },
+    {
+     "s": "e",
+     "nome": "evento / destino",
+     "tipo": "nucleo",
+     "id": "evento"
+    },
+    {
+     "s": "Ω",
+     "nome": "observador",
+     "tipo": "nucleo",
+     "id": "observador"
+    },
+    {
+     "s": "ℐ",
+     "nome": "interface",
+     "tipo": "nucleo",
+     "id": "interface"
+    },
+    {
+     "s": "Φ",
+     "nome": "campo desconhecido",
+     "tipo": "nucleo",
+     "id": "campo"
+    },
+    {
+     "s": "Λ",
+     "nome": "casa / lar",
+     "tipo": "nucleo",
+     "id": "casa"
+    },
+    {
+     "s": "ℝ³",
+     "nome": "lugar / espaço",
+     "tipo": "nucleo",
+     "id": "lugar"
+    },
+    {
+     "s": "θ",
+     "nome": "objeto / coisa",
+     "tipo": "nucleo",
+     "id": "objeto"
+    },
+    {
+     "s": "≋",
+     "nome": "água",
+     "tipo": "nucleo",
+     "id": "agua"
+    },
+    {
+     "s": "Q",
+     "nome": "fogo / calor",
+     "tipo": "nucleo",
+     "id": "fogo"
+    },
+    {
+     "s": "λ",
+     "nome": "luz",
+     "tipo": "nucleo",
+     "id": "luz"
+    },
+    {
+     "s": "ν",
+     "nome": "som / voz",
+     "tipo": "nucleo",
+     "id": "som"
+    },
+    {
+     "s": "β",
+     "nome": "vida",
+     "tipo": "nucleo",
+     "id": "vida"
+    },
+    {
+     "s": "μ",
+     "nome": "máquina",
+     "tipo": "nucleo",
+     "id": "maquina"
+    },
+    {
+     "s": "v",
+     "nome": "movimento",
+     "tipo": "nucleo",
+     "id": "movimento"
+    },
+    {
+     "s": "γ",
+     "nome": "caminho / jornada",
+     "tipo": "nucleo",
+     "id": "caminho"
+    },
+    {
+     "s": "ℒ",
+     "nome": "linguagem / palavra",
+     "tipo": "nucleo",
+     "id": "linguagem"
+    },
+    {
+     "s": "κ",
+     "nome": "conhecimento",
+     "tipo": "nucleo",
+     "id": "conhecimento"
+    },
+    {
+     "s": "Π",
+     "nome": "proteção",
+     "tipo": "nucleo",
+     "id": "protecao"
+    },
+    {
+     "s": "∇",
+     "nome": "conflito / guerra",
+     "tipo": "nucleo",
+     "id": "conflito"
+    },
+    {
+     "s": "Σ",
+     "nome": "riqueza / troca",
+     "tipo": "nucleo",
+     "id": "riqueza"
+    },
+    {
+     "s": "≡",
+     "nome": "ordem / lei",
+     "tipo": "nucleo",
+     "id": "ordem"
+    },
+    {
+     "s": "∂",
+     "nome": "ruptura",
+     "tipo": "nucleo",
+     "id": "ruptura"
+    },
+    {
+     "s": "χ",
+     "nome": "caos",
+     "tipo": "nucleo",
+     "id": "caos"
+    },
+    {
+     "s": "η",
+     "nome": "alegria",
+     "tipo": "nucleo",
+     "id": "alegria"
+    },
+    {
+     "s": "◇",
+     "nome": "possível / semente",
+     "tipo": "nucleo",
+     "id": "potencial"
+    },
+    {
+     "s": "□",
+     "nome": "necessário",
+     "tipo": "nucleo",
+     "id": "necessidade"
+    },
+    {
+     "s": "∃",
+     "nome": "existir",
+     "tipo": "nucleo",
+     "id": "existir"
+    },
+    {
+     "s": "𝒪",
+     "nome": "observar / perceber",
+     "tipo": "relacao",
+     "id": "observar"
+    },
+    {
+     "s": "𝒞",
+     "nome": "compreender",
+     "tipo": "relacao",
+     "id": "compreender"
+    },
+    {
+     "s": "𝒯",
+     "nome": "transformar",
+     "tipo": "relacao",
+     "id": "transformar"
+    },
+    {
+     "s": "𝓛",
+     "nome": "lembrar",
+     "tipo": "relacao",
+     "id": "lembrar"
+    },
+    {
+     "s": "𝒢",
+     "nome": "gerar / criar",
+     "tipo": "relacao",
+     "id": "gerar"
+    },
+    {
+     "s": "𝒡",
+     "nome": "fixar / prender",
+     "tipo": "relacao",
+     "id": "fixar"
+    },
+    {
+     "s": "∋",
+     "nome": "conter / ter",
+     "tipo": "relacao",
+     "id": "conter"
+    },
+    {
+     "s": "⊢",
+     "nome": "emergir de",
+     "tipo": "relacao",
+     "id": "emergir"
+    },
+    {
+     "s": "≅",
+     "nome": "sincronizar",
+     "tipo": "relacao",
+     "id": "sincronizar"
+    },
+    {
+     "s": "⊥",
+     "nome": "resistir",
+     "tipo": "relacao",
+     "id": "resistir"
+    },
+    {
+     "s": "⇀",
+     "nome": "aproximar",
+     "tipo": "relacao",
+     "id": "aproximar"
+    },
+    {
+     "s": "⁺",
+     "nome": "ativo",
+     "tipo": "estado",
+     "id": "ativo"
+    },
+    {
+     "s": "⁰",
+     "nome": "latente",
+     "tipo": "estado",
+     "id": "latente"
+    },
+    {
+     "s": "Δ",
+     "nome": "instável",
+     "tipo": "estado",
+     "id": "instavel"
+    },
+    {
+     "s": "⌀",
+     "nome": "colapso",
+     "tipo": "estado",
+     "id": "colapso"
+    },
+    {
+     "s": "I",
+     "nome": "integração",
+     "tipo": "estado",
+     "id": "integracao"
+    },
+    {
+     "s": "?",
+     "nome": "desconhecido",
+     "tipo": "estado",
+     "id": "desconhecido"
+    },
+    {
+     "s": "¬",
+     "nome": "não / sem",
+     "tipo": "modo",
+     "id": "nao"
+    },
+    {
+     "s": "ⁿ",
+     "nome": "muito / muitos",
+     "tipo": "modo",
+     "id": "muito"
+    },
+    {
+     "s": "√",
+     "nome": "pouco / pequeno",
+     "tipo": "modo",
+     "id": "pouco"
+    },
+    {
+     "s": "t₀",
+     "nome": "agora",
+     "tipo": "tempo",
+     "id": "x-agora"
+    },
+    {
+     "s": "t₋",
+     "nome": "passado",
+     "tipo": "tempo",
+     "id": "x-passado"
+    },
+    {
+     "s": "t₊",
+     "nome": "futuro",
+     "tipo": "tempo",
+     "id": "x-futuro"
+    },
+    {
+     "s": "tᵢ",
+     "nome": "começo",
+     "tipo": "tempo",
+     "id": "x-comeco"
+    },
+    {
+     "s": "∮(t)",
+     "nome": "laço do tempo",
+     "tipo": "operador",
+     "id": "x-laco"
+    },
+    {
+     "s": "∫",
+     "nome": "acumular (integral)",
+     "tipo": "operador",
+     "id": "x-acumular (integral)"
+    },
+    {
+     "s": "∑",
+     "nome": "conjunto de todos (soma)",
+     "tipo": "operador",
+     "id": "x-conjunto de todos (soma)"
+    },
+    {
+     "s": "∀",
+     "nome": "para todo / sempre",
+     "tipo": "operador",
+     "id": "x-para todo / sempre"
+    },
+    {
+     "s": "∄",
+     "nome": "não existe",
+     "tipo": "operador",
+     "id": "x-não existe"
+    },
+    {
+     "s": "⟨𝔸𝔹ℂ⟩",
+     "nome": "alfabeto de nomeação",
+     "tipo": "nomes",
+     "id": "nomes"
+    }
+   ],
+   "z": [
+    {
+     "s": "◌",
+     "nome": "mente",
+     "tipo": "nucleo",
+     "id": "mente"
+    },
+    {
+     "s": "⬡",
+     "nome": "corpo",
+     "tipo": "nucleo",
+     "id": "corpo"
+    },
+    {
+     "s": "◉",
+     "nome": "estrela / sol",
+     "tipo": "nucleo",
+     "id": "estrela"
+    },
+    {
+     "s": "⟡",
+     "nome": "tempo / momento",
+     "tipo": "nucleo",
+     "id": "momento"
+    },
+    {
+     "s": "◈",
+     "nome": "evento / destino",
+     "tipo": "nucleo",
+     "id": "evento"
+    },
+    {
+     "s": "⟁",
+     "nome": "observador",
+     "tipo": "nucleo",
+     "id": "observador"
+    },
+    {
+     "s": "◎",
+     "nome": "interface",
+     "tipo": "nucleo",
+     "id": "interface"
+    },
+    {
+     "s": "◍",
+     "nome": "campo desconhecido",
+     "tipo": "nucleo",
+     "id": "campo"
+    },
+    {
+     "s": "⌂",
+     "nome": "casa / lar",
+     "tipo": "nucleo",
+     "id": "casa"
+    },
+    {
+     "s": "⏣",
+     "nome": "lugar / espaço",
+     "tipo": "nucleo",
+     "id": "lugar"
+    },
+    {
+     "s": "▢",
+     "nome": "objeto / coisa",
+     "tipo": "nucleo",
+     "id": "objeto"
+    },
+    {
+     "s": "◒",
+     "nome": "água",
+     "tipo": "nucleo",
+     "id": "agua"
+    },
+    {
+     "s": "◓",
+     "nome": "fogo / calor",
+     "tipo": "nucleo",
+     "id": "fogo"
+    },
+    {
+     "s": "◐",
+     "nome": "luz",
+     "tipo": "nucleo",
+     "id": "luz"
+    },
+    {
+     "s": "◔",
+     "nome": "som / voz",
+     "tipo": "nucleo",
+     "id": "som"
+    },
+    {
+     "s": "⊕",
+     "nome": "vida",
+     "tipo": "nucleo",
+     "id": "vida"
+    },
+    {
+     "s": "⊖",
+     "nome": "morte",
+     "tipo": "nucleo",
+     "id": "morte"
+    },
+    {
+     "s": "⬢",
+     "nome": "máquina",
+     "tipo": "nucleo",
+     "id": "maquina"
+    },
+    {
+     "s": "↝",
+     "nome": "movimento",
+     "tipo": "nucleo",
+     "id": "movimento"
+    },
+    {
+     "s": "⤳",
+     "nome": "caminho / jornada",
+     "tipo": "nucleo",
+     "id": "caminho"
+    },
+    {
+     "s": "⌬",
+     "nome": "linguagem / palavra",
+     "tipo": "nucleo",
+     "id": "linguagem"
+    },
+    {
+     "s": "⟐",
+     "nome": "conhecimento",
+     "tipo": "nucleo",
+     "id": "conhecimento"
+    },
+    {
+     "s": "⊡",
+     "nome": "proteção",
+     "tipo": "nucleo",
+     "id": "protecao"
+    },
+    {
+     "s": "⨯",
+     "nome": "conflito / guerra",
+     "tipo": "nucleo",
+     "id": "conflito"
+    },
+    {
+     "s": "⊞",
+     "nome": "riqueza / troca",
+     "tipo": "nucleo",
+     "id": "riqueza"
+    },
+    {
+     "s": "≣",
+     "nome": "ordem / lei",
+     "tipo": "nucleo",
+     "id": "ordem"
+    },
+    {
+     "s": "⋔",
+     "nome": "ruptura",
+     "tipo": "nucleo",
+     "id": "ruptura"
+    },
+    {
+     "s": "⁂",
+     "nome": "caos",
+     "tipo": "nucleo",
+     "id": "caos"
+    },
+    {
+     "s": "⊹",
+     "nome": "alegria",
+     "tipo": "nucleo",
+     "id": "alegria"
+    },
+    {
+     "s": "◦",
+     "nome": "possível / semente",
+     "tipo": "nucleo",
+     "id": "potencial"
+    },
+    {
+     "s": "▪",
+     "nome": "necessário",
+     "tipo": "nucleo",
+     "id": "necessidade"
+    },
+    {
+     "s": "◆",
+     "nome": "existir",
+     "tipo": "nucleo",
+     "id": "existir"
+    },
+    {
+     "s": "⟜",
+     "nome": "observar / perceber",
+     "tipo": "relacao",
+     "id": "observar"
+    },
+    {
+     "s": "⟛",
+     "nome": "compreender",
+     "tipo": "relacao",
+     "id": "compreender"
+    },
+    {
+     "s": "⟠",
+     "nome": "transformar",
+     "tipo": "relacao",
+     "id": "transformar"
+    },
+    {
+     "s": "⟲",
+     "nome": "lembrar",
+     "tipo": "relacao",
+     "id": "lembrar"
+    },
+    {
+     "s": "⊸",
+     "nome": "gerar / criar",
+     "tipo": "relacao",
+     "id": "gerar"
+    },
+    {
+     "s": "⊣",
+     "nome": "fixar / prender",
+     "tipo": "relacao",
+     "id": "fixar"
+    },
+    {
+     "s": "⊃",
+     "nome": "conter / ter",
+     "tipo": "relacao",
+     "id": "conter"
+    },
+    {
+     "s": "≺",
+     "nome": "emergir de",
+     "tipo": "relacao",
+     "id": "emergir"
+    },
+    {
+     "s": "⟡⟡",
+     "nome": "sincronizar",
+     "tipo": "relacao",
+     "id": "sincronizar"
+    },
+    {
+     "s": "⟞",
+     "nome": "resistir",
+     "tipo": "relacao",
+     "id": "resistir"
+    },
+    {
+     "s": "⇢",
+     "nome": "aproximar",
+     "tipo": "relacao",
+     "id": "aproximar"
+    },
+    {
+     "s": "↑",
+     "nome": "ativo",
+     "tipo": "estado",
+     "id": "ativo"
+    },
+    {
+     "s": "~",
+     "nome": "latente",
+     "tipo": "estado",
+     "id": "latente"
+    },
+    {
+     "s": "≈",
+     "nome": "instável",
+     "tipo": "estado",
+     "id": "instavel"
+    },
+    {
+     "s": "⨂",
+     "nome": "colapso",
+     "tipo": "estado",
+     "id": "colapso"
+    },
+    {
+     "s": "⊚",
+     "nome": "integração",
+     "tipo": "estado",
+     "id": "integracao"
+    },
+    {
+     "s": "⋯",
+     "nome": "desconhecido",
+     "tipo": "estado",
+     "id": "desconhecido"
+    },
+    {
+     "s": "⊘",
+     "nome": "não / sem",
+     "tipo": "modo",
+     "id": "nao"
+    },
+    {
+     "s": "⇈",
+     "nome": "muito / muitos",
+     "tipo": "modo",
+     "id": "muito"
+    },
+    {
+     "s": "↓",
+     "nome": "pouco / pequeno",
+     "tipo": "modo",
+     "id": "pouco"
+    },
+    {
+     "s": "⟨⠁⠃⠉⟩",
+     "nome": "alfabeto de nomeação",
+     "tipo": "nomes",
+     "id": "nomes"
+    }
+   ]
+  }
+ }
+}

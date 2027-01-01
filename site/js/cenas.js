@@ -66,14 +66,13 @@ const Cenas = (() => {
   }
   const partidaDe = (pid) => partidas().find((c) => c.personagens.includes(pid)) || null;
 
+  // As regras da missão (o relógio, as viagens, o que aparece, o que cada efeito faz) ficam em missao-regras.js;
+  // aqui ficam a tela e os cliques, que chamam essas regras com a partida aberta.
   const missao = () => MISSOES[camp.missao];
   const todos = () => Armazem.todos();
-  const grupo = () => camp.personagens.map((id) => Regras.migrar(todos().find((p) => p.id === id))).filter(Boolean);
-  const ativo = () => {
-    const g = grupo();
-    return g[camp.vez % g.length];
-  };
-  const contexto = () => ({ p: ativo(), camp, grupo: grupo(), trabalho: missao().trabalho ? missao().trabalho(grupo()[0]) : {} });
+  const grupo = () => MissaoRegras.grupo(camp);
+  const ativo = () => MissaoRegras.ativo(camp);
+  const contexto = () => MissaoRegras.contexto(camp);
   const texto = (v, ctx = contexto()) => (typeof v === "function" ? v(ctx) : v || "");
   const paragrafos = (t) => t.split(/\n\n+/).map((x) => `<p>${esc(x).replace(/\n/g, "<br>")}</p>`).join("");
 
@@ -153,18 +152,8 @@ const Cenas = (() => {
         localStorage.setItem(CHAVE, JSON.stringify(todas));
       } catch {}
     }
-    const m = MISSOES[missaoId];
-    camp = {
-      id: "c" + Date.now().toString(36), missao: missaoId, personagens: [...selecionados], vez: 0, relogio: 0, pistas: [], feitas: [],
-      lugar: m.lugarInicial, cena: m.inicio, flags: {}, rodada: 0, ameaca: null, fim: false,
-    };
-    // começo de missão: as habilidades voltam (os itens não: os usos deles acabam)
-    for (const p of grupo()) {
-      Regras.renovar(p, "sessao");
-      p.jaJogou = true;
-      Armazem.salvar(p);
-    }
-    if (temCidade()) conhecerLugares(Cidade.idDe(m, m.lugarInicial, grupo()[0]));
+    // a partida nova: relógio zerado, as habilidades de volta, o lugar inicial no mapa
+    camp = MissaoRegras.novaPartida(missaoId, [...selecionados]);
     salvar();
     Saves.auto(); // salvamento automático: começo da missão
     resultado = null;
@@ -227,11 +216,8 @@ const Cenas = (() => {
   // Ir a outro lugar: o relógio anda, o palco toca a transição e o jogador chega
   function irPara(destino) {
     const m = missao();
-    const linhas = avancarRelogio(custoViagem(destino));
     const daqui = camp.lugar;
-    camp.lugar = destino;
-    renovarCena();
-    if (temCidade()) linhas.push(...conhecerLugares(Cidade.idDe(m, destino, grupo()[0])));
+    const linhas = MissaoRegras.viajar(camp, destino);
     painel = null;
     salvar();
     const chegada = palcoAtual();
@@ -242,7 +228,7 @@ const Cenas = (() => {
     Palco.viajar({ eixo: m.eixo, caminho, destino: chegada }).then(() => {
       viagem = null;
       if (!document.querySelector("#tela-cena.ativa")) return; // saiu da missão no meio do caminho
-      if (camp.relogio >= m.relogioMax) return entrarCena("chamado");
+      if (MissaoRegras.relogioCheio(camp)) return entrarCena("chamado");
       Saves.auto(); // salvamento automático: chegou num lugar
       render();
       if (linhas.length) avisar(linhas);
@@ -303,7 +289,7 @@ const Cenas = (() => {
           ${lugar.loja ? `<button class="btn-secundario" data-painel="loja">Comprar aqui</button>` : ""}
           <button class="btn-secundario" data-painel="mapa">Ir para outro lugar</button>
           <button class="btn-secundario" data-acao="escrever" title="Escrever o que o personagem faz">✎ Escrever</button>
-          ${camp.pistas.length >= m.pistasParaMarco ? `<button class="btn-primario" data-acao="chamado">${esc(m.marcoTexto || `Seguir a multidão até a ${m.centroMapa ? m.centroMapa.nome : "Praça Central"}`)}</button>` : ""}
+          ${MissaoRegras.marco(camp) ? `<button class="btn-primario" data-acao="chamado">${esc(m.marcoTexto || `Seguir a multidão até a ${m.centroMapa ? m.centroMapa.nome : "Praça Central"}`)}</button>` : ""}
         </div>`;
     }
 
@@ -478,66 +464,10 @@ const Cenas = (() => {
   }
 
   // Uma ação, ou um lugar, pode aparecer só depois de certas marcas (se: { flag, semFlag, algum, relogioMin })
-  function visivel(x) {
-    const s = x.se || {};
-    const f = camp.flags || {};
-    if ([].concat(s.flag || []).some((k) => !f[k])) return false;
-    if ([].concat(s.semFlag || []).some((k) => f[k])) return false;
-    if (s.algum && ![].concat(s.algum).some((k) => f[k])) return false;
-    if (s.relogioMin != null && camp.relogio < s.relogioMin) return false;
-    // marcas que o personagem trouxe de missões anteriores (quem salvou, o que levou): vale qualquer um do grupo
-    const temMarca = (k) => grupo().some((p) => (p.marcas || []).includes(k));
-    if ([].concat(s.marca || []).some((k) => !temMarca(k))) return false;
-    if ([].concat(s.semMarca || []).some((k) => temMarca(k))) return false;
-    if (s.algumaMarca && ![].concat(s.algumaMarca).some(temMarca)) return false;
-    // só para um personagem pronto (a origem dele): vale quem abriu a partida, dono do lugar inicial
-    if (s.pronto && grupo()[0].pronto !== s.pronto) return false;
-    if (s.semPronto && grupo()[0].pronto) return false; // coisas de escritório que não cabem nas origens
-    // só no ponto de entrada da profissão de quem está jogando (as 8 aberturas)
-    if (s.ponto && (!missao().trabalho || missao().trabalho(ativo()).ponto !== s.ponto)) return false;
-    if ((s.classe || s.rodadaMin != null || s.resMin != null || s.disMin != null || s.tendencia || s.atitudeMin || s.atitudeMax) &&
-      !MissoesDados.condicao({ classe: s.classe, rodadaMin: s.rodadaMin, resMin: s.resMin, disMin: s.disMin, tendencia: s.tendencia, atitudeMin: s.atitudeMin, atitudeMax: s.atitudeMax }, { p: ativo(), camp, grupo: grupo() })) return false;
-    return true;
-  }
-
-  // As escolhas de uma cena que valem agora (as com "Só aparece se…" que não servem somem)
-  function opcoesDaCena(cena) {
-    return (cena.opcoes || []).filter(visivel);
-  }
-
-  // O que dá para fazer neste lugar agora: as ações dele e as que acontecem em toda parte (eventos)
-  function acoesDoLugar(id = camp.lugar) {
-    const m = missao();
-    return [...m.lugares[id].acoes, ...(m.emTodaParte || [])].filter((a) => visivel(a) && !feita(a));
-  }
-
-  const lugaresVisiveis = () => Object.entries(missao().lugares).filter(([, l]) => visivel(l));
-
-  // O relógio anda: fome e cansaço chegam, e os eventos da missão acontecem. Devolve as linhas do que mudou.
-  function avancarRelogio(n) {
-    const m = missao();
-    const antes = camp.relogio;
-    camp.relogio = Math.min(m.relogioMax, camp.relogio + n);
-    const linhas = [];
-    // a fome chega com uns 30% da noite; o cansaço, com 60%
-    for (const [marca, cond] of [[Math.ceil(m.relogioMax * 0.3), "fome"], [Math.ceil(m.relogioMax * 0.6), "cansaco"]]) {
-      if (antes < marca && camp.relogio >= marca) {
-        for (const membro of grupo()) if (Vida.condicao(membro, cond)) Armazem.salvar(membro);
-        linhas.push(`O tempo passa: todos ${cond === "fome" ? "estão com fome" : "estão cansados"} (−1 dado até resolver)`);
-      }
-    }
-    for (const ev of m.eventosRelogio || []) {
-      if (antes < ev.em && camp.relogio >= ev.em) {
-        camp.flags[ev.flag] = true;
-        linhas.push(ev.texto);
-      }
-    }
-    return linhas;
-  }
-
-  function feita(a) {
-    return camp.feitas.includes(a.grupo || a.id);
-  }
+  // O que aparece agora (as regras estão em missao-regras.js)
+  const opcoesDaCena = (cena) => MissaoRegras.opcoesDaCena(camp, cena);
+  const acoesDoLugar = (id = camp.lugar) => MissaoRegras.acoesDoLugar(camp, id);
+  const lugaresVisiveis = () => MissaoRegras.lugaresVisiveis(camp);
 
   // ---------- Decifrar (o enigma de tradução) ----------
   // cena.decifrar = { lingua: "x"|"y", modo: "facil"|"dificil", acertou: "cena:…", licao: "cena:…", dissonancia,
@@ -690,23 +620,8 @@ const Cenas = (() => {
 
   // ---------- Opções ----------
 
-  function bloqueio(op, p) {
-    const r = op.req || {};
-    if (r.item && !Regras.funciona(p, r.item))
-      return p.itens.includes(r.item) ? `${Regras.equip(r.item).nomes[missao().eixo]} ${Regras.equip(r.item).recarga ? "sem carga" : "sem uso"}` : `requer ${Regras.equip(r.item).nomes[missao().eixo]}`;
-    if (r.semItem && Regras.funciona(p, r.semItem)) return "você tem um jeito melhor";
-    if (r.hab && !p.habs.includes(r.hab)) return `requer ${Regras.hab(r.hab).nomes[missao().eixo]}`;
-    if (r.res && p.ressonancia < r.res) return `requer Ressonância ${r.res}`;
-    if (r.dis && p.dissonancia < r.dis) return `requer Dissonância ${r.dis}`;
-    if (r.dinheiro && Vida.garantir(p).dinheiro[missao().eixo] < r.dinheiro) return `custa ${Vida.dinheiroTexto(missao().eixo, r.dinheiro)}`;
-    if (r.pertence && !Vida.tem(p, r.pertence)) return `requer ${Vida.nome(r.pertence, missao().eixo)}`;
-    if (r.condicao && !Vida.garantir(p).condicoes.includes(r.condicao)) return `só se estiver ${CONDICOES[r.condicao].nome.toLowerCase()}`;
-    if (op.situacao) {
-      const s = SITUACOES.find((x) => x.id === op.situacao);
-      if (s.tags.includes("social") && Regras.bloqueado(p, "conversa")) return "bloqueada pela Paranoia";
-    }
-    return "";
-  }
+  // por que uma escolha está travada ("" = não está): missao-regras.js
+  const bloqueio = (op, p) => MissaoRegras.bloqueio(camp, op, p);
 
   function rotuloTeste(op, p) {
     if (op.convergencia) return `<span class="op-info">Convergência · intensidade ${op.convergencia}</span>`;
@@ -723,12 +638,12 @@ const Cenas = (() => {
   function opcoesHtml(lista, doLugar) {
     const p = ativo();
     // opções travadas de "semItem" somem (são alternativas), as outras aparecem com o motivo
-    const visiveis = lista.filter((op) => !(op.req && op.req.semItem && Regras.funciona(p, op.req.semItem)));
+    const visiveis = lista.filter((op) => MissaoRegras.aparece(op, p));
     if (!visiveis.length) return `<p class="sub">Não há mais nada a fazer aqui por enquanto.</p>`;
     return `<div class="opcoes">${visiveis.map((op) => {
       const motivo = bloqueio(op, p);
       const indice = lista.indexOf(op);
-      const tempo = doLugar ? (op.tempo ?? (op.comum ? 0 : 1)) : 0;
+      const tempo = doLugar ? MissaoRegras.tempoDe(op) : 0;
       return `<button class="opcao ${motivo ? "travada" : ""}" data-opcao="${indice}" data-lugar="${doLugar ? 1 : 0}" ${motivo ? "disabled" : ""}>
         <span class="op-texto">${motivo ? "🔒 " : ""}${esc(MissoesDados.textoOpcao(op, contexto()))}</span>
         ${motivo ? `<span class="op-info">${esc(motivo)}</span>` : rotuloTeste(op, p)}
@@ -896,30 +811,10 @@ const Cenas = (() => {
     </div>`;
   }
 
-  function custoViagem(destino) {
-    const base = grupo().some((p) => Regras.funciona(p, "veiculo")) ? 0 : 1;
-    // lugar que ninguém do grupo conhece: +1 para achar o caminho
-    return base + (camp.flags.multidoes ? 1 : 0) + (destino && desconhecido(destino) ? 1 : 0); // ruas cheias: tudo demora mais
-  }
-
-  // ---------- O mapa da cidade (cidade-x.js): o que o grupo conhece ----------
-  const temCidade = () => typeof Cidade !== "undefined" && missao().eixo === "x";
-  const conhecidosDoGrupo = () => [...new Set(grupo().flatMap((p) => Cidade.garantir(p)))];
-  function desconhecido(lugarId) {
-    if (!temCidade()) return false;
-    const cid = Cidade.idDe(missao(), lugarId, grupo()[0]);
-    return !!cid && !conhecidosDoGrupo().includes(cid);
-  }
-  // todos do grupo passam a conhecer estes lugares da cidade; devolve as linhas para mostrar
-  function conhecerLugares(cids) {
-    if (!temCidade()) return [];
-    const nomes = new Set();
-    for (const p of grupo()) {
-      Cidade.conhecer(p, cids).forEach((n) => nomes.add(n));
-      Armazem.salvar(p);
-    }
-    return [...nomes].map((n) => `Novo lugar no mapa: ${n}`);
-  }
+  // O custo de ir a outro lugar e o mapa da cidade (cidade-x.js): as regras estão em missao-regras.js
+  const custoViagem = (destino) => MissaoRegras.custoViagem(camp, destino);
+  const temCidade = () => MissaoRegras.temCidade(camp);
+  const conhecidosDoGrupo = () => MissaoRegras.conhecidosDoGrupo(camp);
 
   // ======================= Ações =======================
 
@@ -945,140 +840,14 @@ const Cenas = (() => {
 
   function resolver(op, res, doLugar) {
     carregar();
-    const campo = res === op.sucesso ? "sucesso" : res === op.falha ? "falha" : "resultado";
-    res = MissoesDados.resultado(res || {}, contexto()) || {};
-    const m = missao();
-    const p = ativo(); // recarregado: já inclui o que o teste de dados mudou
-    const efeitos = res.efeitos || {};
-    const linhas = [];
-    const exp = EIXOS[m.eixo].exposicao.nome;
-
-    // Escolha que pede um equipamento gasta 1 uso dele (regra dos itens: todo item tem usos).
-    const itemPedido = op.req && op.req.item;
-    if (itemPedido && p.itens.includes(itemPedido)) {
-      const nomeItem = Regras.equip(itemPedido).nomes[m.eixo];
-      const fim = Regras.gastarItem(p, itemPedido);
-      linhas.push(fim === "acabou" ? `${nomeItem}: acabou.` : fim === "zerou" ? `${nomeItem}: ${Regras.equip(itemPedido).recarga ? "sem carga" : "sem uso"}.` : `${nomeItem}: −1 uso.`);
-    }
-
-    if (doLugar) {
-      if (!op.repetivel) camp.feitas.push(op.grupo || op.id);
-      const tinha = [...(p.condicoes || [])];
-      linhas.push(...avancarRelogio(op.tempo ?? (op.comum ? 0 : 1)));
-      // quem agiu também sente o tempo (a cópia salva por avancarRelogio é recarregada aqui)
-      const salvo = todos().find((x) => x.id === p.id);
-      if (salvo) for (const c of salvo.condicoes || []) if (!tinha.includes(c)) Vida.condicao(p, c);
-    }
-    Vida.garantir(p);
-    if (efeitos.dinheiro) {
-      Vida.mudarDinheiro(p, m.eixo, efeitos.dinheiro);
-      linhas.push(`${efeitos.dinheiro > 0 ? "+" : "−"}${Vida.dinheiroTexto(m.eixo, Math.abs(efeitos.dinheiro))}`);
-    }
-    for (const [chave, qtd] of Object.entries(efeitos.pertence || {})) {
-      const ganhou = Vida.ganhar(p, chave, qtd);
-      linhas.push(ganhou ? `Ganhou: ${Vida.nome(chave, m.eixo)}${ganhou > 1 ? " ×" + ganhou : ""}` : `Bolsa cheia: ${Vida.nome(chave, m.eixo)} ficou para trás`);
-    }
-    if (efeitos.consumir) Vida.tirar(p, efeitos.consumir);
-    for (const c of [].concat(efeitos.condicao || [])) {
-      const l = Vida.condicao(p, c);
-      if (l) linhas.push(l);
-    }
-    if (efeitos.renovarItens) {
-      const feitos = Regras.recarregar(p);
-      if (feitos.length) linhas.push(`Recarregado: ${feitos.map((k) => Regras.equip(k).nomes[m.eixo]).join(", ")}`);
-    }
-    if (efeitos.exposicao) {
-      p.exposicao[m.eixo] = Math.max(0, Math.min(REGRAS.exposicaoMax, p.exposicao[m.eixo] + efeitos.exposicao));
-      linhas.push(`${efeitos.exposicao > 0 ? "+" : ""}${efeitos.exposicao} ${exp}`);
-    }
-    // Dormir (e qualquer ação que se repete) baixa a Dissonância só 1 vez por missão
-    let disEfeito = +efeitos.dissonancia || 0;
-    if (disEfeito < 0 && op.repetivel && (p.dissonancia || 0) > 0 && !Regras.alivio(p, "repetivel", REGRAS.alivioDormirPorMissao)) {
-      disEfeito = 0;
-      linhas.push("A Dissonância não baixa de novo: o descanso só alivia 1 vez por missão.");
-    }
-    for (const [chave, nome, n] of [["ressonancia", "Ressonância", +efeitos.ressonancia || 0], ["dissonancia", "Dissonância", disEfeito]]) {
-      if (!n) continue;
-      const mudou = chave === "ressonancia" ? Regras.mudarRes(p, n) : Regras.mudarDis(p, n);
-      if (mudou) linhas.push(`${mudou > 0 ? "+" : ""}${mudou} ${nome}`);
-    }
-    if (efeitos.item) {
-      const nomeItem = Regras.equip(efeitos.item).nomes[m.eixo];
-      const r = Regras.darItem(p, efeitos.item);
-      linhas.push(r.erro ? `Sem espaço para ${nomeItem}` : r.recarregou ? `${nomeItem}: usos cheios de novo (${Regras.cargas(p, efeitos.item)})` : `Ganhou: ${nomeItem} (${Regras.cargas(p, efeitos.item)} usos)`);
-    }
-    if (efeitos.aprenderX) {
-      const novos = efeitos.aprenderX.filter((id) => !p.linguas.x.includes(id));
-      p.linguas.x.push(...novos);
-      if (novos.length) {
-        const nomes = Lingua.elementos("x").filter((e) => novos.includes(e.id)).map((e) => `${e.s} ${e.nome}`);
-        linhas.push(`Aprendeu no Código Urbano: ${nomes.join(", ")}`);
-      }
-    }
-    if (efeitos.aprenderY) {
-      // palavras de runa (Yudur): ficam guardadas pelas runas de cada palavra
-      const novas = [].concat(efeitos.aprenderY).filter((r) => r && !(p.vocabY || []).includes(r));
-      p.vocabY = [...(p.vocabY || []), ...novas];
-      if (novas.length) linhas.push(`Aprendeu em runas: ${novas.join(" · ")}`);
-    }
-    if (efeitos.memoria) {
-      // Memórias Cruzadas só chegam com Ressonância suficiente
-      if (p.ressonancia >= (efeitos.memoriaMin || 0)) {
-        p.memorias = (p.memorias ? p.memorias + "\n" : "") + efeitos.memoria;
-        linhas.push("Nova Memória Cruzada");
-      } else linhas.push("Uma sensação de já ter vivido isso, mas a lembrança não vem (precisa de mais Ressonância)");
-    }
-    // documento de lore: entra na Coleção e abre para ler na hora
-    for (const id of [].concat(efeitos.documento || [])) {
-      const r = typeof Colecao !== "undefined" ? Colecao.documento(id) : { doc: null };
-      if (!r.doc) continue;
-      linhas.push(r.novo ? `◈ Novo texto na Coleção: ${r.doc.titulo}` : `◈ ${r.doc.titulo} (já está na Coleção)`);
-      if (r.novo) setTimeout(() => Colecao.ler(id), 700);
-    }
-    if (efeitos.revela && temCidade()) {
-      linhas.push(...conhecerLugares(efeitos.revela));
-      Object.assign(p, { mapa: todos().find((x) => x.id === p.id).mapa }); // p é uma cópia: traz o mapa novo
-    }
-    // atitude dos NPCs com o personagem: fica na ficha, de missão em missão
-    for (const [npc, n] of Object.entries(efeitos.atitude || {})) {
-      if (!n) continue;
-      p.atitudes = { ...(p.atitudes || {}), [npc]: ((p.atitudes || {})[npc] || 0) + n };
-      const quem = (m.npcs || {})[npc] || npc;
-      linhas.push(n > 0 ? `${quem} gostou disso (+${n})` : `${quem} não gostou nada disso (${n})`);
-    }
-    for (const f of [].concat(efeitos.flag || [])) camp.flags[f] = true;
-    for (const f of [].concat(efeitos.tirarFlag || [])) delete camp.flags[f];
-    // marca no personagem: fica para as próximas missões (quem ele salvou, o que ele levou)
-    for (const mc of [].concat(efeitos.marca || [])) {
-      p.marcas = [...new Set([...(p.marcas || []), mc])];
-    }
-    if (efeitos.quest) {
-      camp.quests = camp.quests || {};
-      const q = efeitos.quest;
-      const antes = camp.quests[q.id];
-      camp.quests[q.id] = { ...(antes || {}), ...q };
-      const st = camp.quests[q.id];
-      if (!antes && !q.estado) linhas.push(`Nova linha no Diário: ${st.nome}`);
-      else if (q.estado === "concluida") linhas.push(`Concluída: ${st.nome}`);
-      else if (q.estado === "perdida") linhas.push(`Perdida: ${st.nome}`);
-      else if (q.nota) linhas.push(`Diário: ${st.nome}`);
-    }
-    if (efeitos.ameaca) camp.ameaca = Math.max(0, (camp.ameaca ?? 0) + efeitos.ameaca);
-    if (res.pista && !camp.pistas.some((x) => x.texto === res.pista)) {
-      camp.pistas.push({ texto: res.pista });
-      linhas.push("Nova pista no Diário");
-    }
+    // o que a escolha faz na ficha e na partida (missao-regras.js)
+    const r = MissaoRegras.aplicarResultado(camp, op, res, doLugar);
+    const { p, efeitos, linhas } = r;
+    res = r.res;
+    for (const id of r.documentos) setTimeout(() => Colecao.ler(id), 700); // texto novo da Coleção: abre para ler
     fichaMudou(p);
-
-    // próximo destino
-    let ir = res.ir || null;
-    if (op.rodada) {
-      camp.rodada++;
-      if (camp.ameaca <= 0 || camp.rodada >= 2) ir = "cena:salto";
-    }
-    camp.vez = (camp.vez + 1) % grupo().length;
-    // com pistas suficientes o jogador PODE seguir para o centro quando quiser; com o relógio cheio, não há escolha
-    if (doLugar && !ir && camp.relogio >= m.relogioMax) ir = "cena:chamado";
+    const m = missao();
+    const ir = MissaoRegras.proximoDestino(camp, op, res, doLugar);
     salvar();
 
     const quem = p.id; // o teste de Convergência é de quem agiu, não do próximo da vez
@@ -1092,61 +861,34 @@ const Cenas = (() => {
     const t = texto(res.texto, contexto());
     if (t || linhas.length) {
       const npc = res.npc || op.npc;
-      resultado = { texto: t || "…", linhas, depois, npc, fala: npc && op.id ? `${op.id}-${campo}` : null };
+      resultado = { texto: t || "…", linhas, depois, npc, fala: npc && op.id ? `${op.id}-${r.campo}` : null };
       render();
     } else depois();
   }
 
   function ir_(destino) {
     carregar();
-    if (destino && destino.startsWith("cena:")) return entrarCena(destino.slice(5));
-    if (destino && destino.startsWith("lugar:")) {
-      camp.cena = null;
-      camp.lugar = destino.slice(6);
-    }
+    const cena = MissaoRegras.seguir(camp, destino);
+    if (cena) return entrarCena(cena);
     salvar();
     render();
   }
 
-  // Habilidades "por cena" voltam a cada cena da história e a cada troca de lugar
-  function renovarCena() {
-    for (const p of grupo()) {
-      Regras.renovar(p, "cena");
-      Armazem.salvar(p);
-    }
-  }
-
   function entrarCena(id) {
-    const m = missao();
-    const cena = m.cenas[id];
-    camp.cena = id;
-    renovarCena();
-    if (cena.ameaca && camp.ameaca === null) {
-      camp.ameaca = cena.ameaca;
-      camp.rodada = 0;
-      Musica.pararTrecho(false); // "a música para": silêncio, sem a playlist voltar
-      camp.flags.radioTocando = false;
-    }
+    const cena = missao().cenas[id];
+    // as habilidades "por cena" voltam; a cena de ameaça começa a contar as rodadas (missao-regras.js)
+    if (MissaoRegras.entrarCena(camp, id)) Musica.pararTrecho(false); // "a música para": silêncio, sem a playlist voltar
     if (cena.musica && !camp.flags.radioFoiTocado) {
       if (Musica.ativa()) tocarRadio();
       else camp.flags.pedirSom = true;
     }
-    if (cena.final && !camp.fim) {
+    // a cena final: o que cada um leva da missão (missao-regras.js)
+    const fim = MissaoRegras.fimDaMissao(camp, cena);
+    if (fim) {
       Musica.pararTrecho(false);
       setTimeout(() => Musica.retomar(), 4000); // depois do salto, a trilha volta
-      for (const p of grupo()) {
-        if (cena.revela) p.revelados[cena.revela] = true;
-        if (cena.memoria) p.memorias = (p.memorias ? p.memorias + "\n" : "") + cena.memoria;
-        for (const mc of [].concat(cena.marca || [])) p.marcas = [...new Set([...(p.marcas || []), mc])];
-        if (cena.revela) fichaMudou(p, [`${p.nome}: Memória Cruzada. O ${EIXOS[cena.revela].nome} (${EIXOS[cena.revela].mundo}) foi revelado na ficha.`]);
-        else fichaMudou(p, cena.memoria ? [`${p.nome}: nova Memória Cruzada.`] : []);
-      }
-      for (const p of grupo()) {
-        p.concluidas = [...new Set([...(p.concluidas || []), camp.missao])];
-        Armazem.salvar(p);
-      }
-      camp.fim = true;
-      camp.flags.revelado = cena.revela;
+      for (const { p, avisos } of fim) fichaMudou(p, avisos);
+      MissaoRegras.concluirMissao(camp, cena);
       Cinematica.primeiraVez(grupo(), cena.revela);
     }
     salvar();

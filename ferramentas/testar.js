@@ -11,6 +11,8 @@
 //      menos pistas do que o necessário para o marco, NPC sem balbucio (vozes.js) ou sem fala breve (barks).
 // 2) Navegador: abre index.html, oficina.html e diagramas.html; erro de JavaScript na página é ERRO.
 //    Confere também se cada lugar das missões do X existe no mapa de Port Halden (cidade-x.js).
+// 3) Árbitro (ferramentas/arbitro.js): ERRO se site/dados/regras.json ou ferramentas/casos-do-arbitro.json estiverem
+//    velhos, isto é, diferentes do que o código de agora escreve (uma regra mudou e ninguém rodou o árbitro).
 // Sai com código 1 se houver ERRO (o robô do GitHub mostra em vermelho).
 // =====================================================================
 
@@ -60,8 +62,8 @@ const perfisVozes = (() => {
   const bloco = t.slice(t.indexOf("PERFIS = {"), t.indexOf("};", t.indexOf("PERFIS = {")));
   return new Set([...bloco.matchAll(/^\s*"?([\w-]+)"?\s*:/gm)].map((m) => m[1]));
 })();
-// flags que o próprio motor liga (ex.: camp.flags.radioTocando = ...), além das da missão
-const flagsDoMotor = new Set([...fs.readFileSync(path.join(SITE, "js", "cenas.js"), "utf8").matchAll(/camp\.flags\.(\w+)\s*=/g)].map((m) => m[1]));
+// flags que o próprio motor liga (ex.: camp.flags.radioTocando = ...), além das da missão: a tela e as regras da missão
+const flagsDoMotor = new Set(["cenas.js", "missao-regras.js"].flatMap((a) => [...fs.readFileSync(path.join(SITE, "js", a), "utf8").matchAll(/camp\.flags\.(\w+)\s*=/g)].map((m) => m[1])));
 const barks = (() => {
   try {
     return JSON.parse(fs.readFileSync(path.join(SITE, "audio", "barks", "indice.json"), "utf8"));
@@ -207,7 +209,18 @@ async function navegador() {
   }
 }
 
+// ---------- 3) Árbitro: o livro de regras e os casos batem com o código do site? ----------
+async function arbitro() {
+  try {
+    const velhos = await require("./arbitro.js").conferir();
+    velhos.forEach((a) => erro(a, "está velho (o código das regras mudou e o arquivo não): rode node ferramentas/arbitro.js"));
+  } catch (e) {
+    erro("ferramentas/arbitro.js", `não conseguiu rodar as regras do site no Node: ${e.message}`);
+  }
+}
+
 (async () => {
+  await arbitro();
   if (!rapido) await navegador();
   const n = Object.keys(missoes).length;
   console.log(`\nKOSMOS · testador — ${n} missão(ões) conferida(s)${rapido ? " (sem navegador)" : " + navegador"}\n`);
